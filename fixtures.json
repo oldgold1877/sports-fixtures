@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-30T18:00:57.000543+00:00",
+  "scraped_at": "2026-11-30T19:52:51.440439+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -22,6 +22,10 @@
             {
               "type": "fixture",
               "text": "SPORTS SCENE 01 - 19:00-21:00 - PL2: Leicester City vs Aston Villa"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 02 - 19:00-21:00 - PL2: Everton vs Leeds Utd"
             }
           ]
         },
@@ -43,11 +47,14 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "EVENT 01 - 30-Nov 03:55PM-06:00PM - Super Lig 2026/27: Goztepe vs Trabzonspor [SG]",
-        "EVENT 03 - 30-Nov 05:55PM-08:00PM - Super Lig 2026/27: Besiktas vs Galatasaray [SG]",
-        "EVENT 01 - 30-Nov 07:55PM-10:00PM - LaLiga 2026/27: Espanyol vs Getafe [SG]",
+        "EVENT 01 - 30-Nov 05:55PM-08:00PM - Super Lig 2026/27: Besiktas vs Galatasaray [SG]",
+        "EVENT 03 - 30-Nov 07:55PM-10:00PM - LaLiga 2026/27: Espanyol vs Getafe [SG]",
         "EVENT 02 - 01-Dec 07:50PM-10:00PM - Coventry City v Ipswich Town (MW13) [SG]",
-        "EVENT 01 - 02-Dec 05:55PM-08:00PM - LaLiga 2026/27: Real Sociedad vs Real Madrid [SG]"
+        "EVENT 01 - 02-Dec 05:55PM-08:00PM - LaLiga 2026/27: Real Sociedad vs Real Madrid [SG]",
+        "EVENT 03 - 02-Dec 07:20PM-09:30PM - Chelsea vs Crystal Palace (MW13) - Premier League 2026/27 [SG]",
+        "EVENT 04 - 02-Dec 07:20PM-09:30PM - Liverpool v Sunderland (MW13) (Goal Rush) [SG]",
+        "EVENT 05 - 02-Dec 07:20PM-09:30PM - Liverpool vs Sunderland (MW13) - Premier League 2026/27 [SG]",
+        "EVENT 06 - 02-Dec 07:20PM-09:30PM - Manchester City vs Leeds United (MW13) - Premier League 2026/27 [SG]"
       ],
       "sections": [],
       "events": []
@@ -357,13 +364,14 @@
       "fixtures": [
         "BBC Events 01 - no_brand_title: Spain’s Conservatives and Far Right Head for Power - 30/11/2026 05:14 - 04:34",
         "BBC Events 02 - no_brand_title: The Observer Editor defends Huw Edwards podcast - 30/11/2026 08:38 - 08:02",
-        "BBC Events 03 - Movies with Ali Plumb: The Story So Far: The Best of, Part 4 - 30/11/2026 17:15 - 19:00",
-        "BBC Events 04 - no_brand_title: العالم هذا المساء - 30/11/2026 17:34 - 19:00",
+        "BBC Events 05 - Snooker: UK Championship: Day 3, Evening - 30/11/2026 19:00 - 22:59",
         "BBC Events 06 - no_brand_title: BBC Weather Live - 30/11/2026 05:35 - 00:06",
         "BBC Events 07 - no_brand_title: MENA LIVE STREAMING - عالم الظهيرة  30/11/2026 - 30/11/2026 11:14 - 11:13",
         "BBC Events 08 - no_brand_title: Pressure Grows for Channel 4 to Cancel Programme - 30/11/2026 06:16 - 04:18",
         "BBC Events 10 - no_brand_title: Phone in:  New Vocational GCSE Subjects - 30/11/2026 09:00 - 08:29",
-        "BBC Events 12 - no_brand_title: Spanish Party Leaders Speak After Fragmented Election Result - 30/11/2026 10:59 - 10:46"
+        "BBC Events 11 - Snooker: UK Championship: Shaun Murphy v Thepchaiya Un-Nooh - 30/11/2026 18:48 - 23:00",
+        "BBC Events 12 - no_brand_title: Spanish Party Leaders Speak After Fragmented Election Result - 30/11/2026 10:59 - 10:46",
+        "BBC Events 13 - Snooker: UK Championship: Barry Hawkins v Tom Ford - 30/11/2026 18:50 - 23:00"
       ],
       "sections": [],
       "events": []
@@ -393,7 +401,7 @@
       "fixtures": [
         "ESPN Event 01 - 30/11/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: #3 Texas vs. Texas A&M",
         "ESPN Event 02 - 30/11/2026 - 18:00 UK / 13:00 ET - Billiards - World Nineball Tour: Team Europe vs. Team USA",
-        "ESPN Event 03 - 30/11/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA: RCD Espanyol vs. Getafe CF (Matchday #14)",
+        "ESPN Event 03 - 30/11/2026 - 19:45 UK / 14:45 ET - Soccer - Spanish LALIGA: RCD Espanyol vs. Getafe CF (Matchday #14)",
         "ESPN Event 04 - 30/11/2026 - 19:55 UK / 14:55 ET - Soccer - Spanish LALIGA: En Español-RCD Espanyol vs. Getafe CF",
         "ESPN Event 01 - 30/11/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Columbus Blue Jackets vs. Pittsburgh Penguins",
         "ESPN Event 02 - 30/11/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Carolina Hurricanes vs. New York Rangers",
@@ -646,7 +654,9 @@
         "FloSports 12 - French Top 14: Perpignan vs Clermont - 05 Dec 15:35 UK / 10:35 ET / 07:35 PT",
         "FloSports 13 - French Top 14: RC Vannes vs Bayonne - 05 Dec 15:35 UK / 10:35 ET / 07:35 PT",
         "FloSports 06 - United Rugby Championship: Scarlets vs Connacht Rugby - 05 Dec 17:15 UK / 12:15 ET / 09:15 PT",
-        "FloSports 07 - Premiership Rugby: Saracens F.C. vs Northampton Saints - 05 Dec 17:30 UK / 12:30 ET / 09:30 PT"
+        "FloSports 07 - Premiership Rugby: Saracens F.C. vs Northampton Saints - 05 Dec 17:30 UK / 12:30 ET / 09:30 PT",
+        "FloSports 14 - United Rugby Championship: Zebre Parma vs Munster Rugby - 05 Dec 19:45 UK / 14:45 ET / 11:45 PT",
+        "FloSports 08 - United Rugby Championship: Glasgow Warriors vs Benetton Rugby - 05 Dec 19:45 UK / 14:45 ET / 11:45 PT"
       ],
       "sections": [],
       "events": []
@@ -786,7 +796,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 03 : The FAN Hockey Show: Nov. 30 - Mon 30/11 5:00pm",
         "Sportsnet 05 : French Language Broadcast: Ottawa @ Nashville - Mon 30/11 6:00pm",
         "Sportsnet 04 : Ottawa @ Nashville - Mon 30/11 6:00pm",
         "Sportsnet 01 : Frankly Hockey: Nov. 30 - Mon 30/11 7:00pm",
@@ -808,7 +817,9 @@
         "Sportsnet 01 : Frankly Hockey: Dec. 1 - Tue 01/12 7:00pm",
         "Sportsnet 02 : Blair & Barker: Dec. 1 - Tue 01/12 8:00pm",
         "Sportsnet 05 : GSOC Open - Draw 3 - Tue 01/12 8:30pm",
-        "Sportsnet 06 : Real Kyper & Bourne: Dec. 1 - Tue 01/12 9:00pm"
+        "Sportsnet 06 : Real Kyper & Bourne: Dec. 1 - Tue 01/12 9:00pm",
+        "Sportsnet 01 : The FAN Pregame: Dec. 1 - Tue 01/12 11:00pm",
+        "Sportsnet 02 : Calgary @ Detroit - Wed 02/12 12:00am"
       ],
       "sections": [],
       "events": []
