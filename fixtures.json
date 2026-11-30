@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-30T12:01:03.102525+00:00",
+  "scraped_at": "2026-11-30T18:00:57.000543+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -7,7 +7,34 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [],
-      "sections": [],
+      "sections": [
+        {
+          "section": "Sports Scene",
+          "entries": [
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 12 - WST - Leasing Options UK Championship 2026 - Stream 1 Sat 28/11 to Sun 06/12"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 13 - WST - Leasing Options UK Championship 2026 - Stream 1 Sat 28/11 to Sun 06/12"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 01 - 19:00-21:00 - PL2: Leicester City vs Aston Villa"
+            }
+          ]
+        },
+        {
+          "section": "Live Events",
+          "entries": [
+            {
+              "type": "fixture",
+              "text": "THE BELOW ARE LIVE DURING SESSIONS ONLY"
+            }
+          ]
+        }
+      ],
       "events": []
     },
     {
@@ -19,7 +46,8 @@
         "EVENT 01 - 30-Nov 03:55PM-06:00PM - Super Lig 2026/27: Goztepe vs Trabzonspor [SG]",
         "EVENT 03 - 30-Nov 05:55PM-08:00PM - Super Lig 2026/27: Besiktas vs Galatasaray [SG]",
         "EVENT 01 - 30-Nov 07:55PM-10:00PM - LaLiga 2026/27: Espanyol vs Getafe [SG]",
-        "EVENT 02 - 01-Dec 07:50PM-10:00PM - Coventry City v Ipswich Town (MW13) [SG]"
+        "EVENT 02 - 01-Dec 07:50PM-10:00PM - Coventry City v Ipswich Town (MW13) [SG]",
+        "EVENT 01 - 02-Dec 05:55PM-08:00PM - LaLiga 2026/27: Real Sociedad vs Real Madrid [SG]"
       ],
       "sections": [],
       "events": []
@@ -224,9 +252,9 @@
         },
         {
           "sport": "FOOTBALL",
-          "time": "21:00",
+          "time": "22:00",
           "name": "CANADA - MEXICO",
-          "datetime": "2026-12-01 21:00:00",
+          "datetime": "2026-12-01 22:00:00",
           "channels": [
             {
               "name": "TSN 1",
@@ -329,11 +357,11 @@
       "fixtures": [
         "BBC Events 01 - no_brand_title: Spain’s Conservatives and Far Right Head for Power - 30/11/2026 05:14 - 04:34",
         "BBC Events 02 - no_brand_title: The Observer Editor defends Huw Edwards podcast - 30/11/2026 08:38 - 08:02",
-        "BBC Events 03 - Snooker: UK Championship: Day 2 - 30/11/2026 09:00 - 13:00",
+        "BBC Events 03 - Movies with Ali Plumb: The Story So Far: The Best of, Part 4 - 30/11/2026 17:15 - 19:00",
+        "BBC Events 04 - no_brand_title: العالم هذا المساء - 30/11/2026 17:34 - 19:00",
         "BBC Events 06 - no_brand_title: BBC Weather Live - 30/11/2026 05:35 - 00:06",
         "BBC Events 07 - no_brand_title: MENA LIVE STREAMING - عالم الظهيرة  30/11/2026 - 30/11/2026 11:14 - 11:13",
         "BBC Events 08 - no_brand_title: Pressure Grows for Channel 4 to Cancel Programme - 30/11/2026 06:16 - 04:18",
-        "BBC Events 09 - no_brand_title: Royal Welsh Winter Fair 2026: English commentary - 30/11/2026 09:44 - 16:00",
         "BBC Events 10 - no_brand_title: Phone in:  New Vocational GCSE Subjects - 30/11/2026 09:00 - 08:29",
         "BBC Events 12 - no_brand_title: Spanish Party Leaders Speak After Fragmented Election Result - 30/11/2026 10:59 - 10:46"
       ],
@@ -363,17 +391,18 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 30/11/2026 - 18:00 UK / 13:00 ET - Billiards - World Nineball Tour: Team Europe vs. Team USA",
-        "ESPN Event 02 - 30/11/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA: RCD Espanyol vs. Getafe CF (Matchday #14)",
-        "ESPN Event 03 - 30/11/2026 - 19:55 UK / 14:55 ET - Soccer - Spanish LALIGA: En Español-RCD Espanyol vs. Getafe CF",
+        "ESPN Event 01 - 30/11/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: #3 Texas vs. Texas A&M",
+        "ESPN Event 02 - 30/11/2026 - 18:00 UK / 13:00 ET - Billiards - World Nineball Tour: Team Europe vs. Team USA",
+        "ESPN Event 03 - 30/11/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA: RCD Espanyol vs. Getafe CF (Matchday #14)",
+        "ESPN Event 04 - 30/11/2026 - 19:55 UK / 14:55 ET - Soccer - Spanish LALIGA: En Español-RCD Espanyol vs. Getafe CF",
         "ESPN Event 01 - 30/11/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Columbus Blue Jackets vs. Pittsburgh Penguins",
-        "ESPN Event 04 - 30/11/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Carolina Hurricanes vs. New York Rangers",
-        "ESPN Event 02 - 01/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: Chicago Blackhawks vs. Winnipeg Jets",
-        "ESPN Event 03 - 01/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: Philadelphia Flyers vs. Toronto Maple Leafs",
+        "ESPN Event 02 - 30/11/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Carolina Hurricanes vs. New York Rangers",
+        "ESPN Event 03 - 01/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: Chicago Blackhawks vs. Winnipeg Jets",
+        "ESPN Event 04 - 01/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: Philadelphia Flyers vs. Toronto Maple Leafs",
         "ESPN Event 05 - 01/12/2026 - 01:00 UK / 20:00 ET - Football - NFL: New York Giants vs. Indianapolis Colts",
-        "ESPN Event 05 - 01/12/2026 - 01:15 UK / 20:15 ET - Football - NFL: Carolina Panthers vs. Tampa Bay Buccaneers",
-        "ESPN Event 06 - 01/12/2026 - 01:15 UK / 20:15 ET - Football - NFL: MNF Field Pass with The Pat McAfee Show: Carolina Panthers vs. Tampa Bay Buccaneers",
-        "ESPN Event 07 - 01/12/2026 - 02:00 UK / 21:00 ET - Hockey - NHL: Montreal Canadiens vs. Utah Mammoth",
+        "ESPN Event 06 - 01/12/2026 - 01:15 UK / 20:15 ET - Football - NFL: Carolina Panthers vs. Tampa Bay Buccaneers",
+        "ESPN Event 07 - 01/12/2026 - 01:15 UK / 20:15 ET - Football - NFL: MNF Field Pass with The Pat McAfee Show: Carolina Panthers vs. Tampa Bay Buccaneers",
+        "ESPN Event 08 - 01/12/2026 - 02:00 UK / 21:00 ET - Hockey - NHL: Montreal Canadiens vs. Utah Mammoth",
         "ESPN Event 01 - 01/12/2026 - 05:30 UK / 00:30 ET - Football - NFL: NFL Football: 2026 Week 12 Carolina Panthers vs. Tampa Bay Buccaneers",
         "ESPN Event 01 - 01/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Florida Panthers vs. New York Islanders",
         "ESPN Event 02 - 01/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Calgary Flames vs. Detroit Red Wings",
@@ -445,7 +474,11 @@
       "type": "plain",
       "last_updated": "",
       "status": "ok",
-      "fixtures": [],
+      "fixtures": [
+        "MLS 01 : New England vs. Philadelphia (MLS) - Wed 02/12 11:55pm",
+        "MLS 02 : St. Louis vs. LAFC (MLS) - Thu 03/12 12:55am",
+        "MLS 03 : San Jose vs. Houston (MLS) - Thu 03/12 02:25am"
+      ],
       "sections": [],
       "events": []
     },
@@ -531,10 +564,14 @@
         "Paramount+ Event 01 - 16:50 - Serie A: Lecce vs. Atalanta",
         "Paramount+ Event 02 - 19:05 - Serie A: Cagliari vs. Milan",
         "Paramount+ Event 01 - 19:20 - Serie A: Inter vs. Genoa",
-        "Paramount+ Event 02 - 21:20 - Concacaf Champions Cup: Club Sando FC vs. Violette AC",
-        "Paramount+ Event 03 - 23:20 - Concacaf Champions Cup: Portmore United FC vs. Mount Pleasant FA",
-        "Paramount+ Event 01 - 19:10 - Scottish Professional Football League: Dundee vs. Celtic",
-        "Paramount+ Event 02 - 19:20 - Serie A: Como vs. Cremonese"
+        "Paramount+ Event 02 - 21:00 - Concacaf W Championship: Canada vs. Mexico",
+        "Paramount+ Event 03 - 21:20 - Concacaf Champions Cup: Club Sando FC vs. Violette AC",
+        "Paramount+ Event 04 - 23:20 - Concacaf Champions Cup: Portmore United FC vs. Mount Pleasant FA",
+        "Paramount+ Event 05 - 23:30 - Concacaf W Championship: USA vs. Jamaica",
+        "Paramount+ Event 01 - 17:20 - Concacaf W Championship: El Salvador vs. Costa Rica",
+        "Paramount+ Event 02 - 19:10 - Scottish Professional Football League: Dundee vs. Celtic",
+        "Paramount+ Event 03 - 19:20 - Serie A: Como vs. Cremonese",
+        "Paramount+ Event 04 - 19:30 - Concacaf W Championship: Panama vs. Haiti"
       ],
       "sections": [],
       "events": []
@@ -597,7 +634,19 @@
       "fixtures": [
         "FloSports 01 - United Rugby Championship: Ospreys Rugby vs Leinster Rugby - 04 Dec 19:45 UK / 14:45 ET / 11:45 PT",
         "FloSports 02 - United Rugby Championship: Edinburgh Rugby vs Dragons - 04 Dec 19:45 UK / 14:45 ET / 11:45 PT",
-        "FloSports 03 - Premiership Rugby: Bath Rugby vs Bristol Bears - 04 Dec 19:45 UK / 14:45 ET / 11:45 PT"
+        "FloSports 03 - Premiership Rugby: Bath Rugby vs Bristol Bears - 04 Dec 19:45 UK / 14:45 ET / 11:45 PT",
+        "FloSports 01 - United Rugby Championship: Fidelity SecureDrive Lions vs Vodacom Bulls - 05 Dec 12:30 UK / 07:30 ET / 04:30 PT",
+        "FloSports 09 - French Top 14: Toulouse vs Racing 92 - 05 Dec 13:30 UK / 08:30 ET / 05:30 PT",
+        "FloSports 02 - Premiership Rugby: Gloucester Rugby vs Newcastle Red Bulls - 05 Dec 15:00 UK / 10:00 ET / 07:00 PT",
+        "FloSports 03 - United Rugby Championship: Hollywoodbets Sharks vs DHL Stormers - 05 Dec 15:00 UK / 10:00 ET / 07:00 PT",
+        "FloSports 04 - United Rugby Championship: Cardiff vs Ulster Rugby - 05 Dec 15:00 UK / 10:00 ET / 07:00 PT",
+        "FloSports 05 - Premiership Rugby: Harlequin F.C. vs Leicester Tigers - 05 Dec 15:05 UK / 10:05 ET / 07:05 PT",
+        "FloSports 10 - French Top 14: Montpellier vs La Rochelle - 05 Dec 15:35 UK / 10:35 ET / 07:35 PT",
+        "FloSports 11 - French Top 14: Castres vs Lyon - 05 Dec 15:35 UK / 10:35 ET / 07:35 PT",
+        "FloSports 12 - French Top 14: Perpignan vs Clermont - 05 Dec 15:35 UK / 10:35 ET / 07:35 PT",
+        "FloSports 13 - French Top 14: RC Vannes vs Bayonne - 05 Dec 15:35 UK / 10:35 ET / 07:35 PT",
+        "FloSports 06 - United Rugby Championship: Scarlets vs Connacht Rugby - 05 Dec 17:15 UK / 12:15 ET / 09:15 PT",
+        "FloSports 07 - Premiership Rugby: Saracens F.C. vs Northampton Saints - 05 Dec 17:30 UK / 12:30 ET / 09:30 PT"
       ],
       "sections": [],
       "events": []
@@ -608,8 +657,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sport 2 - LIVE: World Darts Championship Draw - 16:30 30/11/2026",
-        "Sky Sport 3 - LIVE: Mosconi Cup: Day 4 - 18:00 30/11/2026",
         "Sky Sport 1 - LIVE: BLACKCAPS v India: 2nd Test D5 - 21:30 30/11/2026",
         "Sky Sport 1 UHD - LIVE: BLACKCAPS v India: 2nd Test D5 - 21:30 30/11/2026",
         "Sky Sport 1 - LIVE: WBBL: KO Renegades v Heat - 07:30 01/12/2026",
@@ -739,8 +786,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 01 : The JD Bunkis Podcast: Nov. 30 - Mon 30/11 2:00pm",
-        "Sportsnet 02 : The Raptors Show: Nov. 30 - Mon 30/11 4:00pm",
         "Sportsnet 03 : The FAN Hockey Show: Nov. 30 - Mon 30/11 5:00pm",
         "Sportsnet 05 : French Language Broadcast: Ottawa @ Nashville - Mon 30/11 6:00pm",
         "Sportsnet 04 : Ottawa @ Nashville - Mon 30/11 6:00pm",
@@ -762,7 +807,8 @@
         "Sportsnet 04 : The FAN Hockey Show: Dec. 1 - Tue 01/12 5:00pm",
         "Sportsnet 01 : Frankly Hockey: Dec. 1 - Tue 01/12 7:00pm",
         "Sportsnet 02 : Blair & Barker: Dec. 1 - Tue 01/12 8:00pm",
-        "Sportsnet 05 : GSOC Open - Draw 3 - Tue 01/12 8:30pm"
+        "Sportsnet 05 : GSOC Open - Draw 3 - Tue 01/12 8:30pm",
+        "Sportsnet 06 : Real Kyper & Bourne: Dec. 1 - Tue 01/12 9:00pm"
       ],
       "sections": [],
       "events": []
