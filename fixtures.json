@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-03T08:34:36.025779+00:00",
+  "scraped_at": "2026-12-03T12:00:58.628577+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -27,6 +27,26 @@
             {
               "type": "fixture",
               "text": "THE BELOW ARE LIVE DURING SESSIONS ONLY"
+            },
+            {
+              "type": "fixture",
+              "text": "LIVE EVENT 01 - 3:30pmSnowball Derby Five Flags"
+            },
+            {
+              "type": "fixture",
+              "text": "LIVE EVENT 02 - 11am Power Slap 28"
+            },
+            {
+              "type": "fixture",
+              "text": "LIVE EVENT 03 - 3pm Eibach Gateway Dirt Nationals"
+            },
+            {
+              "type": "fixture",
+              "text": "LIVE EVENT 04 - 8pm UFC BJJ14 Tackett v Wojcik"
+            },
+            {
+              "type": "fixture",
+              "text": "LIVE EVENT 05 - 11pm BFL 89"
             }
           ]
         }
@@ -48,7 +68,9 @@
         "EVENT 01 - 04-Dec 07:20PM-09:30PM - The Emirates FA Cup 2026/27 R2: Wimborne Town vs Bradford City [SG]",
         "EVENT 06 - 04-Dec 07:25PM-09:30PM - Bundesliga 2026/27: Bayern vs Paderborn [SG]",
         "EVENT 02 - 04-Dec 07:55PM-10:00PM - LaLiga 2026/27: Alaves vs Espanyol [SG]",
-        "EVENT 07 - 04-Dec 08:00PM-08:30PM - Zuffa Boxing Post Show 2026 Zuffa 14: McKenna vs Aleksejevs - Zuffa 14: McKenna vs Aleksejevs [SG]"
+        "EVENT 07 - 04-Dec 08:00PM-08:30PM - Zuffa Boxing Post Show 2026 Zuffa 14: McKenna vs Aleksejevs - Zuffa 14: McKenna vs Aleksejevs [SG]",
+        "EVENT 04 - 05-Dec 09:00AM-10:30AM - IFF Men's World Floorball Championships 2026: Estonia vs Singapore [SG]",
+        "EVENT 05 - 05-Dec 12:00PM-01:30PM - IFF Men's World Floorball Championships 2026: Denmark vs Japan [SG]"
       ],
       "sections": [],
       "events": []
@@ -369,6 +391,18 @@
         },
         {
           "sport": "FOOTBALL",
+          "time": "13:00",
+          "name": "MALI U17 - VENEZUELA U17",
+          "datetime": "2026-12-04 13:00:00",
+          "channels": [
+            {
+              "name": "FOX SPORTS 2",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "FOOTBALL",
           "time": "15:00",
           "name": "SERBIA U17 - FRANCE U17",
           "datetime": "2026-12-04 15:00:00",
@@ -656,8 +690,11 @@
         "BBC Events 02 - no_brand_title: US Tech Coalition Issues Urgent Cyber Warnings - 03/12/2026 08:23 - 06:59",
         "BBC Events 03 - no_brand_title: BBC Weather Live - 03/12/2026 05:43 - 21:44",
         "BBC Events 04 - no_brand_title: Jensen Huang to Appear Before Public Senate Inquiry - 03/12/2026 05:44 - 04:58",
-        "BBC Events 05 - Movies with Ali Plumb: The Story So Far: The Best of, Part 4 - 03/12/2026 06:20 - 09:00",
-        "BBC Events 13 - no_brand_title: Your Calls on Dropping Huw Edwards Documentary - 02/12/2026 08:56 - 08:48"
+        "BBC Events 06 - no_brand_title: Weather Experts Give Update on El Niño - 03/12/2026 08:49 - 07:50",
+        "BBC Events 07 - Snooker: UK Championship: Day 5 - 03/12/2026 09:00 - 13:00",
+        "BBC Events 09 - no_brand_title: Dartiau: Pencampwriaeth y Byd 2026 - 03/12/2026 11:27 - 17:00",
+        "BBC Events 10 - no_brand_title: World Darts Championship 2026 - 03/12/2026 11:27 - 17:00",
+        "BBC Events 11 - no_brand_title: عالم الظهيرة بي بي سي نيوز عربي 03.12.2026 - 03/12/2026 11:52 - 11:51"
       ],
       "sections": [],
       "events": []
@@ -696,7 +733,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 03/12/2026 - 06:00 UK / 01:00 ET - Football - NFL: Las Vegas Raiders vs. Cleveland Browns",
         "ESPN Event 01 - 03/12/2026 - 17:50 UK / 12:50 ET - Soccer - Spanish Copa del Rey: Atlético Paso vs. Sevilla FC (Round 2) (Copa del Rey)",
         "ESPN Event 02 - 03/12/2026 - 17:50 UK / 12:50 ET - Soccer - Spanish Copa del Rey: Real Avila CF vs. Getafe CF (Round 2) (Copa del Rey)",
         "ESPN Event 04 - 03/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish Copa del Rey: Real Zaragoza vs. Burgos (Round 2) (Copa del Rey)",
@@ -709,7 +745,6 @@
         "ESPN Event 03 - 03/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Colorado Avalanche vs. Detroit Red Wings",
         "ESPN Event 09 - 03/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Florida Panthers vs. Toronto Maple Leafs",
         "ESPN Event 04 - 04/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: New Jersey Devils vs. Ottawa Senators",
-        "ESPN Event 05 - 04/12/2026 - 00:00 UK / 19:00 ET - Football - NFL: NFL's Greatest Games: 2018 MNF KC vs. LAR",
         "ESPN Event 06 - 04/12/2026 - 00:00 UK / 19:00 ET - Basketball - NBA G League: Long Island Nets vs. Capital City Go-Go",
         "ESPN Event 07 - 04/12/2026 - 00:30 UK / 19:30 ET - Hockey - NHL: Chicago Blackhawks vs. Nashville Predators",
         "ESPN Event 08 - 04/12/2026 - 00:30 UK / 19:30 ET - Hockey - NHL: Washington Capitals vs. Edmonton Oilers",
@@ -724,10 +759,53 @@
         "ESPN Event 18 - 04/12/2026 - 03:00 UK / 22:00 ET - Basketball - NBA G League: Stockton Kings vs. San Diego Clippers",
         "ESPN Event 01 - 04/12/2026 - 05:30 UK / 00:30 ET - Football - NFL: NFL Football: 2026 Week 13 Kansas City Chiefs vs. Los Angeles Rams",
         "ESPN Event 01 - 04/12/2026 - 10:00 UK / 05:00 ET - Football - NFL: NFL Football: Prime Vision 2026 Week 13 Kansas City Chiefs vs. Los Angeles Rams",
-        "ESPN Event 01 - 04/12/2026 - 19:00 UK / 14:00 ET - Football - NFL: NFL Football: 2026 Week 13 Kansas City Chiefs vs. Los Angeles Rams",
         "ESPN Event 02 - 04/12/2026 - 19:20 UK / 14:20 ET - Soccer - English FA Cup: Wimborne Town FC vs. Bradford City (Round 2)",
         "ESPN Event 03 - 04/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA: D. Alaves vs. RCD Espanyol (Matchday #15)",
-        "ESPN Event 04 - 04/12/2026 - 19:55 UK / 14:55 ET - Soccer - Spanish LALIGA: En Español-D. Alavés vs. RCD Espanyol (Fecha #15)"
+        "ESPN Event 04 - 04/12/2026 - 19:55 UK / 14:55 ET - Soccer - Spanish LALIGA: En Español-D. Alavés vs. RCD Espanyol (Fecha #15)",
+        "ESPN Event 01 - 04/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: San Jose Sharks vs. New York Islanders",
+        "ESPN Event 02 - 05/12/2026 - 00:00 UK / 19:00 ET - Football - NCAA Football: Louisiana Tech vs. Georgia Southern (Championship)",
+        "ESPN Event 03 - 05/12/2026 - 01:00 UK / 20:00 ET - Football - NCAA Football: SkyCast - #9 Texas Tech vs. #2 Utah (Championship)",
+        "ESPN Event 04 - 05/12/2026 - 01:00 UK / 20:00 ET - Football - NFL: NFL Football: Prime Vision 2026 Week 13 Kansas City Chiefs vs. Los Angeles Rams",
+        "ESPN Event 05 - 05/12/2026 - 01:00 UK / 20:00 ET - Basketball - Boys High School Basketball: Papillion La Vista (MO) vs. Liberty (MO)",
+        "ESPN Event 06 - 05/12/2026 - 01:07 UK / 20:07 ET - Football - NCAA Football: #9 Texas Tech vs. #2 Utah (Championship)",
+        "ESPN Event 07 - 05/12/2026 - 02:00 UK / 21:00 ET - Hockey - NHL: Buffalo Sabres vs. Vancouver Canucks",
+        "ESPN Event 08 - 05/12/2026 - 02:30 UK / 21:30 ET - Hockey - NHL: Seattle Kraken vs. Anaheim Ducks",
+        "ESPN Event 01 - 05/12/2026 - 04:59 UK / 23:59 ET - Hockey - Men’s College Club Hockey: Syracuse vs. Liberty",
+        "ESPN Event 02 - 05/12/2026 - 06:00 UK / 01:00 ET - Football - NFL: Chicago Bears vs. Detroit Lions",
+        "ESPN Event 03 - 05/12/2026 - 06:30 UK / 01:30 ET - Basketball - Tauihi Basketball New Zealand: Tokomanawa Queens vs. Mainland Pouakai (Semifinal)",
+        "ESPN Event 04 - 05/12/2026 - 08:35 UK / 03:35 ET - Soccer - Australian A-League Men: Western Sydney Wanderers FC vs. Perth Glory",
+        "ESPN Event 01 - 05/12/2026 - 11:00 UK / 06:00 ET - Football - NFL: NFL Football: 2026 Week 13 Kansas City Chiefs vs. Los Angeles Rams",
+        "ESPN Event 02 - 05/12/2026 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA: Racing Santander vs. Deportivo A Coruña (Matchday #15)",
+        "ESPN Event 03 - 05/12/2026 - 12:55 UK / 07:55 ET - Soccer - Spanish LALIGA: En Español-Racing de Santander vs. Deportivo A Coruña (Fecha #15)",
+        "ESPN Event 04 - 05/12/2026 - 13:30 UK / 08:30 ET - Football - NFL: Seattle Seahawks vs. San Francisco 49ers",
+        "ESPN Event 01 - 05/12/2026 - 15:00 UK / 10:00 ET - Soccer - Spanish LALIGA: En Español-Rayo Vallecano vs. Levante UD (Fecha #15)",
+        "ESPN Event 05 - 05/12/2026 - 15:05 UK / 10:05 ET - Soccer - Spanish LALIGA: Rayo Vallecano vs. Levante UD (Matchday #15)",
+        "ESPN Event 06 - 05/12/2026 - 15:25 UK / 10:25 ET - Soccer - Dutch Eredivisie: Willem II vs. Feyenoord",
+        "ESPN Event 02 - 05/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: Springfield College (MA) vs. Endicott (Third Round)",
+        "ESPN Event 03 - 05/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: North Dakota vs. Mercer (Second Round)",
+        "ESPN Event 07 - 05/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: SkyCast - #8 Wake Forest vs. #7 Miami (Championship)",
+        "ESPN Event 08 - 05/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: Utica vs. Baldwin Wallace (Third Round)",
+        "ESPN Event 09 - 05/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: Toledo vs. Buffalo (Championship)",
+        "ESPN Event 10 - 05/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: Merchant Marine Academy vs. Cortland (Third Round)",
+        "ESPN Event 11 - 05/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: Tennessee Tech vs. Youngstown State (Second Round)",
+        "ESPN Event 12 - 05/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: En Español-#7 Wake Forest vs. #6 Miami (Final)",
+        "ESPN Event 13 - 05/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: Field Pass - #8 Wake Forest vs. #7 Miami (Championship)",
+        "ESPN Event 14 - 05/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: #8 Wake Forest vs. #7 Miami (Championship)",
+        "ESPN Event 15 - 05/12/2026 - 17:00 UK / 12:00 ET - Soccer - English FA Cup: Dover Athletic vs. Leicester City (Round 2)",
+        "ESPN Event 16 - 05/12/2026 - 17:00 UK / 12:00 ET - Football - NFL: New England Patriots vs. Buffalo Bills",
+        "ESPN Event 17 - 05/12/2026 - 17:15 UK / 12:15 ET - Soccer - Spanish LALIGA: En Español-Villarreal CF vs. Real Sociedad (Fecha #15)",
+        "ESPN Event 18 - 05/12/2026 - 17:20 UK / 12:20 ET - Soccer - Spanish LALIGA: Villarreal CF vs. Real Sociedad (Matchday #15)",
+        "ESPN Event 04 - 05/12/2026 - 17:30 UK / 12:30 ET - Hockey - NHL: Florida Panthers vs. Montreal Canadiens",
+        "ESPN Event 19 - 05/12/2026 - 17:30 UK / 12:30 ET - Hockey - NHL: Detroit Red Wings vs. Boston Bruins",
+        "ESPN Event 20 - 05/12/2026 - 18:00 UK / 13:00 ET - Football - NCAA Football: #2 Kutztown (PA) vs. #1 Slippery Rock (Quarterfinal)",
+        "ESPN Event 21 - 05/12/2026 - 18:00 UK / 13:00 ET - Football - NCAA Football: Mary Hardin-Baylor (TX) vs. Wisconsin-Whitewater (Third Round)",
+        "ESPN Event 22 - 05/12/2026 - 18:00 UK / 13:00 ET - Football - NCAA Football: #3 Michigan Tech vs. #1 Ferris State (Quarterfinal)",
+        "ESPN Event 23 - 05/12/2026 - 18:00 UK / 13:00 ET - Football - NCAA Football: DePauw vs. Saint John's (MN) (Third Round)",
+        "ESPN Event 24 - 05/12/2026 - 18:00 UK / 13:00 ET - Football - NJCAA Football: Louisburg College vs. College of DuPage (DIII Championship)",
+        "ESPN Event 25 - 05/12/2026 - 18:00 UK / 13:00 ET - Football - NCAA Football: Carson-Newman vs. UNC Pembroke (Quarterfinal)",
+        "ESPN Event 26 - 05/12/2026 - 18:00 UK / 13:00 ET - Football - NCAA Football: Hardin-Simmons vs. Wisconsin-Platteville (Third Round)",
+        "ESPN Event 27 - 05/12/2026 - 18:00 UK / 13:00 ET - Football - NCAA Football: Christopher Newport vs. Wheaton (Third Round)",
+        "ESPN Event 28 - 05/12/2026 - 18:30 UK / 13:30 ET - Hockey - NHL: Columbus Blue Jackets vs. Nashville Predators"
       ],
       "sections": [],
       "events": []
@@ -1071,7 +1149,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 01 : Sportsnet Central: Dec. 2 - Thu 03/12 10:00am",
         "Sportsnet 01 : The JD Bunkis Podcast: Dec. 3 - Thu 03/12 2:00pm",
         "Sportsnet 02 : The Raptors Show: Dec. 3 - Thu 03/12 4:00pm",
         "Sportsnet 03 : GSOC Open - Draw 10 - Thu 03/12 4:30pm",
