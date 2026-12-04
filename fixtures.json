@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-04T18:00:59.492928+00:00",
+  "scraped_at": "2026-12-04T19:34:58.118215+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -14,10 +14,6 @@
             {
               "type": "date",
               "text": "Friday 4 December 2026"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 08 - 16:30-19:00 - Boxing: Azim vs. Valenzuela [Prelims] 1080p"
             },
             {
               "type": "fixture",
@@ -63,10 +59,6 @@
             {
               "type": "fixture",
               "text": "THE BELOW ARE LIVE DURING SESSIONS ONLY"
-            },
-            {
-              "type": "fixture",
-              "text": "LIVE EVENT 01 - 1:30pmONE Friday Fights 181 Petsangwan v Jomhod"
             },
             {
               "type": "fixture",
@@ -124,12 +116,11 @@
       "status": "ok",
       "fixtures": [
         "EVENT 02 - 04-Dec 04:00PM-08:00PM - Zuffa Boxing 2026 Zuffa 14: McKenna vs Aleksejevs - Zuffa 14: McKenna vs Aleksejevs [SG]",
-        "EVENT 03 - 04-Dec 04:55PM-07:00PM - Super Lig 2026/27: Galatasaray vs Rizespor [SG]",
-        "EVENT 04 - 04-Dec 05:20PM-07:25PM - Bundesliga 2 2026/27: Arminia Bielefeld vs Dynamo Dresden [SG]",
-        "EVENT 07 - 04-Dec 06:50PM-09:00PM - TotalEnergies CAF Champions League 2026/27: MC Alger vs Zamalek [SG]",
-        "EVENT 03 - 04-Dec 07:20PM-09:30PM - The Emirates FA Cup 2026/27 R2: Wimborne Town vs Bradford City [SG]",
-        "EVENT 06 - 04-Dec 07:25PM-09:30PM - Bundesliga 2026/27: Bayern vs Paderborn [SG]",
-        "EVENT 04 - 04-Dec 07:55PM-10:00PM - LaLiga 2026/27: Alaves vs Espanyol [SG]",
+        "EVENT 03 - 04-Dec 05:20PM-07:25PM - Bundesliga 2 2026/27: Arminia Bielefeld vs Dynamo Dresden [SG]",
+        "EVENT 05 - 04-Dec 06:50PM-09:00PM - TotalEnergies CAF Champions League 2026/27: MC Alger vs Zamalek [SG]",
+        "EVENT 06 - 04-Dec 07:20PM-09:30PM - The Emirates FA Cup 2026/27 R2: Wimborne Town vs Bradford City [SG]",
+        "EVENT 07 - 04-Dec 07:25PM-09:30PM - Bundesliga 2026/27: Bayern vs Paderborn [SG]",
+        "EVENT 03 - 04-Dec 07:55PM-10:00PM - LaLiga 2026/27: Alaves vs Espanyol [SG]",
         "EVENT 08 - 04-Dec 08:00PM-08:30PM - Zuffa Boxing Post Show 2026 Zuffa 14: McKenna vs Aleksejevs - Zuffa 14: McKenna vs Aleksejevs [SG]",
         "EVENT 01 - 05-Dec 01:30AM-03:20AM - Super Lig 2026/27: Galatasaray vs Rizespor [SG]",
         "EVENT 01 - 05-Dec 08:25AM-08:50AM - HSBC SVNS Series 2027: USA vs Canada Cape Town Day 1, Women [SG]",
@@ -182,7 +173,8 @@
         "EVENT 03 - 06-Dec 04:25PM-06:30PM - Bundesliga 2026/27: Elversberg vs Stuttgart [SG]",
         "EVENT 05 - 06-Dec 05:20PM-07:30PM - The Emirates FA Cup 2026/27 R2: Plymouth Parkway vs Barnet - R2: Plymouth Parkway vs Barnet [SG]",
         "EVENT 08 - 06-Dec 05:22PM-07:30PM - LaLiga 2 2026/27: Sporting Gijon vs Granada [SG]",
-        "EVENT 09 - 06-Dec 05:25PM-07:40PM - LaLiga 2026/27: Getafe vs Valencia [SG]"
+        "EVENT 09 - 06-Dec 05:25PM-07:40PM - LaLiga 2026/27: Getafe vs Valencia [SG]",
+        "EVENT 01 - 06-Dec 06:50PM-09:00PM - TotalEnergies CAF Champions League 2026/27: FC Nouadhibou vs ES Tunis [SG]"
       ],
       "sections": [],
       "events": []
@@ -1177,15 +1169,17 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "BBC Events 01 - Movies with Ali Plumb: The Story So Far: The Best of, Part 4 - 04/12/2026 17:15 - 19:20",
-        "BBC Events 02 - no_brand_title: العالم هذا المساء - 04/12/2026 17:16 - 19:00",
         "BBC Events 03 - no_brand_title: Russell Brand Appeals Rape Conviction - 04/12/2026 05:23 - 01:46",
-        "BBC Events 05 - no_brand_title: BBC Weather Live - 04/12/2026 06:00 - 18:22",
+        "BBC Events 04 - Snooker: UK Championship: Mark Allen v Zhang Anda - 04/12/2026 18:45 - 23:00",
+        "BBC Events 05 - Premiership Women's Rugby: Trailfinders v Bristol Bears - 04/12/2026 19:20 - 21:29",
+        "BBC Events 06 - Snooker: UK Championship: Wu Yize v Shaun Murphy - 04/12/2026 18:45 - 23:00",
         "BBC Events 07 - no_brand_title: US ‘Concerned’ by Reported BBC Funding Plan - 04/12/2026 06:22 - 04:35",
-        "BBC Events 08 - Movies with Ali Plumb: The Story So Far: The Best of, Part 4 - 04/12/2026 17:30 - 19:20",
         "BBC Events 09 - no_brand_title: Dartiau: Pencampwriaeth y Byd 2026 - 04/12/2026 17:42 - 21:30",
         "BBC Events 10 - no_brand_title: World Darts Championship 2026 - 04/12/2026 17:42 - 21:30",
-        "BBC Events 12 - no_brand_title: Total Sport North East: Tyne-Wear Derby Special - 04/12/2026 17:49 - 20:00"
+        "BBC Events 11 - Bundesliga: Bayern Munich v Paderborn - 04/12/2026 19:06 - 21:30",
+        "BBC Events 12 - no_brand_title: Total Sport North East: Tyne-Wear Derby Special - 04/12/2026 17:49 - 20:00",
+        "BBC Events 13 - no_brand_title: URC Rugby: Ospreys v Leinster - 04/12/2026 19:14 - 21:50",
+        "BBC Events 15 - Irish League Football Live: Limavady v Coleraine - 04/12/2026 19:07 - 22:00"
       ],
       "sections": [],
       "events": []
@@ -1628,8 +1622,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 03 : GSOC Open - Draw 14 - Fri 04/12 4:30pm",
-        "Sportsnet 04 : The FAN Hockey Show: Dec. 4 - Fri 04/12 5:00pm",
         "Sportsnet 01 : Frankly Hockey: Dec. 4 - Fri 04/12 7:00pm",
         "Sportsnet 05 : Wimborne Town vs. Bradford City - Fri 04/12 7:20pm",
         "Sportsnet 06 : Bath Rugby vs. Bristol Bears - Fri 04/12 7:35pm",
@@ -1650,7 +1642,9 @@
         "Sportsnet 05 : Willem II vs. Feyenoord - Sat 05/12 3:20pm",
         "Sportsnet 06 : UFC Fight Night - Adesanya vs. Kopylov Prelims - Sat 05/12 4:00pm",
         "Sportsnet 07 : UFC Fight Night - Adesanya vs. Kopylov Prelims + Mains - Sat 05/12 4:00pm",
-        "Sportsnet 08 : GSOC Open - Men's Quarterfinals  - Sat 05/12 5:00pm"
+        "Sportsnet 08 : GSOC Open - Men's Quarterfinals  - Sat 05/12 5:00pm",
+        "Sportsnet 09 : Dover Athletic vs. Leicester City - Sat 05/12 5:05pm",
+        "Sportsnet 10 : Saracens vs. Northampton Saints - Sat 05/12 5:20pm"
       ],
       "sections": [],
       "events": []
