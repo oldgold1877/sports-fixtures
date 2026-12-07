@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-07T18:00:55.445139+00:00",
+  "scraped_at": "2026-12-07T20:25:59.099234+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -38,8 +38,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "EVENT 02 - 07-Dec 05:22PM-07:30PM - LaLiga 2 2026/27: Cordoba vs Las Palmas [SG]",
-        "EVENT 03 - 07-Dec 05:49PM-07:30PM - IFF Men's World Floorball Championships 2026: Sweden vs Czechia [SG]",
         "EVENT 01 - 07-Dec 07:20PM-09:30PM - The Emirates FA Cup 2026/27 R2: Guiseley vs Notts County [SG]",
         "EVENT 02 - 07-Dec 07:55PM-10:00PM - LaLiga 2026/27: Sevilla vs Malaga [SG]",
         "EVENT 01 - 08-Dec 07:19AM-09:00AM - IFF Men's World Floorball Championships 2026: Canada vs Denmark [SG]",
@@ -59,7 +57,10 @@
         "EVENT 03 - 09-Dec 02:55PM-05:00PM - UEFA Youth League 2026/27: PSV vs Atletico Madrid - MD6 [SG]",
         "EVENT 01 - 09-Dec 04:48PM-07:00PM - FIFA Intercontinental Cup 2026: Palmeiras vs Toluca - Derby of the Americas [SG]",
         "EVENT 03 - 09-Dec 05:40PM-07:55PM - Slovan Bratislava vs Shakhtar - MD6 UEFA Champions League 2026/27 [SG]",
-        "EVENT 04 - 09-Dec 05:40PM-07:55PM - UEFA Champions League 2026/27: Real Betis vs Como 1907 - MD6 [SG]"
+        "EVENT 04 - 09-Dec 05:40PM-07:55PM - UEFA Champions League 2026/27: Real Betis vs Como 1907 - MD6 [SG]",
+        "EVENT 01 - 09-Dec 07:55PM-10:00PM - Arsenal vs Real Madrid - MD6 UEFA Champions League 2026/27 [SG]",
+        "EVENT 02 - 09-Dec 07:55PM-10:00PM - Dortmund vs Inter - MD6 UEFA Champions League 2026/27 [SG]",
+        "EVENT 05 - 09-Dec 07:55PM-10:00PM - Liverpool vs Porto - MD6 UEFA Champions League 2026/27 [SG]"
       ],
       "sections": [],
       "events": []
@@ -334,6 +335,7 @@
       "status": "ok",
       "fixtures": [
         "BBC Events 01 - no_brand_title: Calls for Government Health Inequality Strategy - 07/12/2026 05:31 - 02:20",
+        "BBC Events 02 - Movies with Ali Plumb: The Story So Far: The Best of, Part 4 - 07/12/2026 18:00 - 00:00",
         "BBC Events 03 - no_brand_title: Nicky Campbell Phone In: Your Cure for Corridor Care? - 07/12/2026 08:56 - 08:08",
         "BBC Events 05 - no_brand_title: BBC Weather Live - 07/12/2026 06:02 - 04:54"
       ],
@@ -380,11 +382,9 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 07/12/2026 - 15:05 UK / 10:05 ET - Soccer - Spanish LALIGA 2: En Español-Burgos vs. Cadiz",
-        "ESPN Event 02 - 07/12/2026 - 15:05 UK / 10:05 ET - Soccer - Spanish LALIGA 2: Burgos vs. Cádiz",
         "ESPN Event 03 - 07/12/2026 - 18:00 UK / 13:00 ET - Hockey - NHL: Colorado Avalanche vs. New York Islanders",
-        "ESPN Event 01 - 07/12/2026 - 19:20 UK / 14:20 ET - Soccer - English FA Cup: Guiseley vs. Notts County (Round 2)",
-        "ESPN Event 02 - 07/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA: Sevilla FC vs. Malaga CF (Matchday #15)",
+        "ESPN Event 01 - 07/12/2026 - 19:27 UK / 14:27 ET - Soccer - English FA Cup: Guiseley vs. Notts County (Round 2)",
+        "ESPN Event 02 - 07/12/2026 - 19:45 UK / 14:45 ET - Soccer - Spanish LALIGA: Sevilla FC vs. Malaga CF (Matchday #15)",
         "ESPN Event 04 - 07/12/2026 - 19:55 UK / 14:55 ET - Soccer - Spanish LALIGA: En Español-Sevilla FC vs. Malaga CF (Fecha #15)",
         "ESPN Event 01 - 07/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Columbus Blue Jackets vs. Tampa Bay Lightning",
         "ESPN Event 02 - 08/12/2026 - 01:15 UK / 20:15 ET - Football - NFL: MNF Playbook with Next Gen Stats: Dallas Cowboys vs. Seattle Seahawks",
@@ -621,7 +621,11 @@
         "FloSports 10 - French Top 14: Benetton Rugby vs Lyon - 12 Dec 17:30 UK / 12:30 ET / 09:30 PT",
         "FloSports 11 - Premiership Rugby: Saracens F.C. vs La Rochelle - 12 Dec 17:30 UK / 12:30 ET / 09:30 PT",
         "FloSports 13 - Premiership Rugby: Leinster Rugby vs Sale Sharks - 12 Dec 17:30 UK / 12:30 ET / 09:30 PT",
-        "FloSports 12 - United Rugby Championship: Hollywoodbets Sharks vs Scarlets - 12 Dec 17:30 UK / 12:30 ET / 09:30 PT"
+        "FloSports 12 - United Rugby Championship: Hollywoodbets Sharks vs Scarlets - 12 Dec 17:30 UK / 12:30 ET / 09:30 PT",
+        "FloSports 14 - Premiership Rugby: Cardiff vs Bath Rugby - 12 Dec 20:00 UK / 15:00 ET / 12:00 PT",
+        "FloSports 15 - Premiership Rugby: Bristol Bears vs Munster Rugby - 12 Dec 20:00 UK / 15:00 ET / 12:00 PT",
+        "FloSports 16 - Premiership Rugby: Newcastle Red Bulls vs Castres - 12 Dec 20:00 UK / 15:00 ET / 12:00 PT",
+        "FloSports 17 - French Top 14: Toulon vs Black Lion - 12 Dec 20:00 UK / 15:00 ET / 12:00 PT"
       ],
       "sections": [],
       "events": []
@@ -733,10 +737,7 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 03 : The FAN Hockey Show: Dec. 7 - Mon 07/12 5:00pm",
         "Sportsnet 04 : Colorado @ New York Islanders - Mon 07/12 6:00pm",
-        "Sportsnet 05 : Third Round Draw - Mon 07/12 6:30pm",
-        "Sportsnet 01 : Frankly Hockey: Dec. 7 - Mon 07/12 7:00pm",
         "Sportsnet 06 : Guiseley AFC vs. Notts County - Mon 07/12 7:20pm",
         "Sportsnet 02 : Real Kyper & Bourne: Dec. 7 - Mon 07/12 9:00pm",
         "Sportsnet 01 : The FAN Pregame: Dec. 7 - Mon 07/12 11:00pm",
@@ -747,15 +748,17 @@
         "Sportsnet 06 : Washington @ Vancouver - Tue 08/12 1:30am",
         "Sportsnet 01 : Sportsnet Central: Dec. 7 - Tue 08/12 10:00am",
         "Sportsnet 01 : The JD Bunkis Podcast: Dec. 8 - Tue 08/12 2:00pm",
-        "Sportsnet 02 : The Raptors Show - Tue 08/12 4:00pm",
-        "Sportsnet 03 : The FAN Hockey Show - Tue 08/12 5:00pm",
-        "Sportsnet 01 : Frankly Hockey - Tue 08/12 7:00pm",
-        "Sportsnet 02 : Real Kyper & Bourne - Tue 08/12 9:00pm",
-        "Sportsnet 01 : The FAN Pregame - Tue 08/12 11:00pm",
+        "Sportsnet 02 : The Raptors Show: Dec. 8 - Tue 08/12 4:00pm",
+        "Sportsnet 03 : The FAN Hockey Show: Dec. 8 - Tue 08/12 5:00pm",
+        "Sportsnet 01 : Frankly Hockey: Dec. 8 - Tue 08/12 7:00pm",
+        "Sportsnet 02 : Real Kyper & Bourne: Dec. 8 - Tue 08/12 9:00pm",
+        "Sportsnet 01 : The FAN Pregame: Dec. 8 - Tue 08/12 11:00pm",
         "Sportsnet 03 : Anaheim @ Ottawa - Wed 09/12 12:00am",
         "Sportsnet 04 : Boston @ Florida - Wed 09/12 12:00am",
         "Sportsnet 05 : French Language Broadcast: Anaheim @ Ottawa - Wed 09/12 12:00am",
-        "Sportsnet 06 : French Language Broadcast: Vegas @ Montreal - Wed 09/12 12:00am"
+        "Sportsnet 06 : French Language Broadcast: Vegas @ Montreal - Wed 09/12 12:00am",
+        "Sportsnet 07 : New York Rangers @ Carolina - Wed 09/12 12:00am",
+        "Sportsnet 08 : Philadelphia @ Winnipeg - Wed 09/12 12:00am"
       ],
       "sections": [],
       "events": []
@@ -847,7 +850,6 @@
       "status": "ok",
       "fixtures": [
         "TSN 02 : Pat McAfee Show - Mon 07/12 5:00pm",
-        "TSN 01 : Rich Eisen Show - Mon 07/12 5:00pm",
         "TSN 03 : LaLiga: Sevilla vs. Malaga - Mon 07/12 7:48pm",
         "TSN 01 : Monday Night Football with Peyton and Eli: Cowboys vs. Seahawks - Tue 08/12 1:15am"
       ],
