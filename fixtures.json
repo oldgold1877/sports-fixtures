@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-08T19:14:42.828710+00:00",
+  "scraped_at": "2026-12-08T22:12:01.999949+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -8,51 +8,6 @@
       "status": "ok",
       "fixtures": [],
       "sections": [
-        {
-          "section": "Sports Scene",
-          "entries": [
-            {
-              "type": "date",
-              "text": "Tuesday 8 December 2026"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 05 - 17:45-19:45 - UCL: Viking vs Feyenoord 1080p"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 06 - 17:45-19:45 - UCL: Villarreal vs Sabah 1080p"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 11 - 17:45-19:45 - UCL: Viking vs Feyenoord 720p"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 03 - 20:00-22:00 - UCL: Roma vs Sporting CP 1080p"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 05 - 20:00-22:00 - UCL: Barcelona vs Manchester City 1080p"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 06 - 20:00-22:00 - UCL:  Manchester United vs RB Leipzig 1080p"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 08 - 20:00-22:00 - UCL: Bayern München vs Slavia Praha 1080p"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 09 - 20:00-22:00 - UCL: Aston Villa vs PSG 1080p"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 11 - 20:00-22:00 - UCL: Barcelona vs Manchester City 720p"
-            }
-          ]
-        },
         {
           "section": "Live Events",
           "entries": [
@@ -107,11 +62,9 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "EVENT 01 - 08-Dec 05:40PM-07:55PM - Viking vs Feyenoord - MD6 UEFA Champions League 2026/27 [SG]",
-        "EVENT 02 - 08-Dec 05:40PM-07:55PM - Villarreal vs Sabah FK - MD6 UEFA Champions League 2026/27 [SG]",
-        "EVENT 03 - 08-Dec 07:55PM-10:00PM - Aston Villa vs PSG - MD6 UEFA Champions League 2026/27 [SG]",
-        "EVENT 04 - 08-Dec 07:55PM-10:00PM - Barcelona vs Man City - MD6 UEFA Champions League 2026/27 (091226) [SG]",
-        "EVENT 05 - 08-Dec 07:55PM-10:00PM - Man United vs Leipzig - MD6 UEFA Champions League 2026/27 [SG]",
+        "EVENT 01 - 08-Dec 07:55PM-10:00PM - Aston Villa vs PSG - MD6 UEFA Champions League 2026/27 [SG]",
+        "EVENT 02 - 08-Dec 07:55PM-10:00PM - Barcelona vs Man City - MD6 UEFA Champions League 2026/27 (091226) [SG]",
+        "EVENT 03 - 08-Dec 07:55PM-10:00PM - Man United vs Leipzig - MD6 UEFA Champions League 2026/27 [SG]",
         "EVENT 01 - 09-Dec 10:00AM-12:00PM - East Asia Super League 2026/27 Sono Skygunners vs Alvark Tokyo - Sono Skygunners vs Alvark Tokyo [SG]",
         "EVENT 01 - 09-Dec 12:55PM-02:55PM - UEFA Youth League 2026/27: Arsenal vs Real Madrid - MD6 [SG]",
         "EVENT 03 - 09-Dec 02:55PM-05:00PM - UEFA Youth League 2026/27: PSV vs Atletico Madrid - MD6 [SG]",
@@ -124,7 +77,10 @@
         "EVENT 02 - 10-Dec 03:25PM-05:40PM - UEFA Conference League 2026/27: Kairat vs Craiova - MD5 [SG]",
         "EVENT 01 - 10-Dec 05:40PM-07:55PM - Hapoel Be'er Sheva vs Juventus - MD6 UEFA Europa League 2026/27 [SG]",
         "EVENT 04 - 10-Dec 05:40PM-07:55PM - Jagiellonia Bialystok vs Crystal Palace - MD6 UEFA Europa League 2026/27 [SG]",
-        "EVENT 05 - 10-Dec 05:40PM-07:55PM - Marseille vs Celta Vigo - MD6 UEFA Europa League 2026/27 [SG]"
+        "EVENT 05 - 10-Dec 05:40PM-07:55PM - Marseille vs Celta Vigo - MD6 UEFA Europa League 2026/27 [SG]",
+        "EVENT 02 - 10-Dec 07:55PM-10:00PM - Bournemouth vs Plzen - MD6 UEFA Europa League 2026/27 [SG]",
+        "EVENT 03 - 10-Dec 07:55PM-10:00PM - Milan vs Sunderland - MD6 UEFA Europa League 2026/27 [SG]",
+        "EVENT 06 - 10-Dec 07:55PM-10:00PM - UEFA Conference League 2026/27: Brighton vs Monaco - MD5 [SG]"
       ],
       "sections": [],
       "events": []
@@ -308,36 +264,21 @@
           "time": "23:30",
           "name": "RUTGERS - MICHIGAN",
           "datetime": "2026-12-09 23:30:00",
-          "channels": [
-            {
-              "name": "BIG TEN NETWORK",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "ICE HOCKEY",
           "time": "00:00",
           "name": "FLORIDA PANTHERS - BOSTON BRUINS",
           "datetime": "2026-12-09 00:00:00",
-          "channels": [
-            {
-              "name": "NESN",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "ICE HOCKEY",
           "time": "00:00",
           "name": "MONTREAL CANADIENS - VEGAS GOLDEN KNIGHTS",
           "datetime": "2026-12-09 00:00:00",
-          "channels": [
-            {
-              "name": "TSN 2",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "ICE HOCKEY",
@@ -356,14 +297,24 @@
           "time": "00:00",
           "name": "WINNIPEG JETS - PHILADELPHIA FLYERS",
           "datetime": "2026-12-09 00:00:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "TSN 3",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "ICE HOCKEY",
           "time": "01:00",
           "name": "MINNESOTA WILD - EDMONTON OILERS",
           "datetime": "2026-12-09 01:00:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "TNT US",
+              "category": "TV | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "TENNIS",
@@ -419,6 +370,7 @@
       "fixtures": [
         "BBC Events 01 - no_brand_title: Trump Threatens to Pull Military Support for Ukraine - 08/12/2026 04:27 - 03:23",
         "BBC Events 02 - no_brand_title: Only Murders in the Building Relocates to London - 08/12/2026 05:28 - 03:30",
+        "BBC Events 03 - no_brand_title: Canary Call Watchalong - Blackburn Rovers v Norwich City (08/12/26) - 08/12/2026 21:33 - 22:30",
         "BBC Events 04 - UEFA Champions League: 08/12/2026 - 08/12/2026 19:00 - 22:29",
         "BBC Events 06 - no_brand_title: A Village Fights For Its Future - 07/12/2026 23:53 - 23:19",
         "BBC Events 07 - no_brand_title: BBC Weather Live - 08/12/2026 06:15 - 22:49",
@@ -652,15 +604,15 @@
       "fixtures": [
         "Paramount+ Event 01 - 16:30 - UEFA Champions League: Viking vs. Feyenoord",
         "Paramount+ Event 02 - 16:30 - UEFA Champions League: Villarreal vs. Sabah",
-        "Paramount+ Event 03 - 18:30 - UEFA Champions League: Bayern vs. Slavia Praha",
-        "Paramount+ Event 04 - 18:30 - UEFA Champions League: AEK Athens vs. Galatasaray",
-        "Paramount+ Event 06 - 18:30 - UEFA Champions League: Roma vs. Sporting CP",
-        "Paramount+ Event 07 - 18:30 - UEFA Champions League: Man. United vs. RB Leipzig",
-        "Paramount+ Event 08 - 18:30 - UEFA Champions League: Aston Villa vs. PSG",
-        "Paramount+ Event 09 - 18:30 - UEFA Champions League: Napoli vs. Club Brugge",
-        "Paramount+ Event 10 - 18:30 - UEFA Champions League: Barcelona vs. Man. City",
-        "Paramount+ Event 11 - 19:05 - English Football League: Queens Park Rangers vs. Wolves",
-        "Paramount+ Event 12 - 19:05 - English Football League: Wrexham vs. Charlton Athletic",
+        "Paramount+ Event 03 - 18:30 - UEFA Champions League: Napoli vs. Club Brugge",
+        "Paramount+ Event 05 - 18:30 - UEFA Champions League: Roma vs. Sporting CP",
+        "Paramount+ Event 06 - 18:30 - UEFA Champions League: Barcelona vs. Man. City",
+        "Paramount+ Event 07 - 18:30 - UEFA Champions League: AEK Athens vs. Galatasaray",
+        "Paramount+ Event 08 - 18:30 - UEFA Champions League: Man. United vs. RB Leipzig",
+        "Paramount+ Event 09 - 18:30 - UEFA Champions League: Bayern vs. Slavia Praha",
+        "Paramount+ Event 10 - 18:30 - UEFA Champions League: Aston Villa vs. PSG",
+        "Paramount+ Event 11 - 19:05 - English Football League: Wrexham vs. Charlton Athletic",
+        "Paramount+ Event 12 - 19:05 - English Football League: Queens Park Rangers vs. Wolves",
         "Paramount+ Event 13 - 19:20 - English Football League: West Ham United vs. Middlesbrough",
         "Paramount+ Event 01 - 16:30 - Uefa Champions League: Slovan Bratislava vs. Shakhtar Donetsk",
         "Paramount+ Event 02 - 16:30 - Uefa Champions League: Real Betis vs. Como",
@@ -831,6 +783,13 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
+        "Sky Sports+ 4 | West Brom vs Cardiff",
+        "Sky Sports+ 5 | Blackburn vs Norwich",
+        "Sky Sports+ 6 | Millwall vs Sheff Utd",
+        "Sky Sports+ 7 | Qpr vs Wolves",
+        "Sky Sports+ 8 | Swansea vs Bolton",
+        "Sky Sports+ 9 | Wrexham vs Charlton",
+        "Sky Sports+ 10 | Birmingham vs Watford",
         "Sky Sports+ 11 | Accrington vs Tranmere",
         "Sky Sports+ 12 | Cambridge U vs Exeter",
         "Sky Sports+ 13 | Chesterfield vs Oldham",
@@ -840,13 +799,6 @@
         "Sky Sports+ 17 | Stevenage vs Gillingham",
         "Sky Sports+ 18 | Stockport vs Port Vale",
         "Sky Sports+ 19 | Wigan vs Doncaster",
-        "Sky Sports+ 4 | West Brom vs Cardiff",
-        "Sky Sports+ 5 | Blackburn vs Norwich",
-        "Sky Sports+ 6 | Millwall vs Sheff Utd",
-        "Sky Sports+ 7 | Qpr vs Wolves",
-        "Sky Sports+ 8 | Swansea vs Bolton",
-        "Sky Sports+ 9 | Wrexham vs Charlton",
-        "Sky Sports+ 10 | Birmingham vs Watford",
         "Preston vs Middlesbrough",
         "Arsenal vs Bournemouth",
         "Hull vs Spurs",
@@ -875,7 +827,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 01 : Frankly Hockey: Dec. 8 - Tue 08/12 7:00pm",
         "Sportsnet 02 : Real Kyper & Bourne: Dec. 8 - Tue 08/12 9:00pm",
         "Sportsnet 01 : The FAN Pregame: Dec. 8 - Tue 08/12 11:00pm",
         "Sportsnet 03 : Anaheim @ Ottawa - Wed 09/12 12:00am",
@@ -909,8 +860,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Stan 02 : Viking v Feyenoord - UEFA Champions League Matchday 6 2026/2027 - Tue 08/12 5:39pm",
-        "Stan 01 : Villarreal v Sabah - UEFA Champions League Matchday 6 2026/2027 - Tue 08/12 5:39pm",
         "Stan 03 : Football Zone: MD6 Wednesday - UEFA Champions League 2026/27 - Tue 08/12 7:41pm",
         "Stan 07 : AEK Athens v Galatasaray - UEFA Champions League Matchday 6 2026/2027 - Tue 08/12 7:56pm",
         "Stan 09 : Aston Villa v Paris Saint-Germain - UEFA Champions League Matchday 6 2026/2027 - Tue 08/12 7:56pm",
@@ -988,8 +937,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "TSN 02 : Pat McAfee Show - Tue 08/12 5:00pm",
-        "TSN 01 : Rich Eisen Show - Tue 08/12 5:00pm",
         "TSN 01 : NCAA Men's Basketball: Alabama vs. Houston - Tue 08/12 11:30pm",
         "TSN 02 : NCAA Men's Hockey: Holy Cross vs. Cornell - Wed 09/12 12:00am",
         "TSN 03 : 2026 Global Lacrosse Games: Men's Day #1 - Australia vs. Haudenosaunee - Wed 09/12 12:30am",
