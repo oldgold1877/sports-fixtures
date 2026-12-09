@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-09T12:01:02.695865+00:00",
+  "scraped_at": "2026-12-09T18:00:58.982571+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -7,7 +7,106 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [],
-      "sections": [],
+      "sections": [
+        {
+          "section": "Sports Scene",
+          "entries": [
+            {
+              "type": "date",
+              "text": "Wednesday 9 December 2026"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 05 - 17:45-19:45 - UCL: Real Betis vs Como 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 09 - 17:45-19:45 - UCL: Slovan Bratislava vs Shakhtar Donetsk 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 11 - 17:45-19:45 - UCL: Real Betis vs Como 720p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 03 - 20:00-22:00 - UCL: LASK Linz vs Fenerbahçe 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 05 - 20:00-22:00 - UCL:  Arsenal vs Real Madrid 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 06 - 20:00-22:00 - UCL: Liverpool vs Porto 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 08 - 20:00-22:00 - UCL: Borussia Dortmund vs Internazionale 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 09 - 20:00-22:00 - UCL: PSV vs Atlético Madrid 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 11 - 20:00-22:00 - UCL:  Arsenal vs Real Madrid 720p"
+            },
+            {
+              "type": "date",
+              "text": "Thursday 10 December 2026"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 03 - 01:00-03:00 - AEW Dynamite 1080p"
+            }
+          ]
+        },
+        {
+          "section": "Live Events",
+          "entries": [
+            {
+              "type": "fixture",
+              "text": "UEFA | 01 - Real Betis vs Como 10:45pm"
+            },
+            {
+              "type": "fixture",
+              "text": "UEFA | 02 - Slovan Bratislava vs Shakhtar Donetsk 10:45pm"
+            },
+            {
+              "type": "fixture",
+              "text": "UEFA | 03 - Arsenal vs Real Madrid 1:00am"
+            },
+            {
+              "type": "fixture",
+              "text": "UEFA | 04 - Borussia Dortmund vs Inter Milan 1:00am"
+            },
+            {
+              "type": "fixture",
+              "text": "UEFA | 05 - LASK vs Fenerbahçe 1:00am"
+            },
+            {
+              "type": "fixture",
+              "text": "UEFA | 06 - Lens vs Bodø / Glimt 1:00am"
+            },
+            {
+              "type": "fixture",
+              "text": "UEFA | 07 - Liverpool vs Porto 1:00am"
+            },
+            {
+              "type": "fixture",
+              "text": "UEFA | 08 - PSV vs Atlético Madrid 1:00am"
+            },
+            {
+              "type": "fixture",
+              "text": "UEFA | 09 - Stuttgart vs Lille 1:00am"
+            },
+            {
+              "type": "fixture",
+              "text": "UEFA | 10 - UCL GOALS SHOW"
+            }
+          ]
+        }
+      ],
       "events": []
     },
     {
@@ -16,22 +115,21 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "EVENT 01 - 09-Dec 10:00AM-12:00PM - East Asia Super League 2026/27 Sono Skygunners vs Alvark Tokyo - Sono Skygunners vs Alvark Tokyo [SG]",
-        "EVENT 01 - 09-Dec 12:55PM-02:55PM - UEFA Youth League 2026/27: Arsenal vs Real Madrid - MD6 [SG]",
-        "EVENT 03 - 09-Dec 02:55PM-05:00PM - UEFA Youth League 2026/27: PSV vs Atletico Madrid - MD6 [SG]",
         "EVENT 01 - 09-Dec 04:48PM-07:00PM - FIFA Intercontinental Cup 2026: Palmeiras vs Toluca - Derby of the Americas [SG]",
+        "EVENT 02 - 09-Dec 05:40PM-07:55PM - Real Betis vs Como 1907 - MD6 UEFA Champions League 2026/27 [SG]",
         "EVENT 03 - 09-Dec 05:40PM-07:55PM - Slovan Bratislava vs Shakhtar - MD6 UEFA Champions League 2026/27 [SG]",
-        "EVENT 04 - 09-Dec 05:40PM-07:55PM - UEFA Champions League 2026/27: Real Betis vs Como 1907 - MD6 [SG]",
-        "EVENT 01 - 09-Dec 07:55PM-10:00PM - Arsenal vs Real Madrid - MD6 UEFA Champions League 2026/27 (101226) [SG]",
-        "EVENT 02 - 09-Dec 07:55PM-10:00PM - Dortmund vs Inter - MD6 UEFA Champions League 2026/27 [SG]",
+        "EVENT 01 - 09-Dec 07:55PM-10:00PM - Arsenal vs Real Madrid - MD6 UEFA Champions League 2026/27 [SG]",
+        "EVENT 04 - 09-Dec 07:55PM-10:00PM - Dortmund vs Inter - MD6 UEFA Champions League 2026/27 [SG]",
         "EVENT 05 - 09-Dec 07:55PM-10:00PM - Liverpool vs Porto - MD6 UEFA Champions League 2026/27 [SG]",
         "EVENT 02 - 10-Dec 03:25PM-05:40PM - UEFA Conference League 2026/27: Kairat vs Craiova - MD5 [SG]",
         "EVENT 01 - 10-Dec 05:40PM-07:55PM - Hapoel Be'er Sheva vs Juventus - MD6 UEFA Europa League 2026/27 [SG]",
         "EVENT 04 - 10-Dec 05:40PM-07:55PM - Jagiellonia Bialystok vs Crystal Palace - MD6 UEFA Europa League 2026/27 [SG]",
         "EVENT 05 - 10-Dec 05:40PM-07:55PM - Marseille vs Celta Vigo - MD6 UEFA Europa League 2026/27 [SG]",
         "EVENT 02 - 10-Dec 07:55PM-10:00PM - Bournemouth vs Plzen - MD6 UEFA Europa League 2026/27 [SG]",
-        "EVENT 03 - 10-Dec 07:55PM-10:00PM - Milan vs Sunderland - MD6 UEFA Europa League 2026/27 [SG]",
-        "EVENT 06 - 10-Dec 07:55PM-10:00PM - UEFA Conference League 2026/27: Brighton vs Monaco - MD5 [SG]"
+        "EVENT 03 - 10-Dec 07:55PM-10:00PM - Brighton vs Monaco - MD5 UEFA Conference League 2026/27 [SG]",
+        "EVENT 06 - 10-Dec 07:55PM-10:00PM - Milan vs Sunderland - MD6 UEFA Europa League 2026/27 [SG]",
+        "EVENT 02 - 11-Dec 04:55PM-07:00PM - Super Lig 2026/27: Corum vs Amedspor [SG]",
+        "EVENT 03 - 11-Dec 05:20PM-07:25PM - Bundesliga 2 2026/27: Magdeburg vs Nuremberg [SG]"
       ],
       "sections": [],
       "events": []
@@ -365,7 +463,7 @@
         {
           "sport": "️ GOLF",
           "time": "08:30",
-          "name": "AFRASIA BANK MAURITIUS OPEN",
+          "name": "MAURITIUS OPEN",
           "datetime": "2026-12-10 08:30:00",
           "channels": [
             {
@@ -485,7 +583,12 @@
         "BBC Events 01 - no_brand_title: BBC Weather Live - 09/12/2026 05:28 - 23:01",
         "BBC Events 02 - no_brand_title: Princess Diana's Dress Goes Under the Hammer - 09/12/2026 05:35 - 01:23",
         "BBC Events 03 - no_brand_title: Government to Launch National Cyber Action Plan - 09/12/2026 08:53 - 03:56",
-        "BBC Events 07 - no_brand_title: Floods Minister Speaks to BBC Local Radio - 09/12/2026 09:56 - 07:49"
+        "BBC Events 04 - no_brand_title: Conservatives Hold Symbolic Vote on Licence Fee Plans - 09/12/2026 14:41 - 18:30",
+        "BBC Events 07 - no_brand_title: Floods Minister Speaks to BBC Local Radio - 09/12/2026 09:56 - 07:49",
+        "BBC Events 09 - no_brand_title: Princess Diana's 'Revenge Dress' on Auction in New York - 09/12/2026 15:42 - 11:45",
+        "BBC Events 10 - no_brand_title: العالم هذا المساء - 09/12/2026 17:05 - 19:00",
+        "BBC Events 11 - no_brand_title: Girls' Schools and Colleges Final: Coleg Llandrillo v Coleg Gwent - 09/12/2026 16:43 - 19:00",
+        "BBC Events 12 - no_brand_title: Ffeinal Ysgolion a Cholegau Merched: Coleg Llandrillo v Coleg Gwent - 09/12/2026 16:43 - 19:00"
       ],
       "sections": [],
       "events": []
@@ -529,12 +632,13 @@
       "status": "ok",
       "fixtures": [
         "ESPN Event 01 - 09/12/2026 - 18:50 UK / 13:50 ET - Soccer - Spanish LALIGA: Rayo Vallecano vs. Athletic Club (Matchday #8)",
-        "ESPN Event 02 - 09/12/2026 - 19:00 UK / 14:00 ET - Football - NFL: Jacksonville Jaguars vs. Chicago Bears",
-        "ESPN Event 03 - 09/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: Granada vs. Tenerife",
+        "ESPN Event 02 - 09/12/2026 - 18:55 UK / 13:55 ET - Soccer - Spanish LALIGA: En Español-Rayo Vallecano vs. Athletic Club",
+        "ESPN Event 03 - 09/12/2026 - 19:00 UK / 14:00 ET - Football - NFL: Jacksonville Jaguars vs. Chicago Bears",
         "ESPN Event 04 - 09/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: En Español-Granada vs. Tenerife",
         "ESPN Event 05 - 09/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: FC Andorra vs. RCD Mallorca",
         "ESPN Event 06 - 09/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: En Español-FC Andorra vs. RCD Mallorca",
-        "ESPN Event 07 - 09/12/2026 - 22:30 UK / 17:30 ET - Lacrosse - Global Lacrosse Games: Canada vs. Haudenosaunee (W)",
+        "ESPN Event 07 - 09/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: Granada vs. Tenerife",
+        "ESPN Event 08 - 09/12/2026 - 22:30 UK / 17:30 ET - Lacrosse - Global Lacrosse Games: Canada vs. Haudenosaunee (W)",
         "ESPN Event 01 - 10/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: Toronto Maple Leafs vs. Dallas Stars",
         "ESPN Event 02 - 10/12/2026 - 00:30 UK / 19:30 ET - Lacrosse - Global Lacrosse Games: Australia vs. United States (W)",
         "ESPN Event 03 - 10/12/2026 - 01:00 UK / 20:00 ET - Football - High School Football: The St. James Academy (VA) vs. Bishop Gorman (NV)",
@@ -744,54 +848,54 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Paramount+ Event 01 - 16:30 - Uefa Champions League: Slovan Bratislava vs. Shakhtar Donetsk",
-        "Paramount+ Event 02 - 16:30 - Uefa Champions League: Real Betis vs. Como",
-        "Paramount+ Event 04 - 18:00 - Uefa Champions League: Lens vs. Bodø/Glimt",
-        "Paramount+ Event 05 - 18:00 - Uefa Champions League: Liverpool vs. Porto",
-        "Paramount+ Event 06 - 18:00 - Uefa Champions League: Arsenal vs. Real Madrid",
-        "Paramount+ Event 07 - 18:00 - Uefa Champions League: PSV vs. Atlético Madrid",
-        "Paramount+ Event 08 - 18:00 - Uefa Champions League: LASK vs. Fenerbahçe",
-        "Paramount+ Event 09 - 18:00 - Uefa Champions League: Dortmund vs. Inter",
-        "Paramount+ Event 10 - 18:00 - Uefa Champions League: Stuttgart vs. Lille",
+        "Paramount+ Event 01 - 16:30 - UEFA Champions League: Real Betis vs. Como",
+        "Paramount+ Event 02 - 16:30 - UEFA Champions League: Slovan Bratislava vs. Shakhtar Donetsk",
+        "Paramount+ Event 03 - 18:00 - UEFA Champions League: PSV vs. Atlético Madrid",
+        "Paramount+ Event 04 - 18:00 - UEFA Champions League: Lens vs. Bodø/Glimt",
+        "Paramount+ Event 05 - 18:00 - UEFA Champions League: Dortmund vs. Inter",
+        "Paramount+ Event 06 - 18:00 - UEFA Champions League: Arsenal vs. Real Madrid",
+        "Paramount+ Event 07 - 18:00 - UEFA Champions League: Liverpool vs. Porto",
+        "Paramount+ Event 08 - 18:00 - UEFA Champions League: Stuttgart vs. Lille",
+        "Paramount+ Event 09 - 18:00 - UEFA Champions League: LASK vs. Fenerbahçe",
         "Paramount+ Event 11 - 19:05 - English Football League: Lincoln City vs. Stoke City",
         "Paramount+ Event 12 - 19:20 - English Football League: Southampton vs. Burnley",
         "Paramount+ Event 01 - 14:50 - Uefa Europa Conference League: Kairat Almaty vs. Craiova",
-        "Paramount+ Event 02 - 16:30 - Uefa Europa League: Anderlecht vs. Hoffenheim",
-        "Paramount+ Event 03 - 16:30 - Uefa Europa League: Ararat-Armenia vs. NEC Nijmegen",
+        "Paramount+ Event 02 - 16:30 - Uefa Europa Conference League: Brann vs. Braga",
+        "Paramount+ Event 03 - 16:30 - Uefa Europa Conference League: Getafe vs. Inter Escaldes",
         "Paramount+ Event 04 - 16:30 - Uefa Europa League: Rennes vs. Dinamo Zagreb",
-        "Paramount+ Event 05 - 16:30 - Uefa Europa League: Jagiellonia Białystok vs. Crystal Palace",
-        "Paramount+ Event 06 - 16:30 - Uefa Europa League: Hapoel Beer-Sheva vs. Juventus",
-        "Paramount+ Event 07 - 16:30 - Uefa Europa League: Marseille vs. Celta Vigo",
-        "Paramount+ Event 08 - 16:30 - Uefa Europa League: Omonia vs. Celtic",
-        "Paramount+ Event 10 - 16:30 - Uefa Europa League: AZ Alkmaar vs. Sturm Graz",
-        "Paramount+ Event 11 - 16:30 - Uefa Europa Conference League: L. Red Imps vs. FC Midtjylland",
-        "Paramount+ Event 12 - 16:30 - Uefa Europa Conference League: Freiburg vs. Panathinaikos",
-        "Paramount+ Event 13 - 16:30 - Uefa Europa Conference League: Trabzonspor vs. Jablonec",
-        "Paramount+ Event 14 - 16:30 - Uefa Europa Conference League: Getafe vs. Inter Escaldes",
-        "Paramount+ Event 15 - 16:30 - Uefa Europa Conference League: Riga FC vs. Atalanta",
-        "Paramount+ Event 16 - 16:30 - Uefa Europa Conference League: Brann vs. Braga",
-        "Paramount+ Event 17 - 16:30 - Uefa Europa Conference League: FC Iberia Tbilisi vs. Crvena Zvezda",
-        "Paramount+ Event 18 - 16:30 - Uefa Europa Conference League: Copenhagen vs. FC Lugano",
-        "Paramount+ Event 19 - 16:30 - Uefa Europa Conference League: KuPS Kuopio vs. CSKA Sofia",
-        "Paramount+ Event 20 - 19:20 - Uefa Europa League: Milan vs. Sunderland",
-        "Paramount+ Event 21 - 19:20 - Uefa Europa League: Bayer Leverkusen vs. Beşiktaş",
-        "Paramount+ Event 22 - 19:20 - Uefa Europa League: Real Sociedad vs. Torreense",
-        "Paramount+ Event 23 - 19:20 - Uefa Europa League: Levski Sofia vs. Lillestrøm",
-        "Paramount+ Event 24 - 19:20 - Uefa Europa League: AFC Bournemouth vs. Viktoria Plzeň",
-        "Paramount+ Event 25 - 19:20 - Uefa Europa League: Lyon vs. Union Saint-Gilloise",
-        "Paramount+ Event 26 - 19:20 - Uefa Europa League: Benfica vs. OFI Crete",
-        "Paramount+ Event 27 - 19:20 - Uefa Europa League: RB Salzburg vs. Sparta Praha",
-        "Paramount+ Event 28 - 19:20 - Uefa Europa League: Lech Poznań vs. Ferencváros",
-        "Paramount+ Event 29 - 19:20 - Uefa Europa League: Celje vs. Olympiacos",
-        "Paramount+ Event 30 - 19:20 - Uefa Europa Conference League: AGF Aarhus vs. FC Twente",
-        "Paramount+ Event 31 - 19:20 - Uefa Europa Conference League: Brighton vs. Monaco",
-        "Paramount+ Event 32 - 19:20 - Uefa Europa Conference League: FC Thun vs. KAA Gent",
-        "Paramount+ Event 33 - 19:20 - Uefa Europa Conference League: K. Sint-Truidense vs. Ajax",
-        "Paramount+ Event 34 - 19:20 - Uefa Europa Conference League: Mjällby vs. Pafos",
-        "Paramount+ Event 35 - 19:20 - Uefa Europa Conference League: Hajduk Split vs. FC Nordsjælland",
-        "Paramount+ Event 36 - 19:20 - Uefa Europa Conference League: Egnatia vs. Kauno Žalgiris",
-        "Paramount+ Event 37 - 19:20 - Uefa Europa Conference League: Heart of Midlothian vs. FK Borac",
-        "Paramount+ Event 38 - 19:20 - English Football League: Leicester City vs. Sheffield Wednesday",
+        "Paramount+ Event 05 - 16:30 - Uefa Europa Conference League: Riga FC vs. Atalanta",
+        "Paramount+ Event 06 - 16:30 - Uefa Europa League: AZ Alkmaar vs. Sturm Graz",
+        "Paramount+ Event 08 - 16:30 - Uefa Europa Conference League: FC Iberia Tbilisi vs. Crvena Zvezda",
+        "Paramount+ Event 09 - 16:30 - Uefa Europa League: Marseille vs. Celta Vigo",
+        "Paramount+ Event 10 - 16:30 - Uefa Europa Conference League: KuPS Kuopio vs. CSKA Sofia",
+        "Paramount+ Event 11 - 16:30 - Uefa Europa League: Ararat-Armenia vs. NEC Nijmegen",
+        "Paramount+ Event 12 - 16:30 - Uefa Europa Conference League: Trabzonspor vs. Jablonec",
+        "Paramount+ Event 13 - 16:30 - Uefa Europa League: Hapoel Beer-Sheva vs. Juventus",
+        "Paramount+ Event 14 - 16:30 - Uefa Europa Conference League: Freiburg vs. Panathinaikos",
+        "Paramount+ Event 15 - 16:30 - Uefa Europa League: Jagiellonia Białystok vs. Crystal Palace",
+        "Paramount+ Event 16 - 16:30 - Uefa Europa League: Omonia vs. Celtic",
+        "Paramount+ Event 17 - 16:30 - Uefa Europa Conference League: Copenhagen vs. FC Lugano",
+        "Paramount+ Event 18 - 16:30 - Uefa Europa League: Celje vs. Olympiacos",
+        "Paramount+ Event 19 - 16:30 - Uefa Europa Conference League: L. Red Imps vs. FC Midtjylland",
+        "Paramount+ Event 20 - 16:30 - Uefa Europa League: Anderlecht vs. Hoffenheim",
+        "Paramount+ Event 21 - 19:20 - Uefa Europa Conference League: Heart of Midlothian vs. FK Borac",
+        "Paramount+ Event 22 - 19:20 - Uefa Europa League: RB Salzburg vs. Sparta Praha",
+        "Paramount+ Event 23 - 19:20 - Uefa Europa Conference League: K. Sint-Truidense vs. Ajax",
+        "Paramount+ Event 24 - 19:20 - Uefa Europa Conference League: Mjällby vs. Pafos",
+        "Paramount+ Event 25 - 19:20 - Uefa Europa Conference League: Egnatia vs. Kauno Žalgiris",
+        "Paramount+ Event 26 - 19:20 - Uefa Europa League: Levski Sofia vs. Lillestrøm",
+        "Paramount+ Event 27 - 19:20 - Uefa Europa Conference League: FC Thun vs. KAA Gent",
+        "Paramount+ Event 28 - 19:20 - Uefa Europa League: AFC Bournemouth vs. Viktoria Plzeň",
+        "Paramount+ Event 29 - 19:20 - Uefa Europa League: Milan vs. Sunderland",
+        "Paramount+ Event 30 - 19:20 - Uefa Europa League: Bayer Leverkusen vs. Beşiktaş",
+        "Paramount+ Event 31 - 19:20 - Uefa Europa Conference League: AGF Aarhus vs. FC Twente",
+        "Paramount+ Event 32 - 19:20 - English Football League: Leicester City vs. Sheffield Wednesday",
+        "Paramount+ Event 33 - 19:20 - Uefa Europa League: Lech Poznań vs. Ferencváros",
+        "Paramount+ Event 34 - 19:20 - Uefa Europa Conference League: Hajduk Split vs. FC Nordsjælland",
+        "Paramount+ Event 35 - 19:20 - Uefa Europa League: Benfica vs. OFI Crete",
+        "Paramount+ Event 36 - 19:20 - Uefa Europa League: Lyon vs. Union Saint-Gilloise",
+        "Paramount+ Event 37 - 19:20 - Uefa Europa Conference League: Brighton vs. Monaco",
+        "Paramount+ Event 38 - 19:20 - Uefa Europa League: Real Sociedad vs. Torreense",
         "Paramount+ Event 02 - 18:20 - Barclays Womens Super League: Everton vs. Arsenal",
         "Paramount+ Event 03 - 18:20 - Barclays Womens Super League: Tottenham vs. Charlton Athletic",
         "Paramount+ Event 04 - 19:05 - Serie A: Udinese vs. Frosinone",
@@ -935,7 +1039,7 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Plymouth vs Peterborough",
+        "Sky Sports+ 1 | Plymouth vs Peterborough",
         "Preston vs Middlesbrough",
         "Arsenal vs Bournemouth",
         "Hull vs Spurs",
@@ -968,8 +1072,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 01 : The JD Bunkis Podcast: Dec. 9 - Wed 09/12 2:00pm",
-        "Sportsnet 02 : The Raptors Show: Dec. 9 - Wed 09/12 4:00pm",
         "Sportsnet 03 : The FAN Hockey Show: Dec. 9 - Wed 09/12 5:00pm",
         "Sportsnet 01 : Frankly Hockey: Dec. 9 - Wed 09/12 7:00pm",
         "Sportsnet 02 : Real Kyper & Bourne: Dec. 9 - Wed 09/12 9:00pm",
@@ -991,7 +1093,8 @@
         "Sportsnet 08 : Edmonton @ Buffalo - Fri 11/12 12:00am",
         "Sportsnet 09 : French Language Broadcast: Anaheim @ Montreal - Fri 11/12 12:00am",
         "Sportsnet 07 : French Language Broadcast: Vegas @ Ottawa - Fri 11/12 12:00am",
-        "Sportsnet 03 : Minnesota @ Columbus - Fri 11/12 12:00am"
+        "Sportsnet 03 : Minnesota @ Columbus - Fri 11/12 12:00am",
+        "Sportsnet 11 : New York @ Charlotte - Fri 11/12 12:00am"
       ],
       "sections": [],
       "events": []
@@ -1002,8 +1105,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Stan 02 : Seoul E-Land v Gwangju - K League Play-off 2026 - Wed 09/12 9:54am",
-        "Stan 01 : Arsenal U19 v Real Madrid U19 - UEFA Youth League 2026/2027 - Wed 09/12 12:56pm",
         "Stan 03 : Real Betis v Como - UEFA Champions League Matchday 6 2026/2027 - Wed 09/12 5:41pm",
         "Stan 02 : Slovan Bratislava v Shakhtar Donetsk - UEFA Champions League Matchday 6 2026/2027 - Wed 09/12 5:41pm",
         "Stan 01 : Football Zone: MD6 Thursday - UEFA Champions League 2026/27 - Wed 09/12 7:41pm",
