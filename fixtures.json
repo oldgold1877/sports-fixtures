@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-10T01:15:42.228623+00:00",
+  "scraped_at": "2026-12-10T06:33:30.120810+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -9,57 +9,8 @@
       "fixtures": [],
       "sections": [
         {
-          "section": "Sports Scene",
-          "entries": [
-            {
-              "type": "date",
-              "text": "Thursday 10 December 2026"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 03 - 01:00-03:00 - AEW Dynamite 1080p"
-            }
-          ]
-        },
-        {
           "section": "Live Events",
           "entries": [
-            {
-              "type": "fixture",
-              "text": "UEFA | 01 - Real Betis vs Como 10:45pm"
-            },
-            {
-              "type": "fixture",
-              "text": "UEFA | 02 - Slovan Bratislava vs Shakhtar Donetsk 10:45pm"
-            },
-            {
-              "type": "fixture",
-              "text": "UEFA | 03 - Arsenal vs Real Madrid 1:00am"
-            },
-            {
-              "type": "fixture",
-              "text": "UEFA | 04 - Borussia Dortmund vs Inter Milan 1:00am"
-            },
-            {
-              "type": "fixture",
-              "text": "UEFA | 05 - LASK vs Fenerbahçe 1:00am"
-            },
-            {
-              "type": "fixture",
-              "text": "UEFA | 06 - Lens vs Bodø / Glimt 1:00am"
-            },
-            {
-              "type": "fixture",
-              "text": "UEFA | 07 - Liverpool vs Porto 1:00am"
-            },
-            {
-              "type": "fixture",
-              "text": "UEFA | 08 - PSV vs Atlético Madrid 1:00am"
-            },
-            {
-              "type": "fixture",
-              "text": "UEFA | 09 - Stuttgart vs Lille 1:00am"
-            },
             {
               "type": "fixture",
               "text": "UEFA | 10 - UCL GOALS SHOW"
@@ -642,9 +593,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "BBC Events 02 - no_brand_title: Princess Diana's Dress Goes Under the Hammer - 09/12/2026 05:35 - 01:23",
-        "BBC Events 03 - no_brand_title: Government to Launch National Cyber Action Plan - 09/12/2026 08:53 - 03:56",
-        "BBC Events 04 - Movies with Ali Plumb: The Story So Far: The Best of, Part 4 - 09/12/2026 22:30 - 02:00",
+        "BBC Events 02 - no_brand_title: AI is Fighting Crime - Should it? - 10/12/2026 05:24 - 02:03",
+        "BBC Events 03 - UEFA Champions League: Match of the Day: Matchday 6 - 10/12/2026 06:00 - 12:00",
         "BBC Events 07 - no_brand_title: Floods Minister Speaks to BBC Local Radio - 09/12/2026 09:56 - 07:49",
         "BBC Events 09 - no_brand_title: Princess Diana's 'Revenge Dress' on Auction in New York - 09/12/2026 15:42 - 11:45"
       ],
@@ -685,12 +635,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 09/12/2026 - 22:30 UK / 17:30 ET - Lacrosse - Global Lacrosse Games: Canada vs. Haudenosaunee (W)",
-        "ESPN Event 02 - 10/12/2026 - 00:30 UK / 19:30 ET - Lacrosse - Global Lacrosse Games: Australia vs. United States (W)",
-        "ESPN Event 04 - 10/12/2026 - 01:00 UK / 20:00 ET - Football - NFL: Buffalo Bills vs. New England Patriots",
-        "ESPN Event 06 - 10/12/2026 - 01:00 UK / 20:00 ET - Basketball - NBA G League: Memphis Hustle vs. Austin Spurs",
-        "ESPN Event 03 - 10/12/2026 - 01:00 UK / 20:00 ET - Football - High School Football: The St. James Academy (VA) vs. Bishop Gorman (NV)",
-        "ESPN Event 05 - 10/12/2026 - 01:00 UK / 20:00 ET - Basketball - NBA G League: Santa Cruz Warriors vs. Salt Lake City Stars",
         "ESPN Event 01 - 10/12/2026 - 06:00 UK / 01:00 ET - Football - NFL: Cincinnati Bengals vs. Cleveland Browns",
         "ESPN Event 01 - 10/12/2026 - 22:30 UK / 17:30 ET - Lacrosse - Global Lacrosse Games: Australia vs. Canada (M)",
         "ESPN Event 02 - 10/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Chicago Blackhawks vs. Winnipeg Jets",
@@ -733,7 +677,32 @@
         "ESPN Event 01 - 12/12/2026 - 02:00 UK / 21:00 ET - Football - NCAA Football: Mercer vs. Montana State (Quarterfinal)",
         "ESPN Event 07 - 12/12/2026 - 02:30 UK / 21:30 ET - Hockey - NHL: Los Angeles Kings vs. San Jose Sharks",
         "ESPN Event 10 - 12/12/2026 - 02:30 UK / 21:30 ET - Basketball - Boys High School Basketball: Bartlett (TN) vs. Vashon (MO)",
-        "ESPN Event 02 - 12/12/2026 - 03:55 UK / 22:55 ET - Soccer - Australian A-League Men: Auckland FC vs. Sydney FC"
+        "ESPN Event 02 - 12/12/2026 - 03:55 UK / 22:55 ET - Soccer - Australian A-League Men: Auckland FC vs. Sydney FC",
+        "ESPN Event 03 - 12/12/2026 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Men: Central Coast Mariners FC vs. Brisbane Roar FC",
+        "ESPN Event 04 - 12/12/2026 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Women: Canberra United vs. Wellington Phoenix",
+        "ESPN Event 01 - 12/12/2026 - 06:00 UK / 01:00 ET - Football - NFL: NFL Football: 2026 Week 1 San Francisco 49ers vs. Los Angeles Rams",
+        "ESPN Event 02 - 12/12/2026 - 08:35 UK / 03:35 ET - Soccer - Australian A-League Men: Melbourne Victory vs. Newcastle Jets",
+        "ESPN Event 05 - 12/12/2026 - 08:55 UK / 03:55 ET - Soccer - Australian A-League Women: Perth Glory vs. Melbourne City FC",
+        "ESPN Event 01 - 12/12/2026 - 11:00 UK / 06:00 ET - Football - NFL: NFL Football: 2026 Week 14 Minnesota Vikings vs. New England Patriots",
+        "ESPN Event 02 - 12/12/2026 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA: Levante UD vs. D. Alaves (Matchday #16)",
+        "ESPN Event 03 - 12/12/2026 - 12:55 UK / 07:55 ET - Soccer - Spanish LALIGA: En Español-Levante UD vs. D. Alavés (Fecha #16)",
+        "ESPN Event 04 - 12/12/2026 - 13:00 UK / 08:00 ET - Soccer - German 3. Liga: MSV Duisburg vs. Rot-Weiss Essen",
+        "ESPN Event 05 - 12/12/2026 - 13:30 UK / 08:30 ET - Football - NFL: Jacksonville Jaguars vs. Chicago Bears",
+        "ESPN Event 01 - 12/12/2026 - 15:00 UK / 10:00 ET - Soccer - Spanish LALIGA: En Español-Villarreal CF vs. Rayo Vallecano (Fecha #16)",
+        "ESPN Event 06 - 12/12/2026 - 15:05 UK / 10:05 ET - Soccer - Spanish LALIGA: Villarreal CF vs. Rayo Vallecano (Matchday #16)",
+        "ESPN Event 07 - 12/12/2026 - 15:30 UK / 10:30 ET - Soccer - German 3. Liga: SV Meppen vs. Preussen Munster",
+        "ESPN Event 02 - 12/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: Youngstown State vs. South Dakota State (Quarterfinal)",
+        "ESPN Event 03 - 12/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: Endicott vs. Cortland (Quarterfinal)",
+        "ESPN Event 04 - 12/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: Wisconsin-Platteville vs. Baldwin Wallace (Quarterfinal)",
+        "ESPN Event 08 - 12/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: UNC Pembroke vs. #1 Ferris State (Semifinal)",
+        "ESPN Event 09 - 12/12/2026 - 17:00 UK / 12:00 ET - Football - NFL: Kansas City Chiefs vs. Cincinnati Bengals",
+        "ESPN Event 10 - 12/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: Prairie View A&M vs. South Carolina State",
+        "ESPN Event 11 - 12/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: En Español-Prairie View A&M vs. South Carolina State",
+        "ESPN Event 12 - 12/12/2026 - 17:00 UK / 12:00 ET - Soccer - Spanish LALIGA: Malaga CF vs. FC Barcelona (Matchday #16)",
+        "ESPN Event 13 - 12/12/2026 - 17:15 UK / 12:15 ET - Soccer - Spanish LALIGA: En Español-Malaga CF vs. FC Barcelona (Fecha #16)",
+        "ESPN Event 05 - 12/12/2026 - 17:30 UK / 12:30 ET - Hockey - NHL: Montreal Canadiens vs. Columbus Blue Jackets",
+        "ESPN Event 14 - 12/12/2026 - 18:00 UK / 13:00 ET - Football - NCAA Football: Linfield vs. Wheaton (Quarterfinal)",
+        "ESPN Event 15 - 12/12/2026 - 18:00 UK / 13:00 ET - Football - NCAA Football: Saint John's (MN) vs. Wisconsin-Whitewater (Quarterfinal)"
       ],
       "sections": [],
       "events": []
@@ -834,9 +803,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Detroit Red Wings at New Jersey Devils - Thu 10/12 12:00am",
-        "Toronto Maple Leafs at Dallas Stars - Thu 10/12 12:30am",
-        "San Jose Sharks at Los Angeles Kings - Thu 10/12 02:30am",
         "Anaheim Ducks at Montreal Canadiens - Fri 11/12 12:00am",
         "Boston Bruins at Tampa Bay Lightning - Fri 11/12 12:00am",
         "Calgary Flames at New York Islanders - Fri 11/12 12:00am",
@@ -853,7 +819,10 @@
         "New York Rangers at Detroit Red Wings - Sat 12/12 12:00am",
         "Los Angeles Kings at San Jose Sharks - Sat 12/12 03:00am",
         "Montreal Canadiens at Columbus Blue Jackets - Sat 12/12 06:00pm",
-        "New Jersey Devils at Boston Bruins - Sat 12/12 06:00pm"
+        "New Jersey Devils at Boston Bruins - Sat 12/12 06:00pm",
+        "Pittsburgh Penguins at Tampa Bay Lightning - Sat 12/12 08:30pm",
+        "Winnipeg Jets at Minnesota Wild - Sat 12/12 08:30pm",
+        "Vegas Golden Knights at Toronto Maple Leafs - Sun 13/12 12:00am"
       ],
       "sections": [],
       "events": []
@@ -993,7 +962,7 @@
     {
       "name": "RUGBY EVENTS",
       "type": "plain",
-      "last_updated": "Last updated: Wed 09 Dec 2026 05:00:04 UK",
+      "last_updated": "Last updated: Thu 10 Dec 2026 05:00:02 UK",
       "status": "ok",
       "fixtures": [
         "FloSports 01 - French Top 14: Stade Francais vs Northampton Saints - 11 Dec 20:00 UK / 15:00 ET / 12:00 PT",
@@ -1025,9 +994,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 1st Test D2 - 01:30 10/12/2026",
-        "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 1st Test D2 - 01:30 10/12/2026",
-        "Sky Sport 2 - LIVE: White Ferns v Bangladesh: 1st T20 - 02:30 10/12/2026",
         "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 1st Test D3 - 01:30 11/12/2026",
         "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 1st Test D3 - 01:30 11/12/2026",
         "Sky Sport 2 - LIVE: ALW: Adelaide Utd v Sydney FC - 05:45 11/12/2026",
@@ -1104,6 +1070,8 @@
         "Arsenal vs Bournemouth",
         "Hull vs Spurs",
         "Barnsley vs Mk Dons",
+        "Sydney Thunder vs Adelaide Strikers",
+        "Palace vs Sunderland",
         "Qpr vs Watford",
         "Sunderland vs Forest",
         "Colchester vs Port Vale",
@@ -1129,9 +1097,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 03 : Detroit @ New Jersey - Thu 10/12 12:00am",
-        "Sportsnet 02 : San Jose @ Los Angeles - Thu 10/12 2:30am",
-        "Sportsnet 01 : Seattle @ San Jose - Thu 10/12 3:00am",
         "Sportsnet 01 : Sportsnet Central: Dec. 9 - Thu 10/12 10:00am",
         "Sportsnet 01 : The JD Bunkis Podcast: Dec. 10 - Thu 10/12 2:00pm",
         "Sportsnet 02 : The Raptors Show: Dec. 10 - Thu 10/12 4:00pm",
@@ -1151,7 +1116,12 @@
         "Sportsnet 12 : Pittsburgh @ Florida - Fri 11/12 12:00am",
         "Sportsnet 13 : Vegas @ Ottawa - Fri 11/12 12:00am",
         "Sportsnet 14 : Toronto @ Milwaukee - Fri 11/12 12:30am",
-        "Sportsnet 15 : UFC 335 Pre-Fight Press Conference - Fri 11/12 12:50am"
+        "Sportsnet 15 : UFC 335 Pre-Fight Press Conference - Fri 11/12 12:50am",
+        "Sportsnet 16 : TNA iMPACT! - Fri 11/12 1:00am",
+        "Sportsnet 02 : Nashville @ Vancouver - Fri 11/12 2:00am",
+        "Sportsnet 17 : St. Louis @ Utah - Fri 11/12 2:00am",
+        "Sportsnet 18 : Washington @ Seattle - Fri 11/12 2:30am",
+        "Sportsnet 01 : Sportsnet Central: Dec. 10 - Fri 11/12 10:00am"
       ],
       "sections": [],
       "events": []
@@ -1204,6 +1174,7 @@
         "Stan 03 : Cerezo Osaka v Machida Zelvia - J.League 2026 - Sat 12/12 4:56am",
         "Stan 01 : Gwangju v Seoul E-Land - K League Play-off 2026 - Sat 12/12 4:56am",
         "Stan 02 : Gamba Osaka v Tokyo Verdy - J.League 2026 - Sat 12/12 6:56am",
+        "Stan 08 : Chelsea v London City Lionesses - WSL 2026/27 - Sat 12/12 12:36pm",
         "Stan 01 : Goal Rush: Liverpool v Leeds United • 13 Dec - Premier League 2026/2027 - Sat 12/12 2:01pm",
         "Stan 04 : Fulham v Brentford - Premier League Matchweek 15 2026/2027 - Sat 12/12 2:51pm",
         "Stan 03 : Ipswich Town v Newcastle United - Premier League Matchweek 15 2026/2027 - Sat 12/12 2:51pm",
@@ -1217,7 +1188,11 @@
         "Stan 01 : Nagoya Grampus v Mito - J.League 2026 - Sun 13/12 5:56am",
         "Stan 03 : Crystal Palace v Manchester City - WSL 2026/27 - Sun 13/12 11:51am",
         "Stan 02 : Manchester United v Brighton & Hove Albion - WSL 2026/27 - Sun 13/12 11:51am",
-        "Stan 01 : Women's Elite: Glasgow - UCI Cyclo-cross World Cup 2026/27 - Sun 13/12 12:31pm"
+        "Stan 01 : Women's Elite: Glasgow - UCI Cyclo-cross World Cup 2026/27 - Sun 13/12 12:31pm",
+        "Stan 04 : Goal Rush: Arsenal v Bournemouth • 14 Dec - Premier League 2026/2027 - Sun 13/12 1:01pm",
+        "Stan 06 : Arsenal v Bournemouth - Premier League Matchweek 15 2026/2027 - Sun 13/12 1:51pm",
+        "Stan 05 : Brighton & Hove Albion v Everton - Premier League Matchweek 15 2026/2027 - Sun 13/12 1:51pm",
+        "Stan 07 : Sunderland v Nottingham Forest - Premier League Matchweek 15 2026/2027 - Sun 13/12 1:51pm"
       ],
       "sections": [],
       "events": []
@@ -1237,8 +1212,13 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "TSN 05 : NCAA Women's Hockey: Penn State vs. Princeton - Wed 09/12 11:00pm",
-        "TSN 02 : 2026 Global Lacrosse Games: Women's Day #1 - USA vs. Australia - Thu 10/12 12:30am"
+        "TSN 02 : Pat McAfee Show - Thu 10/12 5:00pm",
+        "TSN 01 : Rich Eisen Show - Thu 10/12 5:00pm",
+        "TSN 03 : 2026 Global Lacrosse Games: Men's Day #2 -  Canada vs. Australia - Thu 10/12 10:30pm",
+        "TSN 01 : NCAA Women's Soccer - SF#1: Notre Dame vs. Vanderbilt - Thu 10/12 11:00pm",
+        "TSN 02 : NCAA Men's Hockey: Vermont vs. St. Lawrence - Fri 11/12 12:00am",
+        "TSN 04 : 2026 Global Lacrosse Games: Men's Day #2 - Haudenosaunee vs. USA - Fri 11/12 12:30am",
+        "TSN 05 : NCAA Women's Soccer - SF#2: Duke vs. Wake Forest - Fri 11/12 1:30am"
       ],
       "sections": [],
       "events": []
