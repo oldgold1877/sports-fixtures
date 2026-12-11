@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-11T12:01:08.651379+00:00",
+  "scraped_at": "2026-12-11T18:00:54.558068+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -12,8 +12,24 @@
           "section": "Sports Scene",
           "entries": [
             {
+              "type": "date",
+              "text": "Friday 11 December 2026"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 09 - 20:00-22:00 - EFL Championship: Bolton Wanderers vs Wrexham 1080p"
+            },
+            {
+              "type": "date",
+              "text": "Additional"
+            },
+            {
               "type": "fixture",
               "text": "SPORTS SCENE 12 -  TAOM SHOOT OUT 2026 — start Wed 09/12 1:00pm — end Sun 13/12 2:00am"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 02 - 17:30:20:00 - Boxing: Fury Vs Joshua Prelims (First 4 Fights ONLY)"
             }
           ]
         },
@@ -23,6 +39,38 @@
             {
               "type": "fixture",
               "text": "THE BELOW ARE LIVE DURING SESSION TIME ONLY"
+            },
+            {
+              "type": "fixture",
+              "text": "LIVE EVENT 01 - 1:30pmONE Friday Fights 182 Dedduanglek v Dotsenko"
+            },
+            {
+              "type": "fixture",
+              "text": "LIVE EVENT 02 - 6:30pmAres 46"
+            },
+            {
+              "type": "fixture",
+              "text": "LIVE EVENT 03 - 6pm Fury v Joshua"
+            },
+            {
+              "type": "fixture",
+              "text": "LIVE EVENT 04 - (HD) Fury v Joshua"
+            },
+            {
+              "type": "fixture",
+              "text": "LIVE EVENT 05 - 7pm BKFC 97 Henry v Collard"
+            },
+            {
+              "type": "fixture",
+              "text": "LIVE EVENT 06 - 8pm GCW Home for the Hellidays"
+            },
+            {
+              "type": "fixture",
+              "text": "LIVE EVENT 07 - 9pm Gamebred FC"
+            },
+            {
+              "type": "fixture",
+              "text": "LIVE EVENT 08 - 12:30amUSAC Night of Champions"
             }
           ]
         }
@@ -35,11 +83,10 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "EVENT 01 - 11-Dec 04:55PM-07:00PM - Super Lig 2026/27: Corum vs Amedspor [SG]",
-        "EVENT 02 - 11-Dec 05:20PM-07:25PM - Bundesliga 2 2026/27: Magdeburg vs Nuremberg [SG]",
-        "EVENT 01 - 11-Dec 07:22PM-09:30PM - LaLiga 2 2026/27: Almeria vs Albacete [SG]",
-        "EVENT 03 - 11-Dec 07:25PM-09:30PM - Bundesliga 2026/27: Hamburg vs Schalke [SG]",
-        "EVENT 02 - 11-Dec 07:55PM-10:00PM - LaLiga 2026/27: Elche vs Sevilla [SG]",
+        "EVENT 02 - 11-Dec 04:55PM-07:00PM - Super Lig 2026/27: Corum vs Amedspor [SG]",
+        "EVENT 01 - 11-Dec 07:20PM-09:30PM - Bundesliga 2026/27: Hamburg vs Schalke [SG]",
+        "EVENT 02 - 11-Dec 07:22PM-09:30PM - LaLiga 2 2026/27: Almeria vs Albacete [SG]",
+        "EVENT 03 - 11-Dec 07:55PM-10:00PM - LaLiga 2026/27: Elche vs Sevilla [SG]",
         "EVENT 03 - 12-Dec 09:00AM-11:00AM - East Asia Super League 2026/27 Fubon Braves vs Hou Chon [SG]",
         "EVENT 01 - 12-Dec 11:50AM-02:00PM - Bundesliga 2 2026/27: Hertha vs Darmstadt [SG]",
         "EVENT 04 - 12-Dec 12:35PM-02:45PM - Women's Super League 2026/27: Chelsea vs London City Lionesses [SG]",
@@ -48,15 +95,29 @@
         "EVENT 07 - 12-Dec 02:50PM-05:00PM - Fulham vs Brentford (MW15) - Premier League 2026/27 [SG]",
         "EVENT 08 - 12-Dec 02:50PM-05:00PM - Ipswich Town vs Newcastle United (MW15) - Premier League 2026/27 [SG]",
         "EVENT 09 - 12-Dec 02:50PM-05:20PM - Liverpool v Leeds United (MW15) (Goal Rush) [SG]",
-        "EVENT 10 - 12-Dec 02:50PM-05:00PM - Liverpool vs Leeds United (MW15) (121226) - Premier League 2026/27 [SG]",
+        "EVENT 10 - 12-Dec 02:50PM-05:00PM - Liverpool vs Leeds United (MW15) - Premier League 2026/27 [SG]",
         "EVENT 02 - 12-Dec 03:10PM-05:25PM - LaLiga 2026/27: Villarreal vs Rayo Vallecano [SG]",
+        "EVENT 01 - 12-Dec 04:48PM-07:00PM - FIFA Intercontinental Cup 2026: Palmeiras vs Sundowns - Challenger Cup [SG]",
         "EVENT 03 - 12-Dec 05:20PM-07:25PM - Bundesliga 2026/27: Monchengladbach vs Frankfurt [SG]",
         "EVENT 04 - 12-Dec 05:20PM-07:30PM - Manchester City v Chelsea (MW15) [SG]",
         "EVENT 05 - 12-Dec 05:25PM-07:40PM - LaLiga 2026/27: Malaga vs Barcelona [SG]",
         "EVENT 01 - 12-Dec 07:25PM-09:30PM - Bundesliga 2 2026/27: Dynamo Dresden vs Energie Cottbus [SG]",
         "EVENT 03 - 12-Dec 07:52PM-10:00PM - LaLiga 2 2026/27: Las Palmas vs Celta Fortuna [SG]",
         "EVENT 04 - 12-Dec 07:55PM-10:00PM - LaLiga 2026/27: Real Betis vs Racing de Santander [SG]",
-        "EVENT 02 - 13-Dec 02:00AM-05:30AM - UFC 2026 UFC 335: Oliveira vs Lopes (131226) [SG]"
+        "EVENT 02 - 13-Dec 02:00AM-05:30AM - UFC 2026 UFC 335: Oliveira vs Lopes [SG]",
+        "EVENT 01 - 13-Dec 12:20PM-02:25PM - Bundesliga 2 2026/27: Greuther Furth vs Wolfsburg [SG]",
+        "EVENT 04 - 13-Dec 12:52PM-03:00PM - LaLiga 2 2026/27: Eibar vs Sporting Gijon [SG]",
+        "EVENT 05 - 13-Dec 12:55PM-03:10PM - LaLiga 2026/27: Atletico Madrid vs Valencia [SG]",
+        "EVENT 02 - 13-Dec 01:50PM-04:20PM - Arsenal v Bournemouth (MW15) (Goal Rush) [SG]",
+        "EVENT 07 - 13-Dec 01:50PM-04:00PM - Arsenal vs Bournemouth (MW15) - Premier League 2026/27 [SG]",
+        "EVENT 08 - 13-Dec 01:50PM-04:00PM - Brighton and Hove Albion vs Everton (MW15) - Premier League 2026/27 [SG]",
+        "EVENT 09 - 13-Dec 01:50PM-04:00PM - Sunderland vs Nottingham Forest (MW15) - Premier League 2026/27 [SG]",
+        "EVENT 06 - 13-Dec 02:25PM-04:25PM - Bundesliga 2026/27: Mainz vs Freiburg [SG]",
+        "EVENT 01 - 13-Dec 03:10PM-05:25PM - LaLiga 2026/27: Deportivo vs Athletic Bilbao [SG]",
+        "EVENT 04 - 13-Dec 03:55PM-06:00PM - Super Lig 2026/27: Fenerbahce vs Trabzonspor [SG]",
+        "EVENT 05 - 13-Dec 04:20PM-06:50PM - Coventry City v Aston Villa (MW15) [SG]",
+        "EVENT 07 - 13-Dec 04:25PM-06:25PM - Bundesliga 2026/27: Hoffenheim vs Bayern [SG]",
+        "EVENT 02 - 13-Dec 05:25PM-07:40PM - LaLiga 2026/27: Real Sociedad vs Getafe [SG]"
       ],
       "sections": [],
       "events": []
@@ -376,32 +437,14 @@
           "time": "15:00",
           "name": "LIVERPOOL FC - LEEDS UNITED",
           "datetime": "2026-12-12 15:00:00",
-          "channels": [
-            {
-              "name": "USA NETWORK",
-              "category": "TV | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "FOOTBALL",
           "time": "17:00",
           "name": "SOUTH CAROLINA STATE - PRAIRIE VIEW A&M",
           "datetime": "2026-12-12 17:00:00",
-          "channels": [
-            {
-              "name": "ABC",
-              "category": "TV | USA & CANADA"
-            },
-            {
-              "name": "TSN 5",
-              "category": "SPORT | USA & CANADA"
-            },
-            {
-              "name": "ESPN",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "FOOTBALL",
@@ -420,12 +463,7 @@
           "time": "17:30",
           "name": "MáLAGA - FC BARCELONA",
           "datetime": "2026-12-12 17:30:00",
-          "channels": [
-            {
-              "name": "TSN 4",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "FOOTBALL",
@@ -600,40 +638,21 @@
           "time": "19:30",
           "name": "UCONN - TENNESSEE",
           "datetime": "2026-12-12 19:30:00",
-          "channels": [
-            {
-              "name": "FOX",
-              "category": "TV | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "BASKETBALL",
           "time": "20:00",
           "name": "TEXAS A&M - FLORIDA STATE",
           "datetime": "2026-12-12 20:00:00",
-          "channels": [
-            {
-              "name": "ESPNU",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "BASKETBALL",
           "time": "20:30",
           "name": "ALABAMA - ST. JOHN'S",
           "datetime": "2026-12-12 20:30:00",
-          "channels": [
-            {
-              "name": "ESPN",
-              "category": "SPORT | USA & CANADA"
-            },
-            {
-              "name": "TSN 1",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "BASKETBALL",
@@ -680,7 +699,12 @@
           "time": "21:30",
           "name": "MICHIGAN - NORTHWESTERN",
           "datetime": "2026-12-12 21:30:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "FOX",
+              "category": "TV | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "BASKETBALL",
@@ -699,24 +723,14 @@
           "time": "21:30",
           "name": "TCU - CLEMSON",
           "datetime": "2026-12-12 21:30:00",
-          "channels": [
-            {
-              "name": "TSN 2",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "BASKETBALL",
           "time": "22:00",
           "name": "MEMPHIS GRIZZLIES - MILWAUKEE BUCKS",
           "datetime": "2026-12-12 22:00:00",
-          "channels": [
-            {
-              "name": "NBA TV",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "BASKETBALL",
@@ -971,9 +985,11 @@
       "status": "ok",
       "fixtures": [
         "BBC Events 01 - no_brand_title: Global Figures' Passports Apparently Exposed in Breach - 11/12/2026 11:02 - 10:56",
+        "BBC Events 02 - Fifa Women's World Cup 2027: Fifa Women's World Cup 2027 Draw - 11/12/2026 16:22 - 18:15",
         "BBC Events 03 - no_brand_title: Professional Footballers Face 'Double the Risk' of Motor Neurone Disease - 11/12/2026 10:36 - 10:24",
-        "BBC Events 04 - no_brand_title: BBC Weather Live - 11/12/2026 06:04 - 18:00",
-        "BBC Events 06 - no_brand_title: Tyson Fury and Anthony Joshua Meet in Cardiff - 11/12/2026 11:07 - 10:52"
+        "BBC Events 06 - no_brand_title: Tyson Fury and Anthony Joshua Meet in Cardiff - 11/12/2026 11:07 - 10:52",
+        "BBC Events 07 - no_brand_title: West Midlands Football Phone-In - 11/12/2026 - 11/12/2026 17:41 - 19:00",
+        "BBC Events 08 - no_brand_title: العالم هذا المساء - 11/12/2026 17:39 - 19:00"
       ],
       "sections": [],
       "events": []
@@ -1008,8 +1024,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 04 - 11/12/2026 - 08:35 UK / 03:35 ET - Soccer - Australian A-League Men: Adelaide United vs. Macarthur FC",
-        "ESPN Event 02 - 11/12/2026 - 10:40 UK / 05:40 ET - Soccer - Australian A-League Men: Perth Glory vs. Melbourne City FC",
         "ESPN Event 01 - 11/12/2026 - 18:00 UK / 13:00 ET - Soccer - German 3. Liga: Fortuna Dusseldorf vs. Viktoria Koln",
         "ESPN Event 02 - 11/12/2026 - 19:00 UK / 14:00 ET - Football - NFL: NFL Football: 2026 Week 14 Minnesota Vikings vs. New England Patriots",
         "ESPN Event 03 - 11/12/2026 - 19:20 UK / 14:20 ET - Soccer - Spanish LALIGA 2: Almería vs. Albacete",
@@ -1376,8 +1390,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sport 1 - LIVE: PGA Tour: Round 1 - 18:00 11/12/2026",
-        "Sky Sport 1 UHD - LIVE: PGA Tour: Round 1 - 18:00 11/12/2026",
         "Sky Sport 2 - LIVE: World Darts Championship: D1 - 18:30 11/12/2026",
         "Sky Sport Select - LIVE: WSL: Everton v Arsenal - 18:50 11/12/2026",
         "Sky Sport 4 - LIVE: WSL: Tottenham v Charlton - 18:50 11/12/2026",
@@ -1486,8 +1498,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 01 : The JD Bunkis Podcast: Dec. 11 - Fri 11/12 2:00pm",
-        "Sportsnet 02 : The Raptors Show: Dec. 11 - Fri 11/12 4:00pm",
         "Sportsnet 03 : The FAN Hockey Show: Dec. 11 - Fri 11/12 5:00pm",
         "Sportsnet 05 : Everton vs. Arsenal - Fri 11/12 6:50pm",
         "Sportsnet 04 : Tottenham Hotspur vs. Charlton Athletic - Fri 11/12 6:50pm",
@@ -1509,7 +1519,8 @@
         "Sportsnet 06 : Pittsburgh @ Tampa Bay - Sat 12/12 8:30pm",
         "Sportsnet 02 : Winnipeg @ Minnesota - Sat 12/12 8:30pm",
         "Sportsnet 07 : Anaheim @ Buffalo - Sun 13/12 12:00am",
-        "Sportsnet 01 : Edmonton @ Ottawa - Sun 13/12 12:00am"
+        "Sportsnet 01 : Edmonton @ Ottawa - Sun 13/12 12:00am",
+        "Sportsnet 08 : Florida @ Detroit - Sun 13/12 12:00am"
       ],
       "sections": [],
       "events": []
