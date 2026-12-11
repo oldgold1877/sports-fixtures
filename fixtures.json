@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-11T08:20:27.657814+00:00",
+  "scraped_at": "2026-12-11T12:01:08.651379+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -388,7 +388,20 @@
           "time": "17:00",
           "name": "SOUTH CAROLINA STATE - PRAIRIE VIEW A&M",
           "datetime": "2026-12-12 17:00:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "ABC",
+              "category": "TV | USA & CANADA"
+            },
+            {
+              "name": "TSN 5",
+              "category": "SPORT | USA & CANADA"
+            },
+            {
+              "name": "ESPN",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "FOOTBALL",
@@ -667,12 +680,7 @@
           "time": "21:30",
           "name": "MICHIGAN - NORTHWESTERN",
           "datetime": "2026-12-12 21:30:00",
-          "channels": [
-            {
-              "name": "FOX",
-              "category": "TV | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "BASKETBALL",
@@ -876,6 +884,54 @@
         },
         {
           "sport": "TENNIS",
+          "time": "13:00",
+          "name": "TALLON GRIEKSPOOR - UGO HUMBERT",
+          "datetime": "2026-12-12 13:00:00",
+          "channels": [
+            {
+              "name": "TENNIS CHANNEL",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "TENNIS",
+          "time": "14:00",
+          "name": "BRANDON NAKASHIMA - ANDREY RUBLEV",
+          "datetime": "2026-12-12 14:00:00",
+          "channels": [
+            {
+              "name": "TENNIS CHANNEL",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "TENNIS",
+          "time": "15:00",
+          "name": "FELIX AUGER-ALIASSIME - LEO BORG",
+          "datetime": "2026-12-12 15:00:00",
+          "channels": [
+            {
+              "name": "TENNIS CHANNEL",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "TENNIS",
+          "time": "16:00",
+          "name": "HOLGER RUNE - ALEXANDER BUBLIK",
+          "datetime": "2026-12-12 16:00:00",
+          "channels": [
+            {
+              "name": "TENNIS CHANNEL",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "TENNIS",
           "time": "18:00",
           "name": "NEXT GENERATION ATP FINALS",
           "datetime": "2026-12-12 18:00:00",
@@ -914,9 +970,10 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "BBC Events 02 - Movies with Ali Plumb: The Story So Far: The Best of, Part 4 - 11/12/2026 06:00 - 12:00",
+        "BBC Events 01 - no_brand_title: Global Figures' Passports Apparently Exposed in Breach - 11/12/2026 11:02 - 10:56",
+        "BBC Events 03 - no_brand_title: Professional Footballers Face 'Double the Risk' of Motor Neurone Disease - 11/12/2026 10:36 - 10:24",
         "BBC Events 04 - no_brand_title: BBC Weather Live - 11/12/2026 06:04 - 18:00",
-        "BBC Events 06 - no_brand_title: Manchester City Council Leader Garry Bridges in the Hotseat - 10/12/2026 10:01 - 09:26"
+        "BBC Events 06 - no_brand_title: Tyson Fury and Anthony Joshua Meet in Cardiff - 11/12/2026 11:07 - 10:52"
       ],
       "sections": [],
       "events": []
@@ -951,10 +1008,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 11/12/2026 - 05:45 UK / 00:45 ET - Soccer - Australian A-League Women: Adelaide United vs. Sydney FC",
-        "ESPN Event 02 - 11/12/2026 - 07:55 UK / 02:55 ET - Soccer - Australian A-League Women: Western Sydney Wanderers FC vs. Newcastle Jets",
         "ESPN Event 04 - 11/12/2026 - 08:35 UK / 03:35 ET - Soccer - Australian A-League Men: Adelaide United vs. Macarthur FC",
-        "ESPN Event 01 - 11/12/2026 - 10:40 UK / 05:40 ET - Soccer - Australian A-League Men: Perth Glory vs. Melbourne City FC",
+        "ESPN Event 02 - 11/12/2026 - 10:40 UK / 05:40 ET - Soccer - Australian A-League Men: Perth Glory vs. Melbourne City FC",
         "ESPN Event 01 - 11/12/2026 - 18:00 UK / 13:00 ET - Soccer - German 3. Liga: Fortuna Dusseldorf vs. Viktoria Koln",
         "ESPN Event 02 - 11/12/2026 - 19:00 UK / 14:00 ET - Football - NFL: NFL Football: 2026 Week 14 Minnesota Vikings vs. New England Patriots",
         "ESPN Event 03 - 11/12/2026 - 19:20 UK / 14:20 ET - Soccer - Spanish LALIGA 2: Almería vs. Albacete",
@@ -976,14 +1031,11 @@
         "ESPN Event 02 - 12/12/2026 - 03:55 UK / 22:55 ET - Soccer - Australian A-League Men: Auckland FC vs. Sydney FC",
         "ESPN Event 03 - 12/12/2026 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Men: Central Coast Mariners FC vs. Brisbane Roar FC",
         "ESPN Event 04 - 12/12/2026 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Women: Canberra United vs. Wellington Phoenix",
-        "ESPN Event 01 - 12/12/2026 - 06:00 UK / 01:00 ET - Football - NFL: NFL Football: 2026 Week 1 San Francisco 49ers vs. Los Angeles Rams",
         "ESPN Event 02 - 12/12/2026 - 08:35 UK / 03:35 ET - Soccer - Australian A-League Men: Melbourne Victory vs. Newcastle Jets",
         "ESPN Event 05 - 12/12/2026 - 08:55 UK / 03:55 ET - Soccer - Australian A-League Women: Perth Glory vs. Melbourne City FC",
-        "ESPN Event 01 - 12/12/2026 - 11:00 UK / 06:00 ET - Football - NFL: NFL Football: 2026 Week 14 Minnesota Vikings vs. New England Patriots",
         "ESPN Event 02 - 12/12/2026 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA: Levante UD vs. D. Alaves (Matchday #16)",
         "ESPN Event 03 - 12/12/2026 - 12:55 UK / 07:55 ET - Soccer - Spanish LALIGA: En Español-Levante UD vs. D. Alavés (Fecha #16)",
         "ESPN Event 04 - 12/12/2026 - 13:00 UK / 08:00 ET - Soccer - German 3. Liga: MSV Duisburg vs. Rot-Weiss Essen",
-        "ESPN Event 05 - 12/12/2026 - 13:30 UK / 08:30 ET - Football - NFL: Jacksonville Jaguars vs. Chicago Bears",
         "ESPN Event 01 - 12/12/2026 - 15:00 UK / 10:00 ET - Soccer - Spanish LALIGA: En Español-Villarreal CF vs. Rayo Vallecano (Fecha #16)",
         "ESPN Event 06 - 12/12/2026 - 15:05 UK / 10:05 ET - Soccer - Spanish LALIGA: Villarreal CF vs. Rayo Vallecano (Matchday #16)",
         "ESPN Event 07 - 12/12/2026 - 15:30 UK / 10:30 ET - Soccer - German 3. Liga: SV Meppen vs. Preussen Munster",
@@ -1008,7 +1060,41 @@
         "ESPN Event 02 - 12/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Florida Panthers vs. Detroit Red Wings",
         "ESPN Event 03 - 12/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Vegas Golden Knights vs. Toronto Maple Leafs",
         "ESPN Event 04 - 12/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Utah Mammoth vs. Chicago Blackhawks",
-        "ESPN Event 01 - 13/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: Anaheim Ducks vs. Buffalo Sabres"
+        "ESPN Event 01 - 13/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: Anaheim Ducks vs. Buffalo Sabres",
+        "ESPN Event 05 - 13/12/2026 - 00:30 UK / 19:30 ET - Hockey - NHL: St. Louis Blues vs. Dallas Stars",
+        "ESPN Event 06 - 13/12/2026 - 00:45 UK / 19:45 ET - Football - NCAA Football: South Dakota vs. Tarleton State (Quarterfinal)",
+        "ESPN Event 07 - 13/12/2026 - 01:00 UK / 20:00 ET - Basketball - NBA: New York Knicks vs. Miami Heat",
+        "ESPN Event 08 - 13/12/2026 - 01:00 UK / 20:00 ET - Football - NFL: FULL Game: 2024 Wk 2 CIN vs. KC",
+        "ESPN Event 09 - 13/12/2026 - 01:30 UK / 20:30 ET - Hockey - NHL: Washington Capitals vs. Colorado Avalanche",
+        "ESPN Event 10 - 13/12/2026 - 01:30 UK / 20:30 ET - Basketball - NBA: Above the Rim: New York Knicks vs. Miami Heat",
+        "ESPN Event 11 - 13/12/2026 - 02:00 UK / 21:00 ET - Basketball - Tauihi Basketball New Zealand: Tauranga Whai vs. Mainland Pouakai (Final)",
+        "ESPN Event 12 - 13/12/2026 - 02:30 UK / 21:30 ET - Hockey - NHL: Vancouver Canucks vs. Los Angeles Kings",
+        "ESPN Event 13 - 13/12/2026 - 02:30 UK / 21:30 ET - Hockey - NHL: Nashville Predators vs. Seattle Kraken",
+        "ESPN Event 01 - 13/12/2026 - 04:30 UK / 23:30 ET - Football - NFL: Minnesota Vikings vs. New England Patriots",
+        "ESPN Event 02 - 13/12/2026 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Women: Central Coast Mariners FC vs. Brisbane Roar FC",
+        "ESPN Event 03 - 13/12/2026 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Men: Western Sydney Wanderers FC vs. Wellington Phoenix",
+        "ESPN Event 04 - 13/12/2026 - 07:30 UK / 02:30 ET - Football - NFL: Jacksonville Jaguars vs. Chicago Bears",
+        "ESPN Event 01 - 13/12/2026 - 10:30 UK / 05:30 ET - Football - NFL: NFL Football: 2026 Week 1 San Francisco 49ers vs. Los Angeles Rams",
+        "ESPN Event 02 - 13/12/2026 - 11:10 UK / 06:10 ET - Soccer - Dutch Eredivisie: PSV vs. Telstar",
+        "ESPN Event 03 - 13/12/2026 - 12:30 UK / 07:30 ET - Soccer - German 3. Liga: Alemannia Aachen vs. Sonnenhof Grossaspach",
+        "ESPN Event 04 - 13/12/2026 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA: Atletico de Madrid vs. Valencia CF (Matchday #16)",
+        "ESPN Event 05 - 13/12/2026 - 13:25 UK / 08:25 ET - Soccer - Dutch Eredivisie: FC Groningen vs. Feyenoord",
+        "ESPN Event 01 - 13/12/2026 - 15:00 UK / 10:00 ET - Soccer - Spanish LALIGA: En Español-Deportivo A Coruña vs. Athletic Club (Fecha #16)",
+        "ESPN Event 06 - 13/12/2026 - 15:05 UK / 10:05 ET - Soccer - Spanish LALIGA: Deportivo A Coruña vs. Athletic Club (Matchday #16)",
+        "ESPN Event 07 - 13/12/2026 - 15:05 UK / 10:05 ET - Soccer - Spanish LALIGA 2: Granada vs. Girona FC",
+        "ESPN Event 08 - 13/12/2026 - 15:05 UK / 10:05 ET - Soccer - Spanish LALIGA 2: En Español-Granada vs. Girona FC",
+        "ESPN Event 02 - 13/12/2026 - 15:40 UK / 10:40 ET - Soccer - Dutch Eredivisie: AZ vs. NEC Nijmegen",
+        "ESPN Event 03 - 13/12/2026 - 17:15 UK / 12:15 ET - Soccer - Spanish LALIGA: En Español-Real Sociedad vs. Getafe CF (Fecha #16)",
+        "ESPN Event 04 - 13/12/2026 - 17:20 UK / 12:20 ET - Soccer - Spanish LALIGA: Real Sociedad vs. Getafe CF (Matchday #16)",
+        "ESPN Event 09 - 13/12/2026 - 17:20 UK / 12:20 ET - Soccer - Spanish LALIGA 2: RCD Mallorca vs. Burgos",
+        "ESPN Event 10 - 13/12/2026 - 17:20 UK / 12:20 ET - Soccer - Spanish LALIGA 2: En Español-RCD Mallorca vs. Burgos",
+        "ESPN Event 11 - 13/12/2026 - 17:20 UK / 12:20 ET - Soccer - Spanish LALIGA 2: Cordoba vs. Castellón",
+        "ESPN Event 12 - 13/12/2026 - 17:20 UK / 12:20 ET - Soccer - Spanish LALIGA 2: En Español-Cordoba vs. Castellón",
+        "ESPN Event 05 - 13/12/2026 - 18:30 UK / 13:30 ET - Soccer - German 3. Liga: SC Verl vs. F.C. Hansa Rostock",
+        "ESPN Event 13 - 13/12/2026 - 18:55 UK / 13:55 ET - Soccer - Dutch Eredivisie: Ajax vs. SC Cambuur",
+        "ESPN Event 01 - 13/12/2026 - 19:00 UK / 14:00 ET - Football - NCAA Football: #3 Texas vs. #1 Georgia (Championship)",
+        "ESPN Event 06 - 13/12/2026 - 19:30 UK / 14:30 ET - Soccer - Spanish LALIGA: Real Madrid vs. CA Osasuna (Matchday #16)",
+        "ESPN Event 07 - 13/12/2026 - 19:30 UK / 14:30 ET - Soccer - Spanish LALIGA: En Español-Real Madrid vs. CA Osasuna (Fecha #16)"
       ],
       "sections": [],
       "events": []
@@ -1290,13 +1376,11 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sport 4 - LIVE: T100 Triathlon: Qatar W Race - 09:00 11/12/2026",
-        "Sky Sport 2 - LIVE: ALM: Perth Glory v Melbourne City - 10:40 11/12/2026",
         "Sky Sport 1 - LIVE: PGA Tour: Round 1 - 18:00 11/12/2026",
         "Sky Sport 1 UHD - LIVE: PGA Tour: Round 1 - 18:00 11/12/2026",
         "Sky Sport 2 - LIVE: World Darts Championship: D1 - 18:30 11/12/2026",
-        "Sky Sport 4 - LIVE: WSL: Tottenham v Charlton - 18:50 11/12/2026",
         "Sky Sport Select - LIVE: WSL: Everton v Arsenal - 18:50 11/12/2026",
+        "Sky Sport 4 - LIVE: WSL: Tottenham v Charlton - 18:50 11/12/2026",
         "Sky Sport Select - LIVE: Global Youth Sevens Day 1 - 23:00 11/12/2026",
         "Sky Sport 2 - LIVE: White Ferns v Bangladesh: 2nd T20 - 23:30 11/12/2026",
         "Sky Sport 5 - LIVE: UFC 335: Weigh-In - 01:00 12/12/2026",
@@ -1313,10 +1397,10 @@
         "Sky Sport 1 UHD - LIVE: World Darts Championship: D2 Aft - 12:30 12/12/2026",
         "Sky Sport Select - LIVE: WSL: Chelsea v London City - 12:35 12/12/2026",
         "Sky Sport 5 - LIVE: PWR: Exeter Chiefs v Harlequins - 15:00 12/12/2026",
+        "Sky Sport 3 - LIVE: Korn Ferry Tour: Round 1 - 18:00 12/12/2026",
         "Sky Sport 2 - LIVE: World Darts Championship: D2 Eve - 19:00 12/12/2026",
         "Sky Sport 1 - LIVE: PGA Tour: Round 2 - 19:00 12/12/2026",
         "Sky Sport 1 UHD - LIVE: PGA Tour: Round 2 - 19:00 12/12/2026",
-        "Sky Sport 3 - LIVE: Korn Ferry Tour: Round 1 - 19:00 12/12/2026",
         "Sky Sport Select - LIVE: Global Youth Sevens Day 2 - 23:00 12/12/2026",
         "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 1st Test D5 - 01:30 13/12/2026",
         "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 1st Test D5 - 01:30 13/12/2026",
@@ -1324,16 +1408,16 @@
         "Sky Sport 5 - LIVE: ALW: Mariners v Brisbane Roar - 05:55 13/12/2026",
         "Sky Sport 3 - LIVE: ALM: Western Sydney v Phoenix - 07:55 13/12/2026",
         "Sky Sport 2 - LIVE: India v Sri Lanka: 1st ODI - 08:20 13/12/2026",
-        "Sky Sport 6 - LIVE: WSL: Man Utd v Brighton - 11:50 13/12/2026",
         "Sky Sport 5 - LIVE: WSL: Crystal Palace v Man City - 11:50 13/12/2026",
+        "Sky Sport 6 - LIVE: WSL: Man Utd v Brighton - 11:50 13/12/2026",
         "Sky Sport 1 - LIVE: World Darts Championship: D3 Aft - 12:30 13/12/2026",
         "Sky Sport 1 UHD - LIVE: World Darts Championship: D3 Aft - 12:30 13/12/2026",
-        "Sky Sport 6 - LIVE: WSL: West Ham Utd v Aston Villa - 13:50 13/12/2026",
         "Sky Sport 5 - LIVE: WSL: Birmingham v Liverpool - 13:50 13/12/2026",
+        "Sky Sport 6 - LIVE: WSL: West Ham Utd v Aston Villa - 13:50 13/12/2026",
+        "Sky Sport 3 - LIVE: Korn Ferry Tour: Round 2 - 17:00 13/12/2026",
         "Sky Sport 1 - LIVE: PGA Tour: Round 3 - 18:00 13/12/2026",
         "Sky Sport 1 UHD - LIVE: PGA Tour: Round 3 - 18:00 13/12/2026",
         "Sky Sport 2 - LIVE: World Darts Championship: D3 Eve - 19:00 13/12/2026",
-        "Sky Sport 3 - LIVE: Korn Ferry Tour: Round 2 - 19:00 13/12/2026",
         "Sky Sport 3 - LIVE: WNCL: S Australia v W Australia - 23:55 13/12/2026",
         "Sky Sport 1 - LIVE: World Darts Championship: D4 Eve - 19:00 14/12/2026",
         "Sky Sport 1 UHD - LIVE: World Darts Championship: D4 Eve - 19:00 14/12/2026",
@@ -1354,7 +1438,13 @@
         "Sky Sport 1 UHD - LIVE: India v Sri Lanka: 2nd ODI - 08:20 16/12/2026",
         "Sky Sport 2 - LIVE: World Darts Championship: D6 Aft - 12:30 16/12/2026",
         "Sky Sport 1 - LIVE: World Darts Championship: D6 Eve - 19:00 16/12/2026",
-        "Sky Sport 1 UHD - LIVE: World Darts Championship: D6 Eve - 19:00 16/12/2026"
+        "Sky Sport 1 UHD - LIVE: World Darts Championship: D6 Eve - 19:00 16/12/2026",
+        "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 2nd Test D1 - 23:30 16/12/2026",
+        "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 2nd Test D1 - 23:30 16/12/2026",
+        "Sky Sport 2 - LIVE: Golf Channel Games - 00:00 17/12/2026",
+        "Sky Sport 6 - LIVE: WNCL: ACT v NSW - 03:25 17/12/2026",
+        "Sky Sport 1 - LIVE: BBL: Hurricanes v Heat - 08:00 17/12/2026",
+        "Sky Sport 1 UHD - LIVE: BBL: Hurricanes v Heat - 08:00 17/12/2026"
       ],
       "sections": [],
       "events": []
@@ -1396,7 +1486,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 01 : Sportsnet Central: Dec. 10 - Fri 11/12 10:00am",
         "Sportsnet 01 : The JD Bunkis Podcast: Dec. 11 - Fri 11/12 2:00pm",
         "Sportsnet 02 : The Raptors Show: Dec. 11 - Fri 11/12 4:00pm",
         "Sportsnet 03 : The FAN Hockey Show: Dec. 11 - Fri 11/12 5:00pm",
@@ -1451,7 +1540,7 @@
         "Stan 01 : Nagoya Grampus v Mito - J.League 2026 - Sun 13/12 5:56am",
         "Stan 03 : Crystal Palace v Manchester City - WSL 2026/27 - Sun 13/12 11:51am",
         "Stan 02 : Manchester United v Brighton & Hove Albion - WSL 2026/27 - Sun 13/12 11:51am",
-        "Stan 01 : Women's Elite: Glasgow - UCI Cyclo-cross World Cup 2026/27 - Sun 13/12 12:16pm",
+        "Stan 01 : Women's Elite: Glasgow - UCI Cyclo-cross World Cup 2026/27 - Sun 13/12 12:31pm",
         "Stan 04 : Goal Rush: Arsenal v Bournemouth • 14 Dec - Premier League 2026/2027 - Sun 13/12 1:01pm",
         "Stan 06 : Arsenal v Bournemouth - Premier League Matchweek 15 2026/2027 - Sun 13/12 1:51pm",
         "Stan 09 : Birmingham City v Liverpool - WSL 2026/27 - Sun 13/12 1:51pm",
