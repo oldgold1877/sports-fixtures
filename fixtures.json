@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-12T00:04:16.039794+00:00",
+  "scraped_at": "2026-12-12T03:56:30.580474+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -14,14 +14,6 @@
             {
               "type": "fixture",
               "text": "SPORTS SCENE 12 -  TAOM SHOOT OUT 2026 — start Wed 09/12 1:00pm — end Sun 13/12 2:00am"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 02 - 20:00:23:00 - Boxing: Fury Vs Joshua Prelims"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 01 - 20:00:02:00 - Boxing: Fury Vs Joshua"
             }
           ]
         },
@@ -31,30 +23,6 @@
             {
               "type": "fixture",
               "text": "THE BELOW ARE LIVE DURING SESSION TIME ONLY"
-            },
-            {
-              "type": "fixture",
-              "text": "LIVE EVENT 03 - 6pm Fury v Joshua"
-            },
-            {
-              "type": "fixture",
-              "text": "LIVE EVENT 04 - (HD) Fury v Joshua"
-            },
-            {
-              "type": "fixture",
-              "text": "LIVE EVENT 05 - 7pm BKFC 97 Henry v Collard"
-            },
-            {
-              "type": "fixture",
-              "text": "LIVE EVENT 06 - 8pm GCW Home for the Hellidays"
-            },
-            {
-              "type": "fixture",
-              "text": "LIVE EVENT 07 - 9pm Gamebred FC"
-            },
-            {
-              "type": "fixture",
-              "text": "LIVE EVENT 08 - 12:30amUSAC Night of Champions"
             }
           ]
         }
@@ -670,14 +638,24 @@
           "time": "14:00",
           "name": "BRANDON NAKASHIMA - ANDREY RUBLEV",
           "datetime": "2026-12-12 14:00:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "TENNIS CHANNEL",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "TENNIS",
           "time": "15:00",
           "name": "FELIX AUGER-ALIASSIME - LEO BORG",
           "datetime": "2026-12-12 15:00:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "TENNIS CHANNEL",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "TENNIS",
@@ -1431,17 +1409,8 @@
       "name": "UHD EVENTS",
       "type": "plain",
       "last_updated": "",
-      "status": "ok",
-      "fixtures": [
-        "Sky Sports F1 UHD - PDC World Darts Championship - Day 1 - Sat 12/12 12:30am",
-        "Sky Sports UHD 1 - Live: EFL Championship - Stoke City v West Bromwich Albion - Sat 12/12 11:30am",
-        "Sky Sports F1 UHD - Live: PDC World Darts Championship - Day 2 - Sat 12/12 12:30pm",
-        "Sky Sports Main Event UHD - Soccer Saturday - Sat 12/12 4:30pm",
-        "Sky Sports UHD 1 - Live: Saturday Night Football - Manchester City v Chelsea - Sat 12/12 5:00pm",
-        "Sky Sports Main Event UHD - Live: WSL - Crystal Palace v Manchester City - Sun 13/12 11:30am",
-        "TNT Ultimate UHD - Live: Premier League - Crystal Palace v Manchester United - Sun 13/12 5:30pm",
-        "Sky Sports Main Event UHD - Live: NFL Football - Los Angeles Rams at San Francisco 49ers - Sun 13/12 11:00pm"
-      ],
+      "status": "timeout",
+      "fixtures": [],
       "sections": [],
       "events": []
     },
@@ -1452,6 +1421,7 @@
       "status": "ok",
       "fixtures": [
         "BBC Events 01 - no_brand_title: Global Figures' Passports Apparently Exposed in Breach - 11/12/2026 11:02 - 10:56",
+        "BBC Events 02 - Movies with Ali Plumb: The Story So Far: The Best of, Part 4 - 12/12/2026 00:00 - 05:00",
         "BBC Events 03 - no_brand_title: Professional Footballers Face 'Double the Risk' of Motor Neurone Disease - 11/12/2026 10:36 - 10:24",
         "BBC Events 06 - no_brand_title: Tyson Fury and Anthony Joshua Meet in Cardiff - 11/12/2026 11:07 - 10:52"
       ],
@@ -1497,19 +1467,14 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 11/12/2026 - 22:00 UK / 17:00 ET - Basketball - Boys High School Basketball: Holy Cross (NY) vs. Vianney (MO)",
-        "ESPN Event 02 - 11/12/2026 - 22:30 UK / 17:30 ET - Lacrosse - Global Lacrosse Games: Haudenosaunee vs. Australia (W)",
-        "ESPN Event 04 - 11/12/2026 - 23:28 UK / 18:28 ET - Basketball - Girls High School Basketball: St. Pius X (MO) vs. Kearney (MO)",
-        "ESPN Event 03 - 12/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: New York Islanders vs. Carolina Hurricanes",
+        "ESPN Event 01 - 12/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: New York Islanders vs. Carolina Hurricanes",
         "ESPN Event 05 - 12/12/2026 - 00:30 UK / 19:30 ET - Lacrosse - Global Lacrosse Games: United States vs. Canada (W)",
-        "ESPN Event 06 - 12/12/2026 - 01:00 UK / 20:00 ET - Basketball - Boys High School Basketball: Platte County (MO) vs. Kearney (MO)",
-        "ESPN Event 09 - 12/12/2026 - 01:00 UK / 20:00 ET - Basketball - Boys High School Basketball: Benton (AR) vs. Webster Groves (MO)",
-        "ESPN Event 01 - 12/12/2026 - 02:00 UK / 21:00 ET - Football - NCAA Football: Mercer vs. Montana State (Quarterfinal)",
-        "ESPN Event 07 - 12/12/2026 - 02:30 UK / 21:30 ET - Hockey - NHL: Los Angeles Kings vs. San Jose Sharks",
-        "ESPN Event 10 - 12/12/2026 - 02:30 UK / 21:30 ET - Basketball - Boys High School Basketball: Bartlett (TN) vs. Vashon (MO)",
-        "ESPN Event 02 - 12/12/2026 - 03:55 UK / 22:55 ET - Soccer - Australian A-League Men: Auckland FC vs. Sydney FC",
+        "ESPN Event 02 - 12/12/2026 - 01:00 UK / 20:00 ET - Basketball - Boys High School Basketball: Platte County (MO) vs. Kearney (MO)",
+        "ESPN Event 03 - 12/12/2026 - 01:00 UK / 20:00 ET - Basketball - Boys High School Basketball: Benton (AR) vs. Webster Groves (MO)",
+        "ESPN Event 04 - 12/12/2026 - 02:00 UK / 21:00 ET - Football - NCAA Football: Mercer vs. Montana State (Quarterfinal)",
+        "ESPN Event 06 - 12/12/2026 - 03:55 UK / 22:55 ET - Soccer - Australian A-League Men: Auckland FC vs. Sydney FC",
+        "ESPN Event 01 - 12/12/2026 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Women: Canberra United vs. Wellington Phoenix",
         "ESPN Event 03 - 12/12/2026 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Men: Central Coast Mariners FC vs. Brisbane Roar FC",
-        "ESPN Event 04 - 12/12/2026 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Women: Canberra United vs. Wellington Phoenix",
         "ESPN Event 02 - 12/12/2026 - 08:35 UK / 03:35 ET - Soccer - Australian A-League Men: Melbourne Victory vs. Newcastle Jets",
         "ESPN Event 05 - 12/12/2026 - 08:55 UK / 03:55 ET - Soccer - Australian A-League Women: Perth Glory vs. Melbourne City FC",
         "ESPN Event 02 - 12/12/2026 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA: Levante UD vs. D. Alaves (Matchday #16)",
@@ -1809,8 +1774,6 @@
       "last_updated": "Last updated: Fri 11 Dec 2026 05:00:04 UK",
       "status": "ok",
       "fixtures": [
-        "FloSports 01 - French Top 14: Stade Francais vs Northampton Saints - 11 Dec 20:00 UK / 15:00 ET / 12:00 PT",
-        "FloSports 02 - United Rugby Championship: Glasgow Warriors vs Pau - 11 Dec 20:00 UK / 15:00 ET / 12:00 PT",
         "FloSports 01 - Japan Rugby League One: Kobelco Kobe Steelers vs Toyota Verblitz - 12 Dec 03:00 UK / 22:00 ET / 19:00 PT",
         "FloSports 02 - Japan Rugby League One: Saitama Wild Knights vs Urayasu D-Rocks - 12 Dec 05:30 UK / 00:30 ET / 21:30 PT",
         "FloSports 03 - Japan Rugby League One: MIE Honda Heat vs Toshiba Brave Lupus - 12 Dec 05:35 UK / 00:35 ET / 21:35 PT",
@@ -1838,10 +1801,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sport 5 - LIVE: UFC 335: Weigh-In - 01:00 12/12/2026",
-        "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 1st Test D4 - 01:30 12/12/2026",
-        "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 1st Test D4 - 01:30 12/12/2026",
-        "Sky Sport 3 - LIVE: ALM: Auckland FC v Sydney FC - 03:30 12/12/2026",
         "Sky Sport 6 - LIVE: ALM: Mariners v Brisbane Roar - 05:55 12/12/2026",
         "Sky Sport 2 - LIVE: ALW: Canberra Utd v Phoenix - 05:55 12/12/2026",
         "Sky Sport 3 - LIVE: BBL: Renegades v Scorchers - 08:00 12/12/2026",
@@ -1950,8 +1909,6 @@
         "Sportsnet 07 : Calgary @ Philadelphia - Sat 12/12 12:00am",
         "Sportsnet 03 : New York Islanders @ Carolina - Sat 12/12 12:00am",
         "Sportsnet 06 : New York Rangers @ Detroit - Sat 12/12 12:00am",
-        "Sportsnet 08 : Long Island Nets @ Raptors 905 - Sat 12/12 12:30am",
-        "Sportsnet 04 : UFC 335 Ceremonial Weigh-In - Sat 12/12 12:50am",
         "Sportsnet 01 : Los Angeles @ San Jose - Sat 12/12 3:00am",
         "Sportsnet 01 : Sportsnet Central: Dec. 11 - Sat 12/12 10:00am",
         "Sportsnet 02 : Chelsea vs. London City Lionesses - Sat 12/12 12:35pm",
@@ -1969,7 +1926,10 @@
         "Sportsnet 11 : Vegas @ Toronto - Sun 13/12 12:00am",
         "Sportsnet 12 : Orlando @ Philadelphia - Sun 13/12 12:30am",
         "Sportsnet 03 : Golden State @ Cleveland - Sun 13/12 1:00am",
-        "Sportsnet 04 : St. Louis @ Dallas - Sun 13/12 1:00am"
+        "Sportsnet 04 : St. Louis @ Dallas - Sun 13/12 1:00am",
+        "Sportsnet 05 : UFC 335 - Oliveira vs. Lopes - Sun 13/12 1:50am",
+        "Sportsnet 13 : Washington @ Colorado - Sun 13/12 2:00am",
+        "Sportsnet 14 : Nashville @ Seattle - Sun 13/12 3:00am"
       ],
       "sections": [],
       "events": []
@@ -1980,7 +1940,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Stan 02 : Day 1 • Sunshine Coast - Global Youth Sevens 2026 - Fri 11/12 10:56pm",
         "Stan 03 : Cerezo Osaka v Machida Zelvia - J.League 2026 - Sat 12/12 4:56am",
         "Stan 01 : Gwangju v Seoul E-Land - K League Play-off 2026 - Sat 12/12 4:56am",
         "Stan 02 : Gamba Osaka v Tokyo Verdy - J.League 2026 - Sat 12/12 6:56am",
@@ -2058,13 +2017,7 @@
       "type": "plain",
       "last_updated": "",
       "status": "ok",
-      "fixtures": [
-        "TSN 01 : NCAA Men's Soccer - SF#1: Cornell vs. Marshall - Fri 11/12 11:00pm",
-        "TSN 05 : NCAA Women's Hockey: Dartmouth vs. Vermont - Fri 11/12 11:00pm",
-        "TSN 02 : NCAA Men's Hockey: UMass vs. Merrimack - Sat 12/12 12:00am",
-        "TSN 06 : 2026 Global Lacrosse Games: Women's Day #2 - Canada vs. USA - Sat 12/12 12:30am",
-        "TSN 03 : NCAA Men's Soccer - SF#2: Oregon State vs. SMU - Sat 12/12 1:30am"
-      ],
+      "fixtures": [],
       "sections": [],
       "events": []
     },
