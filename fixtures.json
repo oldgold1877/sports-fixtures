@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-12T03:56:30.580474+00:00",
+  "scraped_at": "2026-12-12T08:15:34.524636+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -11,6 +11,70 @@
         {
           "section": "Sports Scene",
           "entries": [
+            {
+              "type": "date",
+              "text": "Saturday 12 December 2026"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 04 - 15:00-17:00 - EPL: Fulham vs Brentford 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 05 - 15:00-17:00 - EPL: Liverpool vs Leeds United 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 06 - 15:00-17:00 - EPL: Ipswich Town vs Newcastle United 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 08 - 15:00-17:00 - EFL Championship: Charlton Athletic vs Swansea City 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 11 - 15:00-17:00 - EPL: Liverpool vs Leeds United 720p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 01 - 16:15-18:15 - Ligue 1: PSG vs Paris 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 03 - 17:30-19:30 - La Liga: Málaga vs Barcelona 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 04 - 17:30-19:30 - EPL: Manchester City vs Chelsea 4K"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 05 - 17:30-19:30 - EPL: Manchester City vs Chelsea 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 11 - 17:30-19:30 - EPL: Manchester City vs Chelsea 720p"
+            },
+            {
+              "type": "date",
+              "text": "Sunday 13 December 2026"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 01 - 00:00-02:00 - UFC 335: Oliveira vs. Lopes [Prelims] 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 03 - 02:00-05:00 - UFC 335: Oliveira vs. Lopes 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 10 - 02:00-05:00 - UFC 335: Oliveira vs. Lopes 720p"
+            },
+            {
+              "type": "date",
+              "text": "Additional"
+            },
             {
               "type": "fixture",
               "text": "SPORTS SCENE 12 -  TAOM SHOOT OUT 2026 — start Wed 09/12 1:00pm — end Sun 13/12 2:00am"
@@ -1138,7 +1202,7 @@
         {
           "sport": "FIGHTING",
           "time": "02:00",
-          "name": "DAMIAN PINAS - CHRISTOPHER EWERT",
+          "name": "BOBBY GREEN - JARED GORDON",
           "datetime": "2026-12-13 02:00:00",
           "channels": [
             {
@@ -1150,7 +1214,7 @@
         {
           "sport": "FIGHTING",
           "time": "02:30",
-          "name": "BOBBY GREEN - JARED GORDON",
+          "name": "BRANDON MORENO - CHARLES JOHNSON",
           "datetime": "2026-12-13 02:30:00",
           "channels": [
             {
@@ -1162,7 +1226,7 @@
         {
           "sport": "FIGHTING",
           "time": "03:00",
-          "name": "BRANDON MORENO - CHARLES JOHNSON",
+          "name": "ALEX PEREIRA - SERGEY PAVLOVICH",
           "datetime": "2026-12-13 03:00:00",
           "channels": [
             {
@@ -1174,20 +1238,8 @@
         {
           "sport": "FIGHTING",
           "time": "03:30",
-          "name": "ALEX PEREIRA - SERGEY PAVLOVICH",
-          "datetime": "2026-12-13 03:30:00",
-          "channels": [
-            {
-              "name": "CBS",
-              "category": "TV | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "FIGHTING",
-          "time": "04:00",
           "name": "CHARLES OLIVEIRA - DIEGO LOPES",
-          "datetime": "2026-12-13 04:00:00",
+          "datetime": "2026-12-13 03:30:00",
           "channels": [
             {
               "name": "CBS",
@@ -1370,7 +1422,7 @@
         {
           "sport": "VOLLEYBALL",
           "time": "18:00",
-          "name": "TBD - TBD",
+          "name": "KENTUCKY - WISCONSIN",
           "datetime": "2026-12-13 18:00:00",
           "channels": [
             {
@@ -1382,7 +1434,7 @@
         {
           "sport": "VOLLEYBALL",
           "time": "20:30",
-          "name": "TBD - TBD",
+          "name": "NEBRASKA - PENN STATE",
           "datetime": "2026-12-13 20:30:00",
           "channels": [
             {
@@ -1409,8 +1461,17 @@
       "name": "UHD EVENTS",
       "type": "plain",
       "last_updated": "",
-      "status": "timeout",
-      "fixtures": [],
+      "status": "ok",
+      "fixtures": [
+        "Sky Sports F1 UHD - PDC World Darts Championship - Day 1 - Sat 12/12 12:30am",
+        "Sky Sports UHD 1 - Live: EFL Championship - Stoke City v West Bromwich Albion - Sat 12/12 11:30am",
+        "Sky Sports F1 UHD - Live: PDC World Darts Championship - Day 2 - Sat 12/12 12:30pm",
+        "Sky Sports Main Event UHD - Soccer Saturday - Sat 12/12 4:30pm",
+        "Sky Sports UHD 1 - Live: Saturday Night Football - Manchester City v Chelsea - Sat 12/12 5:00pm",
+        "Sky Sports Main Event UHD - Live: WSL - Crystal Palace v Manchester City - Sun 13/12 11:30am",
+        "TNT Ultimate UHD - Live: Premier League - Crystal Palace v Manchester United - Sun 13/12 5:30pm",
+        "Sky Sports Main Event UHD - Live: NFL Football - Los Angeles Rams at San Francisco 49ers - Sun 13/12 11:00pm"
+      ],
       "sections": [],
       "events": []
     },
@@ -1421,8 +1482,10 @@
       "status": "ok",
       "fixtures": [
         "BBC Events 01 - no_brand_title: Global Figures' Passports Apparently Exposed in Breach - 11/12/2026 11:02 - 10:56",
-        "BBC Events 02 - Movies with Ali Plumb: The Story So Far: The Best of, Part 4 - 12/12/2026 00:00 - 05:00",
+        "BBC Events 02 - Winterwatch: Winter Celebrations - 12/12/2026 06:20 - 12:00",
         "BBC Events 03 - no_brand_title: Professional Footballers Face 'Double the Risk' of Motor Neurone Disease - 11/12/2026 10:36 - 10:24",
+        "BBC Events 04 - no_brand_title: BBC Weather Live - 12/12/2026 07:40 - 07:39",
+        "BBC Events 05 - no_brand_title: Massive Blast at Serbian Explosives Factory near Belgrade - 12/12/2026 07:52 - 07:51",
         "BBC Events 06 - no_brand_title: Tyson Fury and Anthony Joshua Meet in Cardiff - 11/12/2026 11:07 - 10:52"
       ],
       "sections": [],
@@ -1467,14 +1530,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 12/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: New York Islanders vs. Carolina Hurricanes",
-        "ESPN Event 05 - 12/12/2026 - 00:30 UK / 19:30 ET - Lacrosse - Global Lacrosse Games: United States vs. Canada (W)",
-        "ESPN Event 02 - 12/12/2026 - 01:00 UK / 20:00 ET - Basketball - Boys High School Basketball: Platte County (MO) vs. Kearney (MO)",
-        "ESPN Event 03 - 12/12/2026 - 01:00 UK / 20:00 ET - Basketball - Boys High School Basketball: Benton (AR) vs. Webster Groves (MO)",
-        "ESPN Event 04 - 12/12/2026 - 02:00 UK / 21:00 ET - Football - NCAA Football: Mercer vs. Montana State (Quarterfinal)",
-        "ESPN Event 06 - 12/12/2026 - 03:55 UK / 22:55 ET - Soccer - Australian A-League Men: Auckland FC vs. Sydney FC",
-        "ESPN Event 01 - 12/12/2026 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Women: Canberra United vs. Wellington Phoenix",
         "ESPN Event 03 - 12/12/2026 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Men: Central Coast Mariners FC vs. Brisbane Roar FC",
+        "ESPN Event 04 - 12/12/2026 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Women: Canberra United vs. Wellington Phoenix",
         "ESPN Event 02 - 12/12/2026 - 08:35 UK / 03:35 ET - Soccer - Australian A-League Men: Melbourne Victory vs. Newcastle Jets",
         "ESPN Event 05 - 12/12/2026 - 08:55 UK / 03:55 ET - Soccer - Australian A-League Women: Perth Glory vs. Melbourne City FC",
         "ESPN Event 02 - 12/12/2026 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA: Levante UD vs. D. Alaves (Matchday #16)",
@@ -1607,7 +1664,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Spurs at Celtics - Sat 12/12 01:00am",
         "Bucks at Grizzlies - Sat 12/12 10:00pm",
         "Hornets at Wizards - Sun 13/12 12:00am",
         "Magic at 76ers - Sun 13/12 12:30am",
@@ -1615,7 +1671,13 @@
         "Knicks at Heat - Sun 13/12 01:30am",
         "Timberwolves at Suns - Sun 13/12 02:00am",
         "Nuggets at Jazz - Sun 13/12 02:30am",
-        "Hawks at Trail Blazers - Sun 13/12 03:00am"
+        "Hawks at Trail Blazers - Sun 13/12 03:00am",
+        "Celtics at Nets - Sun 13/12 08:00pm",
+        "Raptors at Thunder - Sun 13/12 08:30pm",
+        "Pistons at Pacers - Sun 13/12 10:00pm",
+        "Rockets at Bulls - Sun 13/12 11:00pm",
+        "Clippers at Spurs - Mon 14/12 12:00am",
+        "Pelicans at Kings - Mon 14/12 02:00am"
       ],
       "sections": [],
       "events": []
@@ -1635,10 +1697,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Calgary Flames at Philadelphia Flyers - Sat 12/12 12:00am",
-        "New York Islanders at Carolina Hurricanes - Sat 12/12 12:00am",
-        "New York Rangers at Detroit Red Wings - Sat 12/12 12:00am",
-        "Los Angeles Kings at San Jose Sharks - Sat 12/12 03:00am",
         "Montreal Canadiens at Columbus Blue Jackets - Sat 12/12 06:00pm",
         "New Jersey Devils at Boston Bruins - Sat 12/12 06:00pm",
         "Pittsburgh Penguins at Tampa Bay Lightning - Sat 12/12 08:30pm",
@@ -1654,7 +1712,11 @@
         "Vancouver Canucks at Los Angeles Kings - Sun 13/12 03:00am",
         "Boston Bruins at Carolina Hurricanes - Sun 13/12 06:00pm",
         "Columbus Blue Jackets at New York Rangers - Sun 13/12 11:00pm",
-        "Anaheim Ducks at Toronto Maple Leafs - Mon 14/12 12:00am"
+        "Anaheim Ducks at Toronto Maple Leafs - Mon 14/12 12:00am",
+        "Tampa Bay Lightning at St. Louis Blues - Mon 14/12 01:00am",
+        "Buffalo Sabres at Ottawa Senators - Mon 14/12 07:00pm",
+        "Florida Panthers at Philadelphia Flyers - Tue 15/12 12:00am",
+        "Edmonton Oilers at Montreal Canadiens - Tue 15/12 12:30am"
       ],
       "sections": [],
       "events": []
@@ -1730,10 +1792,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Peacock 1 : Men's Free Skate & More (Figure Skating) - Fri 11/12 10:30am",
-        "Peacock 1 : SS World Cup: Stavanger Day 1 (Speed Skating) - Fri 11/12 4:00pm",
-        "Peacock 2 : W Downhill: Beaver Creek Run 1 (Alpine Skiing) - Fri 11/12 6:00pm",
-        "Peacock 1 : Michigan vs. Maryland (Basketball) - Sat 12/12 12:00am",
         "Peacock 1 : M GS: Val d'Isere Run 1 (Alpine Skiing) - Sat 12/12 9:00am",
         "Peacock 2 : Pairs Free Skate (Figure Skating) - Sat 12/12 9:30am",
         "Peacock 1 : Women's Free Skate (Figure Skating) - Sat 12/12 11:30am",
@@ -1763,7 +1821,11 @@
         "Peacock 1 : Bills vs. Packers (NFL) - Mon 14/12 12:00am",
         "Peacock 2 : Sunday Night Football Final (NFL) - Mon 14/12 4:30am",
         "Peacock 1 : Performance View: PHI vs. ORL (NBA) - Mon 14/12 11:30pm",
-        "Peacock 2 : 76ers vs. Magic (NBA) - Mon 14/12 11:30pm"
+        "Peacock 2 : 76ers vs. Magic (NBA) - Mon 14/12 11:30pm",
+        "Peacock 1 : Performance View: SAS vs. CLE (NBA) - Wed 16/12 12:00am",
+        "Peacock 2 : Spurs vs. Cavaliers (NBA) - Wed 16/12 12:00am",
+        "Peacock 1 : Performance View: DEN vs. POR (NBA) - Wed 16/12 4:00am",
+        "Peacock 2 : Nuggets vs. Trail Blazers (NBA) - Wed 16/12 4:00am"
       ],
       "sections": [],
       "events": []
@@ -1771,10 +1833,9 @@
     {
       "name": "RUGBY EVENTS",
       "type": "plain",
-      "last_updated": "Last updated: Fri 11 Dec 2026 05:00:04 UK",
+      "last_updated": "Last updated: Sat 12 Dec 2026 05:00:04 UK",
       "status": "ok",
       "fixtures": [
-        "FloSports 01 - Japan Rugby League One: Kobelco Kobe Steelers vs Toyota Verblitz - 12 Dec 03:00 UK / 22:00 ET / 19:00 PT",
         "FloSports 02 - Japan Rugby League One: Saitama Wild Knights vs Urayasu D-Rocks - 12 Dec 05:30 UK / 00:30 ET / 21:30 PT",
         "FloSports 03 - Japan Rugby League One: MIE Honda Heat vs Toshiba Brave Lupus - 12 Dec 05:35 UK / 00:35 ET / 21:35 PT",
         "FloSports 04 - Japan Rugby League One: Tokyo Sungoliath vs BlackRams - 12 Dec 06:05 UK / 01:05 ET / 22:05 PT",
@@ -1801,10 +1862,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sport 6 - LIVE: ALM: Mariners v Brisbane Roar - 05:55 12/12/2026",
-        "Sky Sport 2 - LIVE: ALW: Canberra Utd v Phoenix - 05:55 12/12/2026",
-        "Sky Sport 3 - LIVE: BBL: Renegades v Scorchers - 08:00 12/12/2026",
-        "Sky Sport 2 - LIVE: ALM: Melb Victory v Newcastle Jets - 08:05 12/12/2026",
         "Sky Sport 6 - LIVE: ALW: Perth Glory v Melbourne City - 08:55 12/12/2026",
         "Sky Sport 5 - LIVE: T100 Triathlon: Qatar M Race - 10:00 12/12/2026",
         "Sky Sport 1 - LIVE: World Darts Championship: D2 Aft - 12:30 12/12/2026",
@@ -1881,6 +1938,7 @@
         "Crystal Palace vs Sunderland",
         "Hobart Hurricanes vs Brisbane Heat",
         "Fleetwood vs Everton",
+        "Melbourne Stars vs Adelaide Strikers",
         "Qpr vs Watford",
         "Sunderland vs Forest",
         "West Ham vs Aston Villa",
@@ -1889,13 +1947,16 @@
         "Burton vs Reading",
         "Man City vs Chelsea",
         "Brighton vs Everton",
+        "Hull vs Tottenham: Performance View",
         "Colchester vs Port Vale",
         "Chesterfield vs Grimsby",
-        "Coventry vs Villa",
+        "Lincoln vs Norwich",
         "Doncaster vs Oxford U",
         "Stevenage vs Stockport",
+        "Coventry vs Villa",
         "Peterborough vs Notts County",
-        "Tranmere vs York"
+        "Tranmere vs York",
+        "Coventry vs Aston Villa: Performance View"
       ],
       "sections": [],
       "events": []
@@ -1906,10 +1967,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 07 : Calgary @ Philadelphia - Sat 12/12 12:00am",
-        "Sportsnet 03 : New York Islanders @ Carolina - Sat 12/12 12:00am",
-        "Sportsnet 06 : New York Rangers @ Detroit - Sat 12/12 12:00am",
-        "Sportsnet 01 : Los Angeles @ San Jose - Sat 12/12 3:00am",
         "Sportsnet 01 : Sportsnet Central: Dec. 11 - Sat 12/12 10:00am",
         "Sportsnet 02 : Chelsea vs. London City Lionesses - Sat 12/12 12:35pm",
         "Sportsnet 01 : New York @ Detroit - Sat 12/12 5:00pm",
@@ -1929,7 +1986,12 @@
         "Sportsnet 04 : St. Louis @ Dallas - Sun 13/12 1:00am",
         "Sportsnet 05 : UFC 335 - Oliveira vs. Lopes - Sun 13/12 1:50am",
         "Sportsnet 13 : Washington @ Colorado - Sun 13/12 2:00am",
-        "Sportsnet 14 : Nashville @ Seattle - Sun 13/12 3:00am"
+        "Sportsnet 14 : Nashville @ Seattle - Sun 13/12 3:00am",
+        "Sportsnet 15 : Vancouver @ Los Angeles - Sun 13/12 3:00am",
+        "Sportsnet 01 : Sportsnet Central: Dec. 12 - Sun 13/12 10:00am",
+        "Sportsnet 02 : PSV Eindhoven vs. Telstar - Sun 13/12 11:05am",
+        "Sportsnet 04 : Crystal Palace vs. Manchester City - Sun 13/12 11:50am",
+        "Sportsnet 03 : Manchester United vs. Brighton & Hove Albion - Sun 13/12 11:50am"
       ],
       "sections": [],
       "events": []
@@ -1940,8 +2002,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Stan 03 : Cerezo Osaka v Machida Zelvia - J.League 2026 - Sat 12/12 4:56am",
-        "Stan 01 : Gwangju v Seoul E-Land - K League Play-off 2026 - Sat 12/12 4:56am",
+        "Stan 01 : Gwangju v Seoul E-Land - K League Play-off 2026 - Sat 12/12 4:55am",
+        "Stan 03 : Cerezo Osaka v Machida Zelvia - J.League 2026 - Sat 12/12 4:55am",
         "Stan 02 : Gamba Osaka v Tokyo Verdy - J.League 2026 - Sat 12/12 6:56am",
         "Stan 08 : Chelsea v London City Lionesses - WSL 2026/27 - Sat 12/12 12:36pm",
         "Stan 01 : Goal Rush: Liverpool v Leeds United • 13 Dec - Premier League 2026/2027 - Sat 12/12 2:01pm",
@@ -2017,7 +2079,25 @@
       "type": "plain",
       "last_updated": "",
       "status": "ok",
-      "fixtures": [],
+      "fixtures": [
+        "TSN 01 : LaLiga: Levante vs. Alaves - Sat 12/12 12:48pm",
+        "TSN 02 : LaLiga: Villarreal vs. Rayo Vallecano - Sat 12/12 3:03pm",
+        "TSN 03 : 2026 Global Lacrosse Games: Women's Semifinal #1 - Sat 12/12 5:00pm",
+        "TSN 04 : NCAA Division II Football: Semifinal - UNC Pembroke vs. Ferris State - Sat 12/12 5:00pm",
+        "TSN 01 : 2026 Global Lacrosse Games: Women's Semifinal #2 - Sat 12/12 7:00pm",
+        "TSN 05 : NCAA Men's Basketball: Oklahoma State vs. Oklahoma - Sat 12/12 7:30pm",
+        "TSN 06 : LaLiga: Real Betis vs. Racing Santander - Sat 12/12 7:48pm",
+        "TSN 07 : PGA/LPGA TOUR: Grant Thornton Invitational - Round 2 - Sat 12/12 8:00pm",
+        "TSN 02 : NCAA Division II Football: Semifinal - Harding vs. Slippery Rock - Sat 12/12 8:30pm",
+        "TSN 08 : NCAA Women's Hockey: Vermont vs. Dartmouth - Sat 12/12 9:00pm",
+        "TSN 03 : 2026 Global Lacrosse Games: Men's Semifinal #1 - Sat 12/12 11:00pm",
+        "TSN 09 : NCAA Men's Hockey: Northeastern vs. Boston University - Sat 12/12 11:00pm",
+        "TSN 01 : NCAA Women's Volleyball - Regional Final #1 - Sat 12/12 11:30pm",
+        "TSN 04 : NBA on TSN: Magic vs. 76ers - Sun 13/12 12:30am",
+        "TSN 05 : 2026 Global Lacrosse Games: Men's Semifinal #2 - Sun 13/12 1:00am",
+        "TSN 06 : NBA on TSN: Warriors vs. Cavaliers - Sun 13/12 1:00am",
+        "TSN 07 : NCAA Women's Volleyball - Regional Final #2 - Sun 13/12 2:00am"
+      ],
       "sections": [],
       "events": []
     },
@@ -2027,9 +2107,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "UFC 335: MORNING WEIGH-IN SHOW - Fri 11/12 4:50pm",
-        "ARES 46 - Fri 11/12 6:30pm",
-        "UFC 335: CEREMONIAL WEIGH-IN - Sat 12/12 1:00am",
         "WOW 35 - Sat 12/12 8:00pm",
         "(ESPAÑOL) UFC 335: FIGHT PASS PRELIMINARES - Sat 12/12 10:00pm",
         "UFC 335: FIGHT PASS PRELIMS - Sat 12/12 10:00pm",
