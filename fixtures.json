@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-14T06:56:07.767798+00:00",
+  "scraped_at": "2026-12-14T08:15:32.814728+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -369,7 +369,9 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "BBC Events 03 - Winterwatch: Winter Celebrations - 14/12/2026 06:00 - 10:00"
+        "BBC Events 01 - no_brand_title: BBC Weather Live - 14/12/2026 07:10 - 07:09",
+        "BBC Events 03 - Winterwatch: Winter Celebrations - 14/12/2026 06:00 - 10:00",
+        "BBC Events 04 - no_brand_title: Suspected Russian Cyber-Attack on British Energy Sector - 14/12/2026 07:29 - 07:28"
       ],
       "sections": [],
       "events": []
@@ -522,12 +524,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Celtics at Nets - Sun 13/12 08:00pm",
-        "Raptors at Thunder - Sun 13/12 08:30pm",
-        "Pistons at Pacers - Sun 13/12 10:00pm",
-        "Rockets at Bulls - Sun 13/12 11:00pm",
-        "Clippers at Spurs - Mon 14/12 12:00am",
-        "Pelicans at Kings - Mon 14/12 02:00am",
         "Raptors at Hornets - Tue 15/12 12:00am",
         "Nets at Pistons - Tue 15/12 12:00am",
         "76ers at Magic - Tue 15/12 12:00am",
@@ -538,7 +534,9 @@
         "Knicks at Rockets - Tue 15/12 01:30am",
         "Hawks at Suns - Tue 15/12 02:00am",
         "Timberwolves at Jazz - Tue 15/12 02:00am",
-        "Pelicans at Lakers - Tue 15/12 03:00am"
+        "Pelicans at Lakers - Tue 15/12 03:00am",
+        "Spurs at Cavaliers - Wed 16/12 01:00am",
+        "Nuggets at Trail Blazers - Wed 16/12 04:00am"
       ],
       "sections": [],
       "events": []
@@ -653,21 +651,24 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Peacock 1 : M Slalom: Val d'Isere Run 1 (Alpine Skiing) - Sun 13/12 9:00am",
-        "Peacock 1 : M Slalom: Val d'Isere Run 2 (Alpine Skiing) - Sun 13/12 12:00pm",
-        "Peacock 1 : SS World Cup: Stavanger Day 3 (Speed Skating) - Sun 13/12 1:45pm",
-        "Peacock 2 : Goal Rush: Matchweek 15 (Premier League) - Sun 13/12 1:50pm",
-        "Peacock 3 : Arsenal v. Bournemouth (Premier League) - Sun 13/12 1:50pm",
-        "Peacock 4 : Sunderland v. Nott'm Forest (Premier League) - Sun 13/12 1:50pm",
-        "Peacock 1 : W Super-G: Beaver Creek (Alpine Skiing) - Sun 13/12 6:00pm",
-        "Peacock 2 : SB Slopestyle: Breckenridge (Snowboarding) - Sun 13/12 7:00pm",
-        "Peacock 3 : Grant Thornton Invit: Rd. 3 (Golf) - Sun 13/12 7:00pm",
-        "Peacock 1 : Bills vs. Packers (NFL) - Mon 14/12 12:00am",
-        "Peacock 2 : Sunday Night Football Final (NFL) - Mon 14/12 4:30am",
         "Peacock 1 : Performance View: PHI vs. ORL (NBA) - Mon 14/12 11:30pm",
         "Peacock 2 : 76ers vs. Magic (NBA) - Mon 14/12 11:30pm",
+        "Peacock 3 : Star Cam B (NBA) - Tue 15/12 12:00am",
+        "Peacock 4 : Star Cam A (NBA) - Tue 15/12 12:00am",
+        "Peacock 5 : Courtside View (NBA) - Tue 15/12 12:00am",
+        "Peacock 6 : Star Cam A (NBA) - Tue 15/12 12:00am",
+        "Peacock 7 : Star Cam B (NBA) - Tue 15/12 12:00am",
+        "Peacock 8 : Courtside View (NBA) - Tue 15/12 12:00am",
+        "Peacock 9 : Action Cams: PHI vs. ORL (NBA) - Tue 15/12 12:00am",
         "Peacock 1 : Performance View: SAS vs. CLE (NBA) - Wed 16/12 12:00am",
         "Peacock 2 : Spurs vs. Cavaliers (NBA) - Wed 16/12 12:00am",
+        "Peacock 3 : Courtside View (NBA) - Wed 16/12 1:00am",
+        "Peacock 4 : Star Cam B (NBA) - Wed 16/12 1:00am",
+        "Peacock 5 : Star Cam A (NBA) - Wed 16/12 1:00am",
+        "Peacock 6 : Courtside View (NBA) - Wed 16/12 1:00am",
+        "Peacock 7 : Star Cam B (NBA) - Wed 16/12 1:00am",
+        "Peacock 8 : Star Cam A (NBA) - Wed 16/12 1:00am",
+        "Peacock 9 : Action Cams: SAS vs. CLE (NBA) - Wed 16/12 1:00am",
         "Peacock 1 : Performance View: DEN vs. POR (NBA) - Wed 16/12 4:00am",
         "Peacock 2 : Nuggets vs. Trail Blazers (NBA) - Wed 16/12 4:00am",
         "Peacock 1 : Creighton vs. UConn (Basketball) - Thu 17/12 12:00am"
@@ -940,9 +941,7 @@
       "type": "plain",
       "last_updated": "",
       "status": "ok",
-      "fixtures": [
-        "ANTHONY PETTIS FC 27 - Mon 14/12 1:00am"
-      ],
+      "fixtures": [],
       "sections": [],
       "events": []
     }
