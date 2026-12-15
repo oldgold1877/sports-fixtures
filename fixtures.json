@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-15T08:15:30.211602+00:00",
+  "scraped_at": "2026-12-15T12:00:40.477834+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -267,6 +267,18 @@
           ]
         },
         {
+          "sport": "FOOTBALL",
+          "time": "16:00",
+          "name": "AL FAYHA - AL NASSR",
+          "datetime": "2026-12-16 16:00:00",
+          "channels": [
+            {
+              "name": "FOX SPORTS 2",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
           "sport": "BASKETBALL",
           "time": "00:00",
           "name": "VCU - CENTRAL CONNECTICUT",
@@ -415,8 +427,9 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
+        "BBC Events 01 - no_brand_title: Phone in: Does Social Care Make Your Blood Boil? - 15/12/2026 08:50 - 08:20",
+        "BBC Events 02 - no_brand_title: Casey Report: Social Care in England Needs Radical Reform - 15/12/2026 11:24 - 12:30",
         "BBC Events 03 - no_brand_title: BBC Weather Live - 15/12/2026 06:55 - 17:00",
-        "BBC Events 05 - Winterwatch: Winter Celebrations - 15/12/2026 06:00 - 12:00",
         "BBC Events 06 - no_brand_title: MPs Demand Better Protection for Women in Hotels - 15/12/2026 07:46 - 07:19",
         "BBC Events 07 - no_brand_title: Casey Report Calls for 'Complete Overhaul' of Adult Social Care - 15/12/2026 07:48 - 07:15",
         "BBC Events 08 - no_brand_title: President Trump Retaliates As World Leaders Criticise Russia's War in Ukraine - 15/12/2026 07:50 - 07:23"
@@ -468,22 +481,31 @@
         "ESPN Event 02 - 15/12/2026 - 08:25 UK / 03:25 ET - Soccer - Australian A-League Men: Adelaide United vs. Brisbane Roar FC",
         "ESPN Event 01 - 15/12/2026 - 17:50 UK / 12:50 ET - Soccer - Spanish Copa del Rey: Zamora vs. Real Betis (Round of 32) (Copa del Rey)",
         "ESPN Event 02 - 15/12/2026 - 17:50 UK / 12:50 ET - Soccer - Spanish Copa del Rey: CE Europa vs. Malaga CF (Round of 32) (Copa del Rey)",
+        "ESPN Event 06 - 15/12/2026 - 19:30 UK / 14:30 ET - Soccer - Spanish Copa del Rey: Real Zaragoza vs. FC Barcelona (Round of 32) (Copa del Rey)",
         "ESPN Event 04 - 15/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish Copa del Rey: Cartagena vs. Sevilla FC (Round of 32) (Copa del Rey)",
         "ESPN Event 05 - 15/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish Copa del Rey: Antequera vs. Villarreal CF (Round of 32) (Copa del Rey)",
-        "ESPN Event 07 - 15/12/2026 - 19:55 UK / 14:55 ET - Soccer - Spanish Copa del Rey: En Español-Real Zaragoza vs. FC Barcelona (16avos de Final) (Copa del Rey)",
         "ESPN Event 01 - 15/12/2026 - 22:30 UK / 17:30 ET - Football - NCAA Football: Kennesaw State vs. Tulsa",
-        "ESPN Event 02 - 16/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: New York Rangers vs. New Jersey Devils",
-        "ESPN Event 06 - 16/12/2026 - 00:00 UK / 19:00 ET - Basketball - NBA G League: Motor City Cruise vs. Cleveland Charge",
+        "ESPN Event 02 - 15/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Tampa Bay Lightning vs. Pittsburgh Penguins",
+        "ESPN Event 03 - 15/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Carolina Hurricanes vs. Columbus Blue Jackets",
+        "ESPN Event 06 - 15/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Calgary Flames vs. Buffalo Sabres",
+        "ESPN Event 04 - 16/12/2026 - 00:00 UK / 19:00 ET - Basketball - NBA G League: Motor City Cruise vs. Cleveland Charge",
+        "ESPN Event 05 - 16/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: New York Rangers vs. New Jersey Devils",
         "ESPN Event 07 - 16/12/2026 - 00:00 UK / 19:00 ET - Basketball - NBA G League: Greensboro Swarm vs. Capital City Go-Go",
         "ESPN Event 08 - 16/12/2026 - 00:00 UK / 19:00 ET - Basketball - NBA G League: Rio Grande Valley Vipers vs. Osceola Magic",
         "ESPN Event 09 - 16/12/2026 - 00:00 UK / 19:00 ET - Basketball - NBA G League: Noblesville Boom vs. Wisconsin Herd",
         "ESPN Event 10 - 16/12/2026 - 00:30 UK / 19:30 ET - Hockey - NHL: Los Angeles Kings vs. Detroit Red Wings",
         "ESPN Event 11 - 16/12/2026 - 00:30 UK / 19:30 ET - Basketball - NBA G League: Sioux Falls Skyforce vs. Iowa Wolves",
         "ESPN Event 12 - 16/12/2026 - 00:30 UK / 19:30 ET - Basketball - NBA G League: Oklahoma City Blue vs. Laketown Squadron",
-        "ESPN Event 16 - 16/12/2026 - 02:00 UK / 21:00 ET - Football - NCAA Football: Buffalo vs. North Texas",
+        "ESPN Event 13 - 16/12/2026 - 00:30 UK / 19:30 ET - Hockey - NHL: Seattle Kraken vs. Nashville Predators",
+        "ESPN Event 14 - 16/12/2026 - 00:30 UK / 19:30 ET - Hockey - NHL: Toronto Maple Leafs vs. Minnesota Wild",
+        "ESPN Event 15 - 16/12/2026 - 00:30 UK / 19:30 ET - Hockey - NHL: Winnipeg Jets vs. St. Louis Blues",
+        "ESPN Event 16 - 16/12/2026 - 01:00 UK / 20:00 ET - Football - NFL: Buffalo Bills vs. Green Bay Packers",
+        "ESPN Event 17 - 16/12/2026 - 01:30 UK / 20:30 ET - Hockey - NHL: New York Islanders vs. Utah Mammoth",
         "ESPN Event 18 - 16/12/2026 - 02:00 UK / 21:00 ET - Basketball - NBA G League: Memphis Hustle vs. Mexico City Capitanes",
         "ESPN Event 19 - 16/12/2026 - 02:00 UK / 21:00 ET - Basketball - NBA G League: Santa Cruz Warriors vs. Valley Suns",
+        "ESPN Event 20 - 16/12/2026 - 02:00 UK / 21:00 ET - Football - NCAA Football: Buffalo vs. North Texas",
         "ESPN Event 01 - 16/12/2026 - 03:00 UK / 22:00 ET - Basketball - NBA G League: Salt Lake City Stars vs. Stockton Kings",
+        "ESPN Event 02 - 16/12/2026 - 06:00 UK / 01:00 ET - Football - NFL: Denver Broncos vs. New York Jets",
         "ESPN Event 01 - 16/12/2026 - 17:40 UK / 12:40 ET - Soccer - Dutch KNVB Beker: GVVV Veenendaal vs. Feyenoord (Second Round)",
         "ESPN Event 02 - 16/12/2026 - 17:50 UK / 12:50 ET - Soccer - Spanish Copa del Rey: Castellon vs. Albacete (Round of 32) (Copa del Rey)",
         "ESPN Event 03 - 16/12/2026 - 17:50 UK / 12:50 ET - Soccer - Spanish Copa del Rey: Girona FC vs. D. Alaves (Round of 32) (Copa del Rey)",
@@ -499,8 +521,24 @@
         "ESPN Event 13 - 16/12/2026 - 19:50 UK / 14:50 ET - Soccer - UEFA Women's Champions League: En Español-FC Internazionale Milano vs. Arsenal FC (Fecha #6)",
         "ESPN Event 14 - 16/12/2026 - 19:55 UK / 14:55 ET - Soccer - Dutch KNVB Beker: PSV vs. Vitesse (Second Round)",
         "ESPN Event 01 - 17/12/2026 - 00:12 UK / 19:12 ET - Basketball - NBA: Washington Wizards vs. Boston Celtics",
-        "ESPN Event 02 - 17/12/2026 - 01:00 UK / 20:00 ET - Volleyball - League One Volleyball: LOVB Nebraska vs. LOVB Austin",
-        "ESPN Event 03 - 17/12/2026 - 02:00 UK / 21:00 ET - Hockey - NHL: New York Islanders vs. Colorado Avalanche"
+        "ESPN Event 02 - 17/12/2026 - 01:00 UK / 20:00 ET - Football - NFL: Kansas City Chiefs vs. Cincinnati Bengals",
+        "ESPN Event 03 - 17/12/2026 - 01:00 UK / 20:00 ET - Volleyball - League One Volleyball: LOVB Nebraska vs. LOVB Austin",
+        "ESPN Event 04 - 17/12/2026 - 01:30 UK / 20:30 ET - Hockey - NHL: New York Islanders vs. Colorado Avalanche",
+        "ESPN Event 05 - 17/12/2026 - 02:00 UK / 21:00 ET - Hockey - NHL: Vancouver Canucks vs. Anaheim Ducks",
+        "ESPN Event 06 - 17/12/2026 - 02:35 UK / 21:35 ET - Basketball - NBA: Los Angeles Lakers vs. Minnesota Timberwolves",
+        "ESPN Event 01 - 17/12/2026 - 06:00 UK / 01:00 ET - Football - NFL: Pittsburgh Steelers vs. Jacksonville Jaguars",
+        "ESPN Event 01 - 17/12/2026 - 17:50 UK / 12:50 ET - Soccer - Spanish Copa del Rey: FC Andorra vs. Tenerife (Round of 32) (Copa del Rey)",
+        "ESPN Event 02 - 17/12/2026 - 17:50 UK / 12:50 ET - Soccer - Spanish Copa del Rey: Cádiz vs. Sporting Gijon (Round of 32) (Copa del Rey)",
+        "ESPN Event 03 - 17/12/2026 - 19:30 UK / 14:30 ET - Soccer - Spanish Copa del Rey: Real Avila CF vs. Real Madrid (Round of 32) (Copa del Rey)",
+        "ESPN Event 04 - 17/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish Copa del Rey: En Español-Real Avila CF vs. Real Madrid (16avos de Final) (Copa del Rey)",
+        "ESPN Event 05 - 17/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish Copa del Rey: Granada vs. Athletic Club (Round of 32) (Copa del Rey)",
+        "ESPN Event 01 - 17/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Detroit Red Wings vs. Washington Capitals",
+        "ESPN Event 02 - 17/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Calgary Flames vs. Tampa Bay Lightning",
+        "ESPN Event 03 - 17/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Los Angeles Kings vs. Pittsburgh Penguins",
+        "ESPN Event 06 - 17/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Seattle Kraken vs. Columbus Blue Jackets",
+        "ESPN Event 07 - 17/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: St. Louis Blues vs. Boston Bruins",
+        "ESPN Event 04 - 18/12/2026 - 00:30 UK / 19:30 ET - Hockey - NHL: Dallas Stars vs. Edmonton Oilers",
+        "ESPN Event 05 - 18/12/2026 - 00:30 UK / 19:30 ET - Hockey - NHL: Toronto Maple Leafs vs. New Jersey Devils"
       ],
       "sections": [],
       "events": []
@@ -764,7 +802,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sport 2 - LIVE: ALM: Adelaide v Brisbane Roar - 08:25 15/12/2026",
         "Sky Sport 1 - LIVE: World Darts Championship: D5 Aft - 12:30 15/12/2026",
         "Sky Sport 1 UHD - LIVE: World Darts Championship: D5 Aft - 12:30 15/12/2026",
         "Sky Sport 1 - LIVE: World Darts Championship: D5 Eve - 19:00 15/12/2026",
@@ -888,7 +925,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 01 : Sportsnet Central: Dec. 14 - Tue 15/12 10:00am",
         "Sportsnet 01 : The JD Bunkis Podcast: Dec. 15 - Tue 15/12 2:00pm",
         "Sportsnet 02 : The Raptors Show: Dec. 15 - Tue 15/12 4:00pm",
         "Sportsnet 03 : GSOC Players' Cup - Draw 1 - Tue 15/12 4:30pm",
