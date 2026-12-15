@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-15T13:10:55.427951+00:00",
+  "scraped_at": "2026-12-15T18:00:40.433692+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -11,6 +11,22 @@
         {
           "section": "Sports Scene",
           "entries": [
+            {
+              "type": "date",
+              "text": "Tuesday 15 December 2026"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 05 - 20:00-22:00 - EFL Cup: Manchester City vs Bradford City 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 11 - 20:00-22:00 - EFL Cup: Manchester City vs Bradford City 720p"
+            },
+            {
+              "type": "date",
+              "text": "Additional"
+            },
             {
               "type": "fixture",
               "text": "SPORTS SCENE 12 - BETVICTOR SCOTTISH OPEN 2026 - Stream 1 — start Mon 14/12 10:00am — end Mon 21/12 3:00am"
@@ -427,12 +443,11 @@
       "status": "ok",
       "fixtures": [
         "BBC Events 01 - no_brand_title: Phone in: Does Social Care Make Your Blood Boil? - 15/12/2026 08:50 - 08:20",
-        "BBC Events 03 - no_brand_title: BBC Weather Live - 15/12/2026 06:55 - 17:00",
-        "BBC Events 04 - Winterwatch: Winter Celebrations - 15/12/2026 12:00 - 18:00",
+        "BBC Events 02 - no_brand_title: Watch The Scrum Live - 15/12/2026 17:49 - 19:00",
         "BBC Events 06 - no_brand_title: MPs Demand Better Protection for Women in Hotels - 15/12/2026 07:46 - 07:19",
         "BBC Events 07 - no_brand_title: Casey Report Calls for 'Complete Overhaul' of Adult Social Care - 15/12/2026 07:48 - 07:15",
         "BBC Events 08 - no_brand_title: President Trump Retaliates As World Leaders Criticise Russia's War in Ukraine - 15/12/2026 07:50 - 07:23",
-        "BBC Events 09 - no_brand_title: عالم الظهيرة - 15/12/2026 11:53 - 14:00"
+        "BBC Events 09 - no_brand_title: World Leaders Gather in Miami for G20 Summit - 15/12/2026 14:53 - 22:00"
       ],
       "sections": [],
       "events": []
@@ -478,7 +493,7 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 15/12/2026 - 17:50 UK / 12:50 ET - Soccer - Spanish Copa del Rey: Zamora vs. Real Betis (Round of 32) (Copa del Rey)",
+        "ESPN Event 01 - 15/12/2026 - 17:45 UK / 12:45 ET - Soccer - Spanish Copa del Rey: Zamora vs. Real Betis (Round of 32) (Copa del Rey)",
         "ESPN Event 02 - 15/12/2026 - 17:50 UK / 12:50 ET - Soccer - Spanish Copa del Rey: CE Europa vs. Malaga CF (Round of 32) (Copa del Rey)",
         "ESPN Event 06 - 15/12/2026 - 19:30 UK / 14:30 ET - Soccer - Spanish Copa del Rey: Real Zaragoza vs. FC Barcelona (Round of 32) (Copa del Rey)",
         "ESPN Event 04 - 15/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish Copa del Rey: Cartagena vs. Sevilla FC (Round of 32) (Copa del Rey)",
@@ -840,8 +855,8 @@
         "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 2nd Test D3 - 23:30 18/12/2026",
         "Sky Sport 2 - LIVE: ALM: Phoenix v Auckland FC - 03:00 19/12/2026",
         "Sky Sport 3 - LIVE: ALW: Melbourne City v Melb Victory - 05:30 19/12/2026",
-        "Sky Sport 5 - LIVE: ALW: Canberra Utd v Newcastle Jets - 05:55 19/12/2026",
         "Sky Sport 4 - LIVE: ALM: Brisbane Roar v Westrn Sydney - 05:55 19/12/2026",
+        "Sky Sport 5 - LIVE: ALW: Canberra Utd v Newcastle Jets - 05:55 19/12/2026",
         "Sky Sport 2 - LIVE: BBL: Thunder v Sixers - 08:00 19/12/2026",
         "Sky Sport 3 - LIVE: ALM: Melbourne City v Victory - 08:15 19/12/2026",
         "Sky Sport 1 - LIVE: India v Sri Lanka: 3rd ODI - 08:20 19/12/2026",
@@ -877,7 +892,12 @@
         "Sky Sport 2 - LIVE: White Ferns v Bangladesh: 2nd ODI - 21:30 20/12/2026",
         "Sky Sport 6 - LIVE: WNCL: Tasmania v Victoria - 23:25 20/12/2026",
         "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 2nd Test D5 - 23:30 20/12/2026",
-        "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 2nd Test D5 - 23:30 20/12/2026"
+        "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 2nd Test D5 - 23:30 20/12/2026",
+        "Sky Sport 2 - LIVE: ALM: Macarthur v Mariners - 07:55 21/12/2026",
+        "Sky Sport 1 - LIVE: BBL: Stars v Heat - 08:00 21/12/2026",
+        "Sky Sport 1 UHD - LIVE: BBL: Stars v Heat - 08:00 21/12/2026",
+        "Sky Sport 1 - LIVE: World Darts Championship: D11 Aft - 12:30 21/12/2026",
+        "Sky Sport 1 UHD - LIVE: World Darts Championship: D11 Aft - 12:30 21/12/2026"
       ],
       "sections": [],
       "events": []
@@ -922,8 +942,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 01 : The JD Bunkis Podcast: Dec. 15 - Tue 15/12 2:00pm",
-        "Sportsnet 02 : The Raptors Show: Dec. 15 - Tue 15/12 4:00pm",
         "Sportsnet 03 : GSOC Players' Cup - Draw 1 - Tue 15/12 4:30pm",
         "Sportsnet 04 : The FAN Hockey Show: Dec. 15 - Tue 15/12 5:00pm",
         "Sportsnet 01 : Frankly Hockey: Dec. 15 - Tue 15/12 7:00pm",
@@ -945,7 +963,8 @@
         "Sportsnet 01 : Sportsnet Central: Dec. 15 - Wed 16/12 10:00am",
         "Sportsnet 01 : The JD Bunkis Podcast: Dec. 16 - Wed 16/12 2:00pm",
         "Sportsnet 02 : The Raptors Show: Dec. 16 - Wed 16/12 4:00pm",
-        "Sportsnet 03 : GSOC Players' Cup - Draw 5 - Wed 16/12 4:30pm"
+        "Sportsnet 03 : GSOC Players' Cup - Draw 5 - Wed 16/12 4:30pm",
+        "Sportsnet 04 : The FAN Hockey Show: Dec. 16 - Wed 16/12 5:00pm"
       ],
       "sections": [],
       "events": []
