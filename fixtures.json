@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-16T04:55:40.176038+00:00",
+  "scraped_at": "2026-12-16T07:52:26.905148+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -127,14 +127,24 @@
           "time": "01:00",
           "name": "MARYLAND - MORGAN STATE",
           "datetime": "2026-12-16 01:00:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "BIG TEN NETWORK",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "BASKETBALL",
           "time": "04:00",
           "name": "PORTLAND TRAIL BLAZERS - DENVER NUGGETS",
           "datetime": "2026-12-16 04:00:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "NBC",
+              "category": "TV | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "BASKETBALL",
@@ -437,11 +447,9 @@
       "status": "ok",
       "fixtures": [
         "BBC Events 01 - no_brand_title: Phone in: Does Social Care Make Your Blood Boil? - 15/12/2026 08:50 - 08:20",
-        "BBC Events 02 - Winterwatch: Winter Celebrations - 16/12/2026 00:00 - 06:00",
         "BBC Events 03 - no_brand_title: What Happens When a Village Loses Its All of Its Pubs? - 16/12/2026 01:07 - 00:51",
-        "BBC Events 06 - no_brand_title: MPs Demand Better Protection for Women in Hotels - 15/12/2026 07:46 - 07:19",
-        "BBC Events 07 - no_brand_title: Casey Report Calls for 'Complete Overhaul' of Adult Social Care - 15/12/2026 07:48 - 07:15",
-        "BBC Events 08 - no_brand_title: President Trump Retaliates As World Leaders Criticise Russia's War in Ukraine - 15/12/2026 07:50 - 07:23"
+        "BBC Events 04 - no_brand_title: BBC Weather Live - 16/12/2026 05:38 - 00:04",
+        "BBC Events 05 - Winterwatch: Winter Celebrations - 16/12/2026 06:00 - 12:00"
       ],
       "sections": [],
       "events": []
@@ -486,13 +494,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 16 - 16/12/2026 - 01:00 UK / 20:00 ET - Football - NFL: Buffalo Bills vs. Green Bay Packers",
-        "ESPN Event 15 - 16/12/2026 - 01:00 UK / 20:00 ET - Hockey - NHL: Winnipeg Jets vs. St. Louis Blues",
-        "ESPN Event 01 - 16/12/2026 - 02:00 UK / 21:00 ET - Basketball - NBA G League: Memphis Hustle vs. Mexico City Capitanes",
-        "ESPN Event 02 - 16/12/2026 - 02:00 UK / 21:00 ET - Basketball - NBA G League: Santa Cruz Warriors vs. Valley Suns",
-        "ESPN Event 03 - 16/12/2026 - 02:00 UK / 21:00 ET - Hockey - NHL: New York Islanders vs. Utah Mammoth",
-        "ESPN Event 20 - 16/12/2026 - 02:02 UK / 21:02 ET - Football - NCAA Football: Buffalo vs. North Texas",
-        "ESPN Event 04 - 16/12/2026 - 03:00 UK / 22:00 ET - Basketball - NBA G League: Salt Lake City Stars vs. Stockton Kings",
         "ESPN Event 02 - 16/12/2026 - 06:00 UK / 01:00 ET - Football - NFL: Denver Broncos vs. New York Jets",
         "ESPN Event 01 - 16/12/2026 - 17:40 UK / 12:40 ET - Soccer - Dutch KNVB Beker: GVVV Veenendaal vs. Feyenoord (Second Round)",
         "ESPN Event 02 - 16/12/2026 - 17:50 UK / 12:50 ET - Soccer - Spanish Copa del Rey: Castellon vs. Albacete (Round of 32) (Copa del Rey)",
@@ -627,17 +628,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Calgary Flames at Buffalo Sabres - Wed 16/12 12:00am",
-        "Carolina Hurricanes at Columbus Blue Jackets - Wed 16/12 12:00am",
-        "Florida Panthers at Boston Bruins - Wed 16/12 12:00am",
-        "New York Rangers at New Jersey Devils - Wed 16/12 12:00am",
-        "Tampa Bay Lightning at Pittsburgh Penguins - Wed 16/12 12:00am",
-        "Los Angeles Kings at Detroit Red Wings - Wed 16/12 12:30am",
-        "Seattle Kraken at Nashville Predators - Wed 16/12 01:00am",
-        "Toronto Maple Leafs at Minnesota Wild - Wed 16/12 01:00am",
-        "Winnipeg Jets at St. Louis Blues - Wed 16/12 01:00am",
-        "New York Islanders at Utah Mammoth - Wed 16/12 02:00am",
-        "Washington Capitals at Dallas Stars - Wed 16/12 02:30am",
         "New York Rangers at Philadelphia Flyers - Thu 17/12 12:30am",
         "New York Islanders at Colorado Avalanche - Thu 17/12 02:00am",
         "Vancouver Canucks at Anaheim Ducks - Thu 17/12 02:00am",
@@ -646,7 +636,18 @@
         "Detroit Red Wings at Washington Capitals - Fri 18/12 12:00am",
         "Los Angeles Kings at Pittsburgh Penguins - Fri 18/12 12:00am",
         "Seattle Kraken at Columbus Blue Jackets - Fri 18/12 12:00am",
-        "St. Louis Blues at Boston Bruins - Fri 18/12 12:00am"
+        "St. Louis Blues at Boston Bruins - Fri 18/12 12:00am",
+        "Toronto Maple Leafs at New Jersey Devils - Fri 18/12 12:30am",
+        "Dallas Stars at Edmonton Oilers - Fri 18/12 01:00am",
+        "Carolina Hurricanes at Utah Mammoth - Fri 18/12 02:00am",
+        "Chicago Blackhawks at Ottawa Senators - Fri 18/12 06:00pm",
+        "Detroit Red Wings at Philadelphia Flyers - Sat 19/12 12:00am",
+        "Nashville Predators at New York Rangers - Sat 19/12 12:00am",
+        "Seattle Kraken at Pittsburgh Penguins - Sat 19/12 12:00am",
+        "Montreal Canadiens at Buffalo Sabres - Sat 19/12 12:30am",
+        "Anaheim Ducks at Minnesota Wild - Sat 19/12 01:00am",
+        "Carolina Hurricanes at Colorado Avalanche - Sat 19/12 02:00am",
+        "New York Islanders at Vegas Golden Knights - Sat 19/12 03:00am"
       ],
       "sections": [],
       "events": []
@@ -769,7 +770,7 @@
     {
       "name": "RUGBY EVENTS",
       "type": "plain",
-      "last_updated": "Last updated: Tue 15 Dec 2026 05:00:04 UK",
+      "last_updated": "Last updated: Wed 16 Dec 2026 05:00:03 UK",
       "status": "ok",
       "fixtures": [
         "FloSports 02 - United Rugby Championship: Munster Rugby vs Scarlets - 18 Dec 19:45 UK / 14:45 ET / 11:45 PT",
@@ -793,8 +794,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sport 4 - LIVE: Indian Premier League Auction 2027 - 05:30 16/12/2026",
-        "Sky Sport 2 - LIVE: BBL: Thunder v Strikers - 07:45 16/12/2026",
         "Sky Sport 1 - LIVE: India v Sri Lanka: 2nd ODI - 08:20 16/12/2026",
         "Sky Sport 1 UHD - LIVE: India v Sri Lanka: 2nd ODI - 08:20 16/12/2026",
         "Sky Sport 2 - LIVE: World Darts Championship: D6 Aft - 12:30 16/12/2026",
@@ -810,7 +809,7 @@
         "Sky Sport 1 UHD - LIVE: World Darts Championship: D7 - 12:30 17/12/2026",
         "Sky Sport 1 - LIVE: World Darts Championship: D7 Eve - 19:00 17/12/2026",
         "Sky Sport 1 UHD - LIVE: World Darts Championship: D7 Eve - 19:00 17/12/2026",
-        "Sky Sport 3 - LIVE: Global Youth Sevens Day 1 - 19:30 17/12/2026",
+        "Sky Sport 3 - LIVE: Global Youth Sevens Day 1 - 20:00 17/12/2026",
         "Sky Sport 2 - LIVE: White Ferns v Bangladesh: 1st ODI - 21:30 17/12/2026",
         "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 2nd Test D2 - 23:30 17/12/2026",
         "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 2nd Test D2 - 23:30 17/12/2026",
@@ -829,8 +828,8 @@
         "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 2nd Test D3 - 23:30 18/12/2026",
         "Sky Sport 2 - LIVE: ALM: Phoenix v Auckland FC - 03:00 19/12/2026",
         "Sky Sport 3 - LIVE: ALW: Melbourne City v Melb Victory - 05:30 19/12/2026",
-        "Sky Sport 4 - LIVE: ALM: Brisbane Roar v Westrn Sydney - 05:55 19/12/2026",
         "Sky Sport 5 - LIVE: ALW: Canberra Utd v Newcastle Jets - 05:55 19/12/2026",
+        "Sky Sport 4 - LIVE: ALM: Brisbane Roar v Westrn Sydney - 05:55 19/12/2026",
         "Sky Sport 2 - LIVE: BBL: Thunder v Sixers - 08:00 19/12/2026",
         "Sky Sport 3 - LIVE: ALM: Melbourne City v Victory - 08:15 19/12/2026",
         "Sky Sport 1 - LIVE: India v Sri Lanka: 3rd ODI - 08:20 19/12/2026",
@@ -871,7 +870,11 @@
         "Sky Sport 1 - LIVE: BBL: Stars v Heat - 08:00 21/12/2026",
         "Sky Sport 1 UHD - LIVE: BBL: Stars v Heat - 08:00 21/12/2026",
         "Sky Sport 1 - LIVE: World Darts Championship: D11 Aft - 12:30 21/12/2026",
-        "Sky Sport 1 UHD - LIVE: World Darts Championship: D11 Aft - 12:30 21/12/2026"
+        "Sky Sport 1 UHD - LIVE: World Darts Championship: D11 Aft - 12:30 21/12/2026",
+        "Sky Sport 1 - LIVE: World Darts Championship: D11 Eve - 19:00 21/12/2026",
+        "Sky Sport 1 UHD - LIVE: World Darts Championship: D11 Eve - 19:00 21/12/2026",
+        "Sky Sport 1 - LIVE: WTGL - 01:00 22/12/2026",
+        "Sky Sport 1 UHD - LIVE: WTGL - 01:00 22/12/2026"
       ],
       "sections": [],
       "events": []
@@ -882,7 +885,7 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sydney Thunder vs Adelaide Strikers",
+        "Sky Sports+ 1 | Sydney Thunder vs Adelaide Strikers",
         "Crystal Palace vs Sunderland",
         "Hobart Hurricanes vs Brisbane Heat",
         "Fleetwood vs Everton",
@@ -923,11 +926,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 11 : Seattle @ Nashville - Wed 16/12 1:00am",
-        "Sportsnet 12 : Toronto @ Minnesota - Wed 16/12 1:00am",
-        "Sportsnet 13 : Winnipeg @ St. Louis - Wed 16/12 1:00am",
-        "Sportsnet 05 : New York Islanders @ Utah - Wed 16/12 2:00am",
-        "Sportsnet 02 : Washington @ Dallas - Wed 16/12 2:30am",
         "Sportsnet 01 : Sportsnet Central: Dec. 15 - Wed 16/12 10:00am",
         "Sportsnet 01 : The JD Bunkis Podcast: Dec. 16 - Wed 16/12 2:00pm",
         "Sportsnet 02 : The Raptors Show: Dec. 16 - Wed 16/12 4:00pm",
@@ -940,7 +938,19 @@
         "Sportsnet 03 : Golden State @ Indiana - Thu 17/12 12:00am",
         "Sportsnet 04 : Washington @ Boston - Thu 17/12 12:00am",
         "Sportsnet 06 : GSOC Players' Cup - Draw 7 - Thu 17/12 12:30am",
-        "Sportsnet 07 : New York Rangers @ Philadelphia - Thu 17/12 12:30am"
+        "Sportsnet 07 : New York Rangers @ Philadelphia - Thu 17/12 12:30am",
+        "Sportsnet 05 : New York Islanders @ Colorado - Thu 17/12 2:00am",
+        "Sportsnet 02 : Los Angeles Lakers @ Minnesota - Thu 17/12 2:30am",
+        "Sportsnet 01 : San Jose @ Vegas - Thu 17/12 3:00am",
+        "Sportsnet 01 : Sportsnet Central: Dec. 16 - Thu 17/12 10:00am",
+        "Sportsnet 01 : The JD Bunkis Podcast: Dec. 17 - Thu 17/12 2:00pm",
+        "Sportsnet 02 : The Raptors Show: Dec. 17 - Thu 17/12 4:00pm",
+        "Sportsnet 03 : GSOC Players' Cup - Draw 9 - Thu 17/12 4:30pm",
+        "Sportsnet 04 : The FAN Hockey Show: Dec. 17 - Thu 17/12 5:00pm",
+        "Sportsnet 01 : Frankly Hockey: Dec. 17 - Thu 17/12 7:00pm",
+        "Sportsnet 02 : GSOC Players' Cup - Draw 10 - Thu 17/12 8:30pm",
+        "Sportsnet 05 : Real Kyper & Bourne: Dec. 17 - Thu 17/12 9:00pm",
+        "Sportsnet 01 : The FAN Pregame: Dec. 17 - Thu 17/12 11:00pm"
       ],
       "sections": [],
       "events": []
@@ -1029,7 +1039,12 @@
       "type": "plain",
       "last_updated": "",
       "status": "ok",
-      "fixtures": [],
+      "fixtures": [
+        "TSN 02 : Pat McAfee Show - Wed 16/12 5:00pm",
+        "TSN 01 : Rich Eisen Show - Wed 16/12 5:00pm",
+        "TSN 01 : NCAA Men's Basketball: Alabama vs. South Florida - Thu 17/12 12:00am",
+        "TSN 02 : NCAA Men's Basketball: Memphis vs. Texas - Thu 17/12 2:00am"
+      ],
       "sections": [],
       "events": []
     },
