@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-16T12:00:51.397014+00:00",
+  "scraped_at": "2026-12-16T17:43:45.790469+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -11,6 +11,26 @@
         {
           "section": "Sports Scene",
           "entries": [
+            {
+              "type": "date",
+              "text": "Wednesday 16 December 2026"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 06 - 19:30-21:30 - EFL Cup: Crystal Palace vs Sunderland 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 05 - 20:00-22:00 - EFL Cup: Liverpool vs AFC Bournemouth 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 11 - 20:00-22:00 - EFL Cup: Liverpool vs AFC Bournemouth 720p"
+            },
+            {
+              "type": "date",
+              "text": "Additional"
+            },
             {
               "type": "fixture",
               "text": "SPORTS SCENE 12 - BETVICTOR SCOTTISH OPEN 2026 - Stream 1 — start Mon 14/12 10:00am — end Mon 21/12 3:00am"
@@ -53,7 +73,10 @@
         "EVENT 04 - 16-Dec 07:55PM-10:00PM - UEFA Women's Champions League 2026/27: Roma vs Real Madrid - MD6 [SG]",
         "EVENT 02 - 17-Dec 07:55PM-10:00PM - Crvena Zvezda vs Trabzonspor - MD6 UEFA Conference League 2026/27 [SG]",
         "EVENT 03 - 17-Dec 07:55PM-10:00PM - Panathinaikos vs Brighton - MD6 UEFA Conference League 2026/27 [SG]",
-        "EVENT 04 - 17-Dec 07:55PM-10:00PM - UEFA Conference League 2026/27: Ajax vs Getafe - MD6 [SG]"
+        "EVENT 04 - 17-Dec 07:55PM-10:00PM - UEFA Conference League 2026/27: Ajax vs Getafe - MD6 [SG]",
+        "EVENT 04 - 18-Dec 03:50PM-06:00PM - TotalEnergies CAF Champions League 2026/27: Pyramids FC vs Al Hilal Club [SG]",
+        "EVENT 01 - 18-Dec 04:55PM-07:00PM - Super Lig 2026/27: Kasimpasa vs Fenerbahce [SG]",
+        "EVENT 03 - 18-Dec 05:20PM-07:25PM - Bundesliga 2 2026/27: Nuremberg vs Osnabruck [SG]"
       ],
       "sections": [],
       "events": []
@@ -401,14 +424,24 @@
           "time": "01:00",
           "name": "LOVB AUSTIN - LOVB NEBRASKA",
           "datetime": "2026-12-17 01:00:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "ESPNU",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "VOLLEYBALL",
           "time": "23:30",
           "name": "LOUISVILLE - PENN STATE",
           "datetime": "2026-12-17 23:30:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "ESPN",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
         }
       ]
     },
@@ -436,11 +469,10 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "BBC Events 01 - no_brand_title: Scottish Parliament Health, Care and Sport Committee - 16/12/2026 09:16 - 13:15",
-        "BBC Events 02 - no_brand_title: Tommy Robinson to be Sentenced for Harassment - 16/12/2026 10:53 - 13:00",
         "BBC Events 03 - no_brand_title: What Happens When a Village Loses Its All of Its Pubs? - 16/12/2026 01:07 - 00:51",
         "BBC Events 04 - no_brand_title: BBC Weather Live - 16/12/2026 05:38 - 00:04",
         "BBC Events 06 - no_brand_title: BBC Bitesize AI or Real? Festive Live Quiz 2026 - 16/12/2026 09:19 - 21:00",
+        "BBC Events 07 - Winterwatch: Winter Celebrations - 16/12/2026 12:00 - 18:00",
         "BBC Events 08 - no_brand_title: Burnham Says There Will Be £150 Fee on All Households to Fund BBC - 16/12/2026 11:51 - 18:00"
       ],
       "sections": [],
@@ -809,7 +841,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sport 2 - LIVE: World Darts Championship: D6 Aft - 12:30 16/12/2026",
         "Sky Sport 1 - LIVE: World Darts Championship: D6 Eve - 19:00 16/12/2026",
         "Sky Sport 1 UHD - LIVE: World Darts Championship: D6 Eve - 19:00 16/12/2026",
         "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 2nd Test D1 - 23:30 16/12/2026",
@@ -898,7 +929,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sports+ 1 | Sydney Thunder vs Adelaide Strikers",
         "Crystal Palace vs Sunderland",
         "Hobart Hurricanes vs Brisbane Heat",
         "Fleetwood vs Everton",
@@ -939,14 +969,13 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 01 : The JD Bunkis Podcast: Dec. 16 - Wed 16/12 2:00pm",
-        "Sportsnet 02 : The Raptors Show: Dec. 16 - Wed 16/12 4:00pm",
         "Sportsnet 03 : GSOC Players' Cup - Draw 5 - Wed 16/12 4:30pm",
         "Sportsnet 04 : The FAN Hockey Show: Dec. 16 - Wed 16/12 5:00pm",
         "Sportsnet 01 : Frankly Hockey: Dec. 16 - Wed 16/12 7:00pm",
         "Sportsnet 02 : GSOC Players' Cup - Draw 6 - Wed 16/12 8:30pm",
         "Sportsnet 05 : Real Kyper & Bourne: Dec. 16 - Wed 16/12 9:00pm",
         "Sportsnet 01 : The FAN Pregame: Dec. 16 - Wed 16/12 11:00pm",
+        "Sportsnet 08 : Road to the 2027 NHL Winter Classic: Episode 2  - Wed 16/12 11:30pm",
         "Sportsnet 03 : Golden State @ Indiana - Thu 17/12 12:00am",
         "Sportsnet 04 : Washington @ Boston - Thu 17/12 12:00am",
         "Sportsnet 06 : GSOC Players' Cup - Draw 7 - Thu 17/12 12:30am",
@@ -973,7 +1002,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Stan 01 : Kashima Antlers v Machida Zelvia - J.League 2026 - Wed 16/12 9:57am",
         "Stan 01 : Day 1 • Auckland - Global Youth Sevens 2026 - Thu 17/12 7:31pm",
         "Stan 12 : Ajax v Getafe - UEFA Conference League Matchday 6 2026/2027 - Thu 17/12 7:56pm",
         "Stan 08 : Atalanta v Mjällby - UEFA Conference League Matchday 6 2026/2027 - Thu 17/12 7:56pm",
@@ -1032,7 +1060,8 @@
         "Stan 14 : 4K • Arsenal v Manchester United - Premier League Matchweek 16 2026/2027 - Sun 20/12 4:21pm",
         "Stan 13 : Arsenal v Manchester United - Premier League Matchweek 16 2026/2027 - Sun 20/12 4:21pm",
         "Stan 01 : PL Weekend Wrap: Matchweek 16 - Dec 21 - Sun 20/12 7:01pm",
-        "Stan 01 : Chelsea v Aston Villa - Premier League Matchweek 16 2026/2027 - Mon 21/12 7:31pm"
+        "Stan 01 : Chelsea v Aston Villa - Premier League Matchweek 16 2026/2027 - Mon 21/12 7:31pm",
+        "Stan 02 : 4K • Chelsea v Aston Villa - Premier League Matchweek 16 2026/2027 - Mon 21/12 7:51pm"
       ],
       "sections": [],
       "events": []
