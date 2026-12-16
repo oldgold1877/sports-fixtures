@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-16T02:44:45.697510+00:00",
+  "scraped_at": "2026-12-16T04:55:40.176038+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -127,24 +127,14 @@
           "time": "01:00",
           "name": "MARYLAND - MORGAN STATE",
           "datetime": "2026-12-16 01:00:00",
-          "channels": [
-            {
-              "name": "BIG TEN NETWORK",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "BASKETBALL",
           "time": "04:00",
           "name": "PORTLAND TRAIL BLAZERS - DENVER NUGGETS",
           "datetime": "2026-12-16 04:00:00",
-          "channels": [
-            {
-              "name": "NBC",
-              "category": "TV | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "BASKETBALL",
@@ -349,14 +339,28 @@
           "time": "01:00",
           "name": "AEW DYNAMITE",
           "datetime": "2026-12-17 01:00:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "TSN 2",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "ICE HOCKEY",
           "time": "00:00",
           "name": "BOSTON - MONTREAL",
           "datetime": "2026-12-17 00:00:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "NESN",
+              "category": "SPORT | USA & CANADA"
+            },
+            {
+              "name": "TSN 5",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "ICE HOCKEY",
@@ -482,26 +486,13 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 16/12/2026 - 00:00 UK / 19:00 ET - Basketball - NBA G League: Greensboro Swarm vs. Capital City Go-Go",
-        "ESPN Event 02 - 16/12/2026 - 00:00 UK / 19:00 ET - Basketball - NBA G League: Rio Grande Valley Vipers vs. Osceola Magic",
-        "ESPN Event 04 - 16/12/2026 - 00:00 UK / 19:00 ET - Basketball - NBA G League: Motor City Cruise vs. Cleveland Charge",
-        "ESPN Event 09 - 16/12/2026 - 00:00 UK / 19:00 ET - Basketball - NBA G League: Noblesville Boom vs. Wisconsin Herd",
-        "ESPN Event 07 - 16/12/2026 - 00:00 UK / 19:00 ET - Basketball - NBA G League: Greensboro Swarm vs. Capital City Go-Go",
-        "ESPN Event 03 - 16/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: Carolina Hurricanes vs. Columbus Blue Jackets",
-        "ESPN Event 05 - 16/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: Carolina Hurricanes vs. Columbus Blue Jackets",
-        "ESPN Event 08 - 16/12/2026 - 00:00 UK / 19:00 ET - Basketball - NBA G League: Rio Grande Valley Vipers vs. Osceola Magic",
-        "ESPN Event 06 - 16/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: New York Rangers vs. New Jersey Devils",
-        "ESPN Event 10 - 16/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: New York Rangers vs. New Jersey Devils",
-        "ESPN Event 11 - 16/12/2026 - 00:28 UK / 19:28 ET - Hockey - NHL: Los Angeles Kings vs. Detroit Red Wings",
-        "ESPN Event 12 - 16/12/2026 - 00:30 UK / 19:30 ET - Basketball - NBA G League: Sioux Falls Skyforce vs. Iowa Wolves",
-        "ESPN Event 13 - 16/12/2026 - 00:30 UK / 19:30 ET - Basketball - NBA G League: Oklahoma City Blue vs. Laketown Squadron",
         "ESPN Event 16 - 16/12/2026 - 01:00 UK / 20:00 ET - Football - NFL: Buffalo Bills vs. Green Bay Packers",
         "ESPN Event 15 - 16/12/2026 - 01:00 UK / 20:00 ET - Hockey - NHL: Winnipeg Jets vs. St. Louis Blues",
-        "ESPN Event 19 - 16/12/2026 - 02:00 UK / 21:00 ET - Basketball - NBA G League: Santa Cruz Warriors vs. Valley Suns",
-        "ESPN Event 18 - 16/12/2026 - 02:00 UK / 21:00 ET - Basketball - NBA G League: Memphis Hustle vs. Mexico City Capitanes",
-        "ESPN Event 14 - 16/12/2026 - 02:00 UK / 21:00 ET - Hockey - NHL: New York Islanders vs. Utah Mammoth",
+        "ESPN Event 01 - 16/12/2026 - 02:00 UK / 21:00 ET - Basketball - NBA G League: Memphis Hustle vs. Mexico City Capitanes",
+        "ESPN Event 02 - 16/12/2026 - 02:00 UK / 21:00 ET - Basketball - NBA G League: Santa Cruz Warriors vs. Valley Suns",
+        "ESPN Event 03 - 16/12/2026 - 02:00 UK / 21:00 ET - Hockey - NHL: New York Islanders vs. Utah Mammoth",
         "ESPN Event 20 - 16/12/2026 - 02:02 UK / 21:02 ET - Football - NCAA Football: Buffalo vs. North Texas",
-        "ESPN Event 17 - 16/12/2026 - 03:00 UK / 22:00 ET - Basketball - NBA G League: Salt Lake City Stars vs. Stockton Kings",
+        "ESPN Event 04 - 16/12/2026 - 03:00 UK / 22:00 ET - Basketball - NBA G League: Salt Lake City Stars vs. Stockton Kings",
         "ESPN Event 02 - 16/12/2026 - 06:00 UK / 01:00 ET - Football - NFL: Denver Broncos vs. New York Jets",
         "ESPN Event 01 - 16/12/2026 - 17:40 UK / 12:40 ET - Soccer - Dutch KNVB Beker: GVVV Veenendaal vs. Feyenoord (Second Round)",
         "ESPN Event 02 - 16/12/2026 - 17:50 UK / 12:50 ET - Soccer - Spanish Copa del Rey: Castellon vs. Albacete (Round of 32) (Copa del Rey)",
@@ -898,19 +889,30 @@
         "Melbourne Stars vs Adelaide Strikers",
         "Sydney Thunder vs Sydney Sixers",
         "Brighton vs Chelsea",
+        "Melbourne Stars vs Brisbane Heat",
+        "Chelsea vs Villa",
+        "Mansfield vs Leyton Orient",
+        "Watford vs Bolton",
+        "Chelsea vs Aston Villa: Performance View",
+        "Barnet vs Leicester",
+        "Swansea vs Preston",
+        "Luton vs Crystal Palace U21",
+        "Barnsley vs Huddersfield",
         "Liverpool vs Spurs",
         "Perth Scorchers vs Hobart Hurricanes",
         "Brighton vs Ipswich",
-        "Watford vs Bolton",
-        "Liverpool vs Tottenham Hotspur: Performance View",
-        "Charlton vs Arsenal",
-        "Swansea vs Preston",
-        "Colchester vs Fleetwood",
-        "Barnsley vs Huddersfield",
-        "Forest vs Everton",
+        "Notts County vs Blackpool",
         "Northampton vs Exeter",
+        "Charlton vs Arsenal",
+        "Arsenal vs Man Utd",
+        "Wycombe vs Arsenal U21",
+        "Sheffield Wednesday vs Luton",
+        "Colchester vs Fleetwood",
+        "Forest vs Everton",
         "Sunderland vs Palace",
-        "Sheffield Wednesday vs Luton"
+        "Liverpool vs Crystal Palace",
+        "West Ham vs Birmingham",
+        "Arsenal vs Manchester United: Performance View"
       ],
       "sections": [],
       "events": []
@@ -921,13 +923,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 03 : Calgary @ Buffalo - Wed 16/12 12:00am",
-        "Sportsnet 04 : Carolina @ Columbus - Wed 16/12 12:00am",
-        "Sportsnet 07 : Florida @ Boston - Wed 16/12 12:00am",
-        "Sportsnet 06 : New York Rangers @ New Jersey - Wed 16/12 12:00am",
-        "Sportsnet 08 : Tampa Bay @ Pittsburgh - Wed 16/12 12:00am",
-        "Sportsnet 09 : GSOC Players' Cup - Draw 3 - Wed 16/12 12:30am",
-        "Sportsnet 10 : Los Angeles @ Detroit - Wed 16/12 12:30am",
         "Sportsnet 11 : Seattle @ Nashville - Wed 16/12 1:00am",
         "Sportsnet 12 : Toronto @ Minnesota - Wed 16/12 1:00am",
         "Sportsnet 13 : Winnipeg @ St. Louis - Wed 16/12 1:00am",
@@ -1034,9 +1029,7 @@
       "type": "plain",
       "last_updated": "",
       "status": "ok",
-      "fixtures": [
-        "TSN 02 : NCAA Men's Basketball: Clemson vs. South Carolina - Wed 16/12 2:00am"
-      ],
+      "fixtures": [],
       "sections": [],
       "events": []
     },
