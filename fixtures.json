@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-18T12:00:37.498974+00:00",
+  "scraped_at": "2026-12-18T13:33:02.786898+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -68,7 +68,10 @@
         "EVENT 04 - 19-Dec 05:20PM-07:30PM - Liverpool v Tottenham Hotspur (MW16) (201226) [SG]",
         "EVENT 05 - 19-Dec 05:25PM-07:40PM - LaLiga 2026/27: Osasuna vs Villarreal [SG]",
         "EVENT 07 - 19-Dec 07:25PM-09:30PM - Bundesliga 2 2026/27: Bochum vs Magdeburg [SG]",
-        "EVENT 02 - 19-Dec 07:55PM-10:00PM - LaLiga 2026/27: Barcelona vs Real Sociedad [SG]"
+        "EVENT 02 - 19-Dec 07:55PM-10:00PM - LaLiga 2026/27: Barcelona vs Real Sociedad [SG]",
+        "EVENT 01 - 20-Dec 12:20PM-02:25PM - Bundesliga 2 2026/27: Hannover vs Kaiserslautern [SG]",
+        "EVENT 03 - 20-Dec 12:52PM-03:00PM - LaLiga 2 2026/27: Albacete vs Mallorca [SG]",
+        "EVENT 04 - 20-Dec 12:55PM-03:10PM - LaLiga 2026/27: Rayo Vallecano vs Malaga [SG]"
       ],
       "sections": [],
       "events": []
@@ -752,18 +755,6 @@
           ]
         },
         {
-          "sport": "️ GOLF",
-          "time": "20:30",
-          "name": "PNC CHAMPIONSHIP",
-          "datetime": "2026-12-19 20:30:00",
-          "channels": [
-            {
-              "name": "NBC",
-              "category": "TV | USA & CANADA"
-            }
-          ]
-        },
-        {
           "sport": "ICE HOCKEY",
           "time": "00:30",
           "name": "BUFFALO SABRES - MONTREAL CANADIENS",
@@ -844,7 +835,9 @@
       "fixtures": [
         "BBC Events 02 - no_brand_title: Police - ‘We’re Tackling Mental Health, Not Crime' - 18/12/2026 01:12 - 00:51",
         "BBC Events 03 - no_brand_title: BBC Weather Live - 18/12/2026 05:23 - 20:30",
-        "BBC Events 04 - no_brand_title: Reaction to PM's 10-Year Plan - 18/12/2026 07:07 - 04:55"
+        "BBC Events 04 - no_brand_title: Reaction to PM's 10-Year Plan - 18/12/2026 07:07 - 04:55",
+        "BBC Events 05 - Equestrian: London International Horse Show: Dressage World Cup - 18/12/2026 13:20 - 16:14",
+        "BBC Events 08 - no_brand_title: A Former 'Cult' Priest Sentenced to 16 Years - 18/12/2026 11:33 - 11:20"
       ],
       "sections": [],
       "events": []
@@ -881,7 +874,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 02 - 18/12/2026 - 08:35 UK / 03:35 ET - Soccer - Australian A-League Men: Sydney FC vs. Perth Glory",
         "ESPN Event 01 - 18/12/2026 - 10:00 UK / 05:00 ET - Football - NFL: NFL Football: Prime Vision 2026 Week 15 San Francisco 49ers vs. Los Angeles Chargers",
         "ESPN Event 01 - 18/12/2026 - 16:00 UK / 11:00 ET - Football - NCAA Football: UConn vs. Florida Atlantic",
         "ESPN Event 03 - 18/12/2026 - 18:00 UK / 13:00 ET - Hockey - NHL: Chicago Blackhawks vs. Ottawa Senators",
@@ -1233,8 +1225,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sport 1 - LIVE: World Darts Championship: D8 Aft - 12:30 18/12/2026",
-        "Sky Sport 1 UHD - LIVE: World Darts Championship: D8 Aft - 12:30 18/12/2026",
         "Sky Sport 4 - LIVE: PGA Champions Tour: R1 - 17:00 18/12/2026",
         "Sky Sport 1 - LIVE: World Darts Championship: D8 Eve - 19:00 18/12/2026",
         "Sky Sport 1 UHD - LIVE: World Darts Championship: D8 Eve - 19:00 18/12/2026",
@@ -1320,7 +1310,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sports+ 1 | Melbourne Stars vs Adelaide Strikers",
         "Sydney Thunder vs Sydney Sixers",
         "Brighton vs Chelsea",
         "Perth Scorchers vs Hobart Hurricanes",
