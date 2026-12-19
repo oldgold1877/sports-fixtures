@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-19T12:00:39.559925+00:00",
+  "scraped_at": "2026-12-19T12:53:58.427187+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -107,22 +107,22 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "EVENT 02 - 19-Dec 11:50AM-02:00PM - Bundesliga 2 2026/27: St. Pauli vs Hertha [SG]",
-        "EVENT 03 - 19-Dec 12:20PM-02:50PM - Brentford v Newcastle United (MW16) [SG]",
-        "EVENT 01 - 19-Dec 12:35PM-02:45PM - Women's Super League 2026/27: Brighton vs Chelsea [SG]",
+        "EVENT 01 - 19-Dec 11:50AM-02:00PM - Bundesliga 2 2026/27: St. Pauli vs Hertha [SG]",
+        "EVENT 02 - 19-Dec 12:20PM-02:50PM - Brentford v Newcastle United (MW16) [SG]",
+        "EVENT 04 - 19-Dec 12:35PM-02:45PM - Women's Super League 2026/27: Brighton vs Chelsea [SG]",
         "EVENT 05 - 19-Dec 12:55PM-03:10PM - LaLiga 2026/27: Sevilla vs Racing de Santander [SG]",
-        "EVENT 02 - 19-Dec 02:20PM-04:30PM - Bundesliga 2026/27: Leverkusen vs Frankfurt [SG]",
+        "EVENT 01 - 19-Dec 02:20PM-04:30PM - Bundesliga 2026/27: Leverkusen vs Frankfurt [SG]",
         "EVENT 06 - 19-Dec 02:50PM-05:00PM - Bournemouth vs Coventry City (MW16) - Premier League 2026/27 [SG]",
         "EVENT 07 - 19-Dec 02:50PM-05:00PM - Leeds United vs Fulham (MW16) - Premier League 2026/27 [SG]",
         "EVENT 08 - 19-Dec 02:50PM-05:20PM - Manchester City v Hull City (MW16) (Goal Rush) [SG]",
         "EVENT 09 - 19-Dec 02:50PM-05:00PM - Manchester City vs Hull City (MW16) - Premier League 2026/27 [SG]",
-        "EVENT 01 - 19-Dec 03:10PM-05:25PM - LaLiga 2026/27: Valencia vs Espanyol [SG]",
-        "EVENT 03 - 19-Dec 03:55PM-06:00PM - Super Lig 2026/27: Galatasaray vs Alanyaspor [SG]",
-        "EVENT 02 - 19-Dec 05:20PM-07:25PM - Bundesliga 2026/27: Leipzig vs Dortmund [SG]",
-        "EVENT 04 - 19-Dec 05:20PM-07:30PM - Liverpool v Tottenham Hotspur (MW16) [SG]",
+        "EVENT 02 - 19-Dec 03:10PM-05:25PM - LaLiga 2026/27: Valencia vs Espanyol [SG]",
+        "EVENT 04 - 19-Dec 03:55PM-06:00PM - Super Lig 2026/27: Galatasaray vs Alanyaspor [SG]",
+        "EVENT 01 - 19-Dec 05:20PM-07:25PM - Bundesliga 2026/27: Leipzig vs Dortmund [SG]",
+        "EVENT 03 - 19-Dec 05:20PM-07:30PM - Liverpool v Tottenham Hotspur (MW16) [SG]",
         "EVENT 05 - 19-Dec 05:25PM-07:40PM - LaLiga 2026/27: Osasuna vs Villarreal [SG]",
         "EVENT 07 - 19-Dec 07:25PM-09:30PM - Bundesliga 2 2026/27: Bochum vs Magdeburg [SG]",
-        "EVENT 02 - 19-Dec 07:55PM-10:00PM - LaLiga 2026/27: Barcelona vs Real Sociedad [SG]",
+        "EVENT 01 - 19-Dec 07:55PM-10:00PM - LaLiga 2026/27: Barcelona vs Real Sociedad [SG]",
         "EVENT 01 - 20-Dec 12:20PM-02:25PM - Bundesliga 2 2026/27: Hannover vs Kaiserslautern [SG]",
         "EVENT 03 - 20-Dec 12:52PM-03:00PM - LaLiga 2 2026/27: Albacete vs Mallorca [SG]",
         "EVENT 04 - 20-Dec 12:55PM-03:10PM - LaLiga 2026/27: Rayo Vallecano vs Malaga [SG]",
@@ -260,12 +260,7 @@
           "time": "17:30",
           "name": "RB LEIPZIG - BORUSSIA DORTMUND",
           "datetime": "2026-12-19 17:30:00",
-          "channels": [
-            {
-              "name": "USA NETWORK",
-              "category": "TV | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "FOOTBALL",
@@ -348,7 +343,12 @@
           "time": "01:30",
           "name": "VANDERBILT - BELMONT",
           "datetime": "2026-12-19 01:30:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "ESPNU",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "BASKETBALL",
@@ -403,12 +403,7 @@
           "time": "17:30",
           "name": "SIOUX FALLS SKYFORCE - WINDY CITY BULLS",
           "datetime": "2026-12-19 17:30:00",
-          "channels": [
-            {
-              "name": "NBA TV",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "BASKETBALL",
@@ -475,14 +470,28 @@
           "time": "21:00",
           "name": "AUBURN - WISCONSIN",
           "datetime": "2026-12-19 21:00:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "ESPN",
+              "category": "SPORT | USA & CANADA"
+            },
+            {
+              "name": "TSN 4",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "BASKETBALL",
           "time": "21:30",
           "name": "FRESNO STATE - SACRAMENTO STATE",
           "datetime": "2026-12-19 21:30:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "USA NETWORK",
+              "category": "TV | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "BASKETBALL",
@@ -537,12 +546,7 @@
           "time": "23:30",
           "name": "ARIZONA - ARKANSAS",
           "datetime": "2026-12-19 23:30:00",
-          "channels": [
-            {
-              "name": "ESPN",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "EQUESTRIAN",
@@ -727,7 +731,12 @@
           "time": "16:00",
           "name": "AL NASSR - AL KHOLOOD",
           "datetime": "2026-12-20 16:00:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "FOX SPORTS 2",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "FOOTBALL",
@@ -1306,9 +1315,12 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
+        "BBC Events 02 - no_brand_title: Cymru Premier: Cambrian Utd v Haverfordwest - 19/12/2026 12:18 - 14:45",
         "BBC Events 03 - no_brand_title: David Sullivan: New Sexual Abuse Allegations - 19/12/2026 09:19 - 08:44",
         "BBC Events 04 - no_brand_title: BBC Weather Live - 19/12/2026 06:26 - 06:25",
-        "BBC Events 05 - Winterwatch: Winter Celebrations - 19/12/2026 12:00 - 14:45"
+        "BBC Events 05 - Winterwatch: Winter Celebrations - 19/12/2026 12:00 - 14:45",
+        "BBC Events 06 - no_brand_title: Cymru Premier:  Cambrian Utd v Hwlffordd - 19/12/2026 12:18 - 14:45",
+        "BBC Events 07 - no_brand_title: عالم الظهيرة - 19/12/2026 12:00 - 14:00"
       ],
       "sections": [],
       "events": []
@@ -1352,7 +1364,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 19/12/2026 - 08:40 UK / 03:40 ET - Soccer - Australian A-League Men: Melbourne City FC vs. Melbourne Victory",
         "ESPN Event 06 - 19/12/2026 - 10:55 UK / 05:55 ET - Soccer - Australian A-League Women: Perth Glory vs. Western Sydney Wanderers FC",
         "ESPN Event 01 - 19/12/2026 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA: Sevilla FC vs. Racing Santander (Matchday #17)",
         "ESPN Event 03 - 19/12/2026 - 12:55 UK / 07:55 ET - Soccer - Spanish LALIGA: En Español-Sevilla FC vs. Racing Santander (Fecha #17)",
@@ -1593,7 +1604,7 @@
       "fixtures": [
         "Paramount+ Event 01 - 11:50 - English Football League: Swansea City vs. Preston North End",
         "Paramount+ Event 02 - 11:50 - English Football League: Birmingham City vs. West Ham United",
-        "Paramount+ Event 03 - 12:05 - Barclays Womens Super League: Aston Villa vs. London City",
+        "Paramount+ Event 03 - 12:05 - Barclays Women's Super League: Aston Villa vs. London City",
         "Paramount+ Event 04 - 12:05 - Barclays Women's Super League: Brighton vs. Chelsea",
         "Paramount+ Event 05 - 13:20 - Serie A: Sassuolo vs. Parma",
         "Paramount+ Event 06 - 14:00 - English Football League: Burnley vs. Stoke City",
@@ -1692,9 +1703,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sport 2 - LIVE: World Darts Championship: D9 Aft - 12:30 19/12/2026",
-        "Sky Sport 4 - LIVE: WSL: Brighton v Chelsea - 12:35 19/12/2026",
-        "Sky Sport 5 - LIVE: WSL: Aston Villa v London City - 12:35 19/12/2026",
         "Sky Sport 3 - LIVE: L'ster Tigers v Sale Sharks - 15:00 19/12/2026",
         "Sky Sport 4 - LIVE: PFL Lyon - 16:00 19/12/2026",
         "Sky Sport 1 - LIVE: PREM: Saints v Chiefs - 17:25 19/12/2026",
@@ -1762,9 +1770,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sports+ 1 | Sydney Thunder vs Sydney Sixers",
-        "Sky Sports+ 2 | Watford vs Bolton",
         "Sky Sports+ 1 | Brighton vs Chelsea",
+        "Sky Sports+ 2 | Watford vs Bolton",
         "Sky Sports+ 3 | Swansea vs Preston",
         "Sky Sports+ 8 | Barnsley vs Huddersfield",
         "Sky Sports+ 9 | Northampton vs Exeter",
