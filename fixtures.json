@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-19T18:00:38.035080+00:00",
+  "scraped_at": "2026-12-19T20:02:32.503438+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -17,19 +17,7 @@
             },
             {
               "type": "fixture",
-              "text": "SPORTS SCENE 08 - 17:00-19:00 - Serie A: Milan vs Como 1080p"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 04 - 17:30-19:30 - EPL: Liverpool vs Tottenham Hotspur 4K"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 05 - 17:30-19:30 - EPL: Liverpool vs Tottenham Hotspur 1080p"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 11 - 17:30-19:30 - EPL: Liverpool vs Tottenham Hotspur 720p"
+              "text": "SPORTS SCENE 01 - 19:00-23:00 - Boxing: Haney vs. Paro 1080p"
             },
             {
               "type": "fixture",
@@ -74,6 +62,10 @@
             {
               "type": "fixture",
               "text": "SPORTS SCENE 15 - BETVICTOR SCOTTISH OPEN 2026 - Stream 4 — start Mon 14/12 10:00am — end Mon 21/12 3:00am"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 02 - 19:00-23:00 - Boxing: Cacace v Ball"
             }
           ]
         },
@@ -86,15 +78,7 @@
             },
             {
               "type": "fixture",
-              "text": "LIVE EVENTS"
-            },
-            {
-              "type": "fixture",
               "text": "LIVE EVENT 01 -  5am ZFN 05 Insu v Pereira"
-            },
-            {
-              "type": "fixture",
-              "text": "LIVE EVENT 02 - 1:10pmKhyzhniak v Kongolo"
             },
             {
               "type": "fixture",
@@ -147,12 +131,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "EVENT 01 - 19-Dec 03:55PM-06:00PM - Super Lig 2026/27: Galatasaray vs Alanyaspor [SG]",
-        "EVENT 02 - 19-Dec 05:20PM-07:25PM - Bundesliga 2026/27: Leipzig vs Dortmund [SG]",
-        "EVENT 03 - 19-Dec 05:20PM-07:30PM - Liverpool v Tottenham Hotspur (MW16) [SG]",
-        "EVENT 04 - 19-Dec 05:25PM-07:40PM - LaLiga 2026/27: Osasuna vs Villarreal [SG]",
-        "EVENT 07 - 19-Dec 07:25PM-09:30PM - Bundesliga 2 2026/27: Bochum vs Magdeburg [SG]",
-        "EVENT 02 - 19-Dec 07:55PM-10:00PM - LaLiga 2026/27: Barcelona vs Real Sociedad [SG]",
+        "EVENT 04 - 19-Dec 07:25PM-09:30PM - Bundesliga 2 2026/27: Bochum vs Magdeburg [SG]",
+        "EVENT 06 - 19-Dec 07:55PM-10:00PM - LaLiga 2026/27: Barcelona vs Real Sociedad [SG]",
         "EVENT 01 - 20-Dec 12:20PM-02:25PM - Bundesliga 2 2026/27: Hannover vs Kaiserslautern [SG]",
         "EVENT 03 - 20-Dec 12:52PM-03:00PM - LaLiga 2 2026/27: Albacete vs Mallorca [SG]",
         "EVENT 04 - 20-Dec 12:55PM-03:10PM - LaLiga 2026/27: Rayo Vallecano vs Malaga [SG]",
@@ -169,7 +149,9 @@
         "EVENT 01 - 20-Dec 06:25PM-08:30PM - Bundesliga 2026/27: Schalke vs Monchengladbach [SG]",
         "EVENT 05 - 20-Dec 07:52PM-10:00PM - LaLiga 2 2026/27: Castellon vs Granada [SG]",
         "EVENT 02 - 20-Dec 07:55PM-10:00PM - LaLiga 2026/27: Deportivo vs Real Madrid [SG]",
-        "EVENT 01 - 21-Dec 04:55PM-07:00PM - Super Lig 2026/27: Trabzonspor vs Kocaelispor [SG]"
+        "EVENT 01 - 21-Dec 04:55PM-07:00PM - Super Lig 2026/27: Trabzonspor vs Kocaelispor [SG]",
+        "EVENT 03 - 21-Dec 07:50PM-10:00PM - Chelsea v Aston Villa (MW16) [SG]",
+        "EVENT 04 - 21-Dec 07:55PM-10:00PM - LaLiga 2026/27: Athletic Bilbao vs Real Betis [SG]"
       ],
       "sections": [],
       "events": []
@@ -323,12 +305,7 @@
           "time": "21:00",
           "name": "FERRIS STATE - HARDING UNIVERSITY",
           "datetime": "2026-12-19 21:00:00",
-          "channels": [
-            {
-              "name": "ESPNU",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "FOOTBALL",
@@ -717,14 +694,36 @@
           "time": "01:00",
           "name": "KATY AT ALLEN",
           "datetime": "2026-12-20 01:00:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "NBC",
+              "category": "TV | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "FOOTBALL",
           "time": "01:20",
           "name": "BUFFALO BILLS - CHICAGO BEARS",
           "datetime": "2026-12-20 01:20:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "CBS",
+              "category": "TV | USA & CANADA"
+            },
+            {
+              "name": "TSN 1",
+              "category": "SPORT | USA & CANADA"
+            },
+            {
+              "name": "TSN 3",
+              "category": "SPORT | USA & CANADA"
+            },
+            {
+              "name": "TSN 4",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "FOOTBALL",
@@ -1099,12 +1098,7 @@
           "time": "20:00",
           "name": "VIRGINIA - UCONN",
           "datetime": "2026-12-20 20:00:00",
-          "channels": [
-            {
-              "name": "ESPN",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "BASKETBALL",
@@ -1135,12 +1129,7 @@
           "time": "21:00",
           "name": "NEBRASKA - FAIRLEIGH DICKINSON",
           "datetime": "2026-12-20 21:00:00",
-          "channels": [
-            {
-              "name": "BIG TEN NETWORK",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "BASKETBALL",
@@ -1339,11 +1328,10 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "BBC Events 02 - no_brand_title: Super Rygbi Cymru: Llandovery v Carmarthen Quins - 19/12/2026 16:40 - 19:15",
+        "BBC Events 01 - Signed: Strictly Come Dancing: The Final - 19/12/2026 18:44 - 21:09",
         "BBC Events 03 - no_brand_title: David Sullivan: New Sexual Abuse Allegations - 19/12/2026 09:19 - 08:44",
         "BBC Events 04 - no_brand_title: BBC Weather Live - 19/12/2026 06:26 - 06:25",
-        "BBC Events 07 - no_brand_title: بث مباشر | فرنسا.. احتجاجات ضد الحكومة وسط استنفار أمني - 19/12/2026 14:35 - 19:00",
-        "BBC Events 09 - no_brand_title: العالم هذا المساء - 19/12/2026 17:20 - 19:00"
+        "BBC Events 05 - Serie A: Roma v Juventus - 19/12/2026 19:39 - 21:50"
       ],
       "sections": [],
       "events": []
@@ -1387,42 +1375,40 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 19/12/2026 - 15:00 UK / 10:00 ET - Soccer - Spanish LALIGA: Valencia CF vs. RCD Espanyol (Matchday #17)",
-        "ESPN Event 02 - 19/12/2026 - 15:25 UK / 10:25 ET - Soccer - Dutch Eredivisie: Excelsior vs. AZ",
-        "ESPN Event 03 - 19/12/2026 - 15:30 UK / 10:30 ET - Soccer - German 3. Liga: FC Ingolstadt 04 vs. SV Meppen",
+        "ESPN Event 01 - 19/12/2026 - 17:00 UK / 12:00 ET - Hockey - NHL: Boston Bruins vs. New Jersey Devils",
         "ESPN Event 04 - 19/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: Tennessee Hometown Radio: #11 Iowa vs. #6 Tennessee (First Round)",
-        "ESPN Event 05 - 19/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: Baldwin Wallace vs. Cortland (Semifinal)",
-        "ESPN Event 06 - 19/12/2026 - 17:00 UK / 12:00 ET - Hockey - NHL: Boston Bruins vs. New Jersey Devils",
+        "ESPN Event 02 - 19/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: Baldwin Wallace vs. Cortland (Semifinal)",
         "ESPN Event 13 - 19/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: Tennessee Hometown Radio - #11 Iowa vs. #6 Tennessee (First Round)",
-        "ESPN Event 07 - 19/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: #11 Iowa vs. #6 Tennessee (First Round)",
+        "ESPN Event 05 - 19/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: #11 Iowa vs. #6 Tennessee (First Round)",
         "ESPN Event 12 - 19/12/2026 - 17:01 UK / 12:01 ET - Football - NCAA Football: SkyCast+: #11 Iowa vs. #6 Tennessee (First Round)",
         "ESPN Event 11 - 19/12/2026 - 17:06 UK / 12:06 ET - Football - NCAA Football: Field Pass with the Pat McAfee Show - #11 Iowa vs. #6 Tennessee (First Round)",
         "ESPN Event 10 - 19/12/2026 - 17:10 UK / 12:10 ET - Football - NCAA Football: En Español-#11 Iowa vs. #6 Tennessee (Primera Ronda)",
         "ESPN Event 14 - 19/12/2026 - 17:11 UK / 12:11 ET - Football - NCAA Football: Command Center - #11 Iowa vs. #6 Tennessee (First Round)",
-        "ESPN Event 18 - 19/12/2026 - 17:15 UK / 12:15 ET - Soccer - Spanish LALIGA: En Español-CA Osasuna vs. Villarreal CF",
-        "ESPN Event 15 - 19/12/2026 - 17:15 UK / 12:15 ET - Soccer - Spanish LALIGA: CA Osasuna vs. Villarreal CF (Matchday #17)",
-        "ESPN Event 16 - 19/12/2026 - 17:20 UK / 12:20 ET - Soccer - Spanish LALIGA 2: Burgos vs. Girona FC",
+        "ESPN Event 03 - 19/12/2026 - 17:15 UK / 12:15 ET - Soccer - Spanish LALIGA: CA Osasuna vs. Villarreal CF (Matchday #17)",
+        "ESPN Event 06 - 19/12/2026 - 17:15 UK / 12:15 ET - Soccer - Spanish LALIGA: En Español-CA Osasuna vs. Villarreal CF",
+        "ESPN Event 07 - 19/12/2026 - 17:20 UK / 12:20 ET - Soccer - Spanish LALIGA 2: En Español-Burgos vs. Girona FC",
+        "ESPN Event 08 - 19/12/2026 - 17:20 UK / 12:20 ET - Soccer - Spanish LALIGA 2: Burgos vs. Girona FC",
         "ESPN Event 19 - 19/12/2026 - 18:00 UK / 13:00 ET - Basketball - NBA G League: Valley Suns vs. College Park Skyhawks",
-        "ESPN Event 01 - 19/12/2026 - 19:30 UK / 14:30 ET - Soccer - Spanish LALIGA: En Español-FC Barcelona vs. Real Sociedad (Fecha #17)",
-        "ESPN Event 02 - 19/12/2026 - 19:30 UK / 14:30 ET - Soccer - Spanish LALIGA: FC Barcelona vs. Real Sociedad (Matchday #17)",
-        "ESPN Event 03 - 19/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: En Español-Almería vs. Valladolid",
-        "ESPN Event 08 - 19/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: Almeria vs. Valladolid",
-        "ESPN Event 09 - 19/12/2026 - 20:00 UK / 15:00 ET - Football - NCAA Football: Wheaton vs. Wisconsin-Whitewater (Semifinal)",
-        "ESPN Event 20 - 19/12/2026 - 20:00 UK / 15:00 ET - Hockey - NHL: Utah Mammoth vs. Edmonton Oilers",
+        "ESPN Event 09 - 19/12/2026 - 19:30 UK / 14:30 ET - Soccer - Spanish LALIGA: En Español-FC Barcelona vs. Real Sociedad (Fecha #17)",
+        "ESPN Event 15 - 19/12/2026 - 19:30 UK / 14:30 ET - Soccer - Spanish LALIGA: FC Barcelona vs. Real Sociedad (Matchday #17)",
+        "ESPN Event 16 - 19/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: Almeria vs. Valladolid",
+        "ESPN Event 17 - 19/12/2026 - 19:53 UK / 14:53 ET - Soccer - Spanish LALIGA 2: En Español-Almería vs. Valladolid",
+        "ESPN Event 18 - 19/12/2026 - 20:00 UK / 15:00 ET - Hockey - NHL: Utah Mammoth vs. Edmonton Oilers",
+        "ESPN Event 20 - 19/12/2026 - 20:00 UK / 15:00 ET - Football - NCAA Football: Wheaton vs. Wisconsin-Whitewater (Semifinal)",
         "ESPN Event 21 - 19/12/2026 - 20:30 UK / 15:30 ET - Basketball - NBA G League: Motor City Cruise vs. Rio Grande Valley Vipers",
-        "ESPN Event 04 - 19/12/2026 - 21:00 UK / 16:00 ET - Football - NCAA Football: South Dakota vs. South Dakota State (Semifinal)",
-        "ESPN Event 05 - 19/12/2026 - 21:00 UK / 16:00 ET - Football - NCAA Football: #2 Harding vs. #1 Ferris State (Championship)",
-        "ESPN Event 01 - 19/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Dallas Stars vs. Winnipeg Jets",
-        "ESPN Event 02 - 19/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Los Angeles Kings vs. Columbus Blue Jackets",
-        "ESPN Event 06 - 19/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: St. Louis Blues vs. Washington Capitals",
+        "ESPN Event 01 - 19/12/2026 - 21:00 UK / 16:00 ET - Football - NCAA Football: South Dakota vs. South Dakota State (Semifinal)",
+        "ESPN Event 02 - 19/12/2026 - 21:00 UK / 16:00 ET - Football - NCAA Football: #2 Harding vs. #1 Ferris State (Championship)",
+        "ESPN Event 03 - 19/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: St. Louis Blues vs. Washington Capitals",
+        "ESPN Event 04 - 19/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Dallas Stars vs. Winnipeg Jets",
+        "ESPN Event 05 - 19/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Los Angeles Kings vs. Columbus Blue Jackets",
         "ESPN Event 10 - 19/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Montreal Canadiens vs. Minnesota Wild",
         "ESPN Event 11 - 19/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Tampa Bay Lightning vs. Toronto Maple Leafs",
-        "ESPN Event 03 - 20/12/2026 - 00:00 UK / 19:00 ET - Volleyball - League One Volleyball: LOVB San Francisco vs. LOVB Atlanta",
-        "ESPN Event 04 - 20/12/2026 - 01:00 UK / 20:00 ET - Football - NCAA Football: Stephen F. Austin vs. Montana State (Semifinal)",
-        "ESPN Event 05 - 20/12/2026 - 01:55 UK / 20:55 ET - Soccer - Australian A-League Women: Wellington Phoenix vs. Brisbane Roar FC",
+        "ESPN Event 06 - 20/12/2026 - 00:00 UK / 19:00 ET - Volleyball - League One Volleyball: LOVB San Francisco vs. LOVB Atlanta",
+        "ESPN Event 01 - 20/12/2026 - 01:00 UK / 20:00 ET - Football - NCAA Football: Stephen F. Austin vs. Montana State (Semifinal)",
+        "ESPN Event 02 - 20/12/2026 - 01:55 UK / 20:55 ET - Soccer - Australian A-League Women: Wellington Phoenix vs. Brisbane Roar FC",
         "ESPN Event 07 - 20/12/2026 - 02:30 UK / 21:30 ET - Hockey - NHL: San Jose Sharks vs. Vancouver Canucks",
-        "ESPN Event 02 - 20/12/2026 - 05:30 UK / 00:30 ET - Football - NFL: Chicago Bears vs. Buffalo Bills",
-        "ESPN Event 01 - 20/12/2026 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Women: Sydney FC vs. Central Coast Mariners FC",
+        "ESPN Event 01 - 20/12/2026 - 05:30 UK / 00:30 ET - Football - NFL: Chicago Bears vs. Buffalo Bills",
+        "ESPN Event 02 - 20/12/2026 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Women: Sydney FC vs. Central Coast Mariners FC",
         "ESPN Event 04 - 20/12/2026 - 07:55 UK / 02:55 ET - Soccer - Australian A-League Men: Adelaide United vs. Newcastle Jets",
         "ESPN Event 03 - 20/12/2026 - 08:30 UK / 03:30 ET - Football - NFL: Seattle Seahawks vs. Philadelphia Eagles",
         "ESPN Event 02 - 20/12/2026 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA 2: Albacete vs. RCD Mallorca",
@@ -1619,18 +1605,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Paramount+ Event 01 - 11:50 - English Football League: Swansea City vs. Preston North End",
-        "Paramount+ Event 02 - 11:50 - English Football League: Birmingham City vs. West Ham United",
-        "Paramount+ Event 03 - 12:05 - Barclays Women's Super League: Aston Villa vs. London City",
-        "Paramount+ Event 04 - 12:05 - Barclays Women's Super League: Brighton vs. Chelsea",
-        "Paramount+ Event 05 - 13:20 - Serie A: Sassuolo vs. Parma",
-        "Paramount+ Event 06 - 14:00 - English Football League: Burnley vs. Stoke City",
-        "Paramount+ Event 07 - 14:00 - English Football League: Norwich City vs. Wolves",
-        "Paramount+ Event 08 - 14:00 - English Football League: Middlesbrough vs. Portsmouth",
-        "Paramount+ Event 09 - 14:00 - English Football League: Southampton vs. Blackburn Rovers",
-        "Paramount+ Event 10 - 14:00 - English Football League: Grimsby Town vs. Barnet",
-        "Paramount+ Event 11 - 14:00 - English Football League: Reading vs. Leicester City",
-        "Paramount+ Event 12 - 14:00 - English Football League: Wrexham vs. Queens Park Rangers",
         "Paramount+ Event 13 - 16:20 - Serie A: Milan vs. Como - Augmented Reality",
         "Paramount+ Event 14 - 16:20 - Serie A: Milan vs. Como",
         "Paramount+ Event 15 - 18:30 - Serie A: Roma vs. Juventus",
@@ -1703,14 +1677,7 @@
       "type": "plain",
       "last_updated": "Last updated: Sat 19 Dec 2026 05:00:04 UK",
       "status": "ok",
-      "fixtures": [
-        "FloSports 03 - French Top 14: Lyon vs Toulon - 19 Dec 13:30 UK / 08:30 ET / 05:30 PT",
-        "FloSports 04 - United Rugby Championship: Zebre Parma vs Benetton Rugby - 19 Dec 13:30 UK / 08:30 ET / 05:30 PT",
-        "FloSports 05 - United Rugby Championship: DHL Stormers vs Fidelity SecureDrive Lions - 19 Dec 14:00 UK / 09:00 ET / 06:00 PT",
-        "FloSports 06 - Premiership Rugby: Gloucester Rugby vs Saracens F.C. - 19 Dec 15:00 UK / 10:00 ET / 07:00 PT",
-        "FloSports 07 - United Rugby Championship: Cardiff vs Dragons - 19 Dec 15:00 UK / 10:00 ET / 07:00 PT",
-        "FloSports 08 - Premiership Rugby: Leicester Tigers vs Sale Sharks - 19 Dec 15:05 UK / 10:05 ET / 07:05 PT"
-      ],
+      "fixtures": [],
       "sections": [],
       "events": []
     },
@@ -1720,8 +1687,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sport 2 - LIVE: World Darts Championship: D9 Eve - 19:00 19/12/2026",
-        "Sky Sport 3 - LIVE: Global Youth Sevens Day 3 - 19:30 19/12/2026",
         "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 2nd Test D4 - 23:30 19/12/2026",
         "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 2nd Test D4 - 23:30 19/12/2026",
         "Sky Sport 2 - LIVE: ALW: Phoenix v Brisbane Roar - 02:00 20/12/2026",
@@ -1811,8 +1776,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 07 : Excelsior vs. AZ Alkmaar - Sat 19/12 3:20pm",
-        "Sportsnet 08 : Hollywoodbets Sharks vs. Vodacom Bulls  - Sat 19/12 4:20pm",
         "Sportsnet 09 : Boston @ New Jersey - Sat 19/12 5:00pm",
         "Sportsnet 10 : Northampton Saints vs. Exeter Chiefs - Sat 19/12 5:20pm",
         "Sportsnet 11 : Calgary @ Florida - Sat 19/12 6:00pm",
@@ -1829,7 +1792,14 @@
         "Sportsnet 01 : Sportsnet Central: Dec. 19 - Sun 20/12 10:00am",
         "Sportsnet 02 : Charlton Athletic vs. Arsenal - Sun 20/12 11:50am",
         "Sportsnet 03 : Manchester City vs. Everton - Sun 20/12 11:50am",
-        "Sportsnet 04 : French Language Broadcast: Ottawa @ Chicago - Sun 20/12 1:00pm"
+        "Sportsnet 04 : French Language Broadcast: Ottawa @ Chicago - Sun 20/12 1:00pm",
+        "Sportsnet 05 : Ottawa @ Chicago - Sun 20/12 1:00pm",
+        "Sportsnet 06 : Feyenoord vs. FC Twente - Sun 20/12 1:20pm",
+        "Sportsnet 01 : Liverpool vs. Crystal Palace - Sun 20/12 1:50pm",
+        "Sportsnet 07 : West Ham United vs. Birmingham City - Sun 20/12 1:50pm",
+        "Sportsnet 08 : Manchester United vs. Tottenham Hotspur - Sun 20/12 2:20pm",
+        "Sportsnet 09 : Bristol Bears vs. Harlequins - Sun 20/12 2:50pm",
+        "Sportsnet 10 : Go Ahead Eagles vs. AFC Ajax - Sun 20/12 3:35pm"
       ],
       "sections": [],
       "events": []
@@ -1840,15 +1810,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Stan 09 : Bournemouth v Coventry City - Premier League Matchweek 16 2026/2027 - Sat 19/12 2:51pm",
-        "Stan 07 : Goal Rush: Manchester City v Hull City • 20 Dec - Premier League 2026/2027 - Sat 19/12 2:51pm",
-        "Stan 06 : Leeds United v Fulham - Premier League Matchweek 16 2026/2027 - Sat 19/12 2:51pm",
-        "Stan 08 : Manchester City v Hull City - Premier League Matchweek 16 2026/2027 - Sat 19/12 2:51pm",
-        "Stan 10 : Gloucester v Saracens - PREM Rugby Round 7 2026/27 - Sat 19/12 2:56pm",
-        "Stan 11 : Leicester v Sale - PREM Rugby Round 7 2026/27 - Sat 19/12 3:01pm",
-        "Stan 12 : PFL 16 - Lyon 2026 - Sat 19/12 4:01pm",
-        "Stan 13 : 4K • Liverpool v Tottenham Hotspur - Premier League Matchweek 16 2026/2027 - Sat 19/12 5:21pm",
-        "Stan 14 : Liverpool v Tottenham Hotspur - Premier League Matchweek 16 2026/2027 - Sat 19/12 5:21pm",
+        "Stan 14 : Liverpool v Tottenham Hotspur - Premier League Matchweek 16 2026/2027 - Sat 19/12 5:17pm",
+        "Stan 13 : 4K • Liverpool v Tottenham Hotspur - Premier League Matchweek 16 2026/2027 - Sat 19/12 5:20pm",
         "Stan 15 : Northampton v Exeter - PREM Rugby Round 7 2026/27 - Sat 19/12 5:26pm",
         "Stan 01 : One Last Backhand: Stan Wawrinka - Sat 19/12 7:11pm",
         "Stan 02 : Day 3 • Auckland - Global Youth Sevens 2026 - Sat 19/12 7:31pm",
@@ -1893,7 +1856,18 @@
         "Stan 04 : Exeter v Saracens - PREM Rugby Round 8 2026/27 - Sun 27/12 3:01pm",
         "Stan 06 : 4K • Manchester United v Nottingham Forest - Premier League Matchweek 17 2026/2027 - Sun 27/12 4:21pm",
         "Stan 05 : Manchester United v Nottingham Forest - Premier League Matchweek 17 2026/2027 - Sun 27/12 4:21pm",
-        "Stan 02 : Bath v Leicester - PREM Rugby Round 8 2026/27 - Sun 27/12 5:26pm"
+        "Stan 02 : Bath v Leicester - PREM Rugby Round 8 2026/27 - Sun 27/12 5:26pm",
+        "Stan 07 : 4K • Crystal Palace v Arsenal - Premier League Matchweek 17 2026/2027 - Sun 27/12 6:51pm",
+        "Stan 08 : Crystal Palace v Arsenal - Premier League Matchweek 17 2026/2027 - Sun 27/12 6:51pm",
+        "Stan 01 : PL Weekend Wrap: Matchweek 17 - Dec 28 - Sun 27/12 9:31pm",
+        "Stan 03 : Morning Show: Day 3 • Sydney Hobart 2026 - Sun 27/12 11:01pm",
+        "Stan 01 : Afternoon Show: Day 3 • Sydney Hobart 2026 - Mon 28/12 5:01am",
+        "Stan 01 : Harlequins v Northampton - PREM Rugby Round 8 2026/27 - Mon 28/12 4:56pm",
+        "Stan 02 : Morning Show: Day 4 • Sydney Hobart 2026 - Mon 28/12 11:01pm",
+        "Stan 01 : Afternoon Show: Day 4 • Sydney Hobart 2026 - Tue 29/12 5:01am",
+        "Stan 01 : Women's Elite: Besançon - UCI Cyclo-cross World Cup 2026/27 - Tue 29/12 12:31pm",
+        "Stan 02 : Men's Elite: Besançon - UCI Cyclo-cross World Cup 2026/27 - Tue 29/12 2:01pm",
+        "Stan 03 : Tottenham Hotspur v Brighton & Hove Albion - Premier League Matchweek 18 2026/2027 - Tue 29/12 6:31pm"
       ],
       "sections": [],
       "events": []
@@ -1916,8 +1890,6 @@
         "TSN 05 : Field Pass with The Pat McAfee Show: Iowa vs. Tennessee - Sat 19/12 5:00pm",
         "TSN 03 : NCAA Division III Football: Semifinal - Baldwin Wallace vs. SUNY Cortland - Sat 19/12 5:00pm",
         "TSN 04 : SkyCast: CFP First Round - Iowa vs. Tennessee - Sat 19/12 5:00pm",
-        "TSN 06 : LaLiga 2: Burgos vs. Girona - Sat 19/12 5:18pm",
-        "TSN 07 : LaLiga: Osasuna vs. Villarreal - Sat 19/12 5:18pm",
         "TSN 01 : LaLiga: Barcelona vs. Real Sociedad - Sat 19/12 7:30pm",
         "TSN 08 : NCAA Division III Football: Semifinal - Wheaton vs. Wisconsin Whitewater - Sat 19/12 8:00pm",
         "TSN 09 : FCS Football Championship: Semifinal - South Dakota vs. South Dakota State - Sat 19/12 9:00pm",
