@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-20T15:56:20.064618+00:00",
+  "scraped_at": "2026-12-20T18:00:38.754710+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -14,26 +14,6 @@
             {
               "type": "date",
               "text": "Sunday 20 December 2026"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 05 - 14:00-16:00 - EPL: Nottingham Forest vs Everton 1080p"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 06 - 14:00-16:00 - EPL: Sunderland vs Crystal Palace 1080p"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 09 - 14:00-16:00 - EPL: Brighton & Hove Albion vs Ipswich Town 1080p"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 11 - 14:00-16:00 - EPL: Nottingham Forest vs Everton 720p"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 03 - 15:15-17:15 - La Liga: Celta de Vigo vs Atlético Madrid 1080p"
             },
             {
               "type": "fixture",
@@ -99,6 +79,10 @@
             {
               "type": "fixture",
               "text": "LIVE EVENT 11 - 11pm GCW Highest In The Room"
+            },
+            {
+              "type": "fixture",
+              "text": "LIVE EVENT 12 - 4:30amPancrase 369"
             }
           ]
         }
@@ -111,19 +95,13 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "EVENT 02 - 20-Dec 01:50PM-04:20PM - Brighton & Hove Albion v Ipswich Town (MW16) (Goal Rush) [SG]",
-        "EVENT 03 - 20-Dec 01:50PM-04:00PM - Brighton and Hove Albion vs Ipswich Town (MW16) - Premier League 2026/27 [SG]",
-        "EVENT 04 - 20-Dec 01:50PM-04:00PM - Nottingham Forest vs Everton (MW16) - Premier League 2026/27 [SG]",
-        "EVENT 05 - 20-Dec 01:50PM-04:00PM - Sunderland vs Crystal Palace (MW16) - Premier League 2026/27 [SG]",
-        "EVENT 06 - 20-Dec 02:25PM-04:25PM - Bundesliga 2026/27: Freiburg vs Stuttgart [SG]",
-        "EVENT 07 - 20-Dec 03:10PM-05:25PM - LaLiga 2026/27: Celta Vigo vs Atletico Madrid [SG]",
-        "EVENT 03 - 20-Dec 04:20PM-06:30PM - Arsenal v Manchester United (MW16) [SG]",
-        "EVENT 04 - 20-Dec 04:25PM-06:25PM - Bundesliga 2026/27: FC Union vs Hoffenheim [SG]",
-        "EVENT 01 - 20-Dec 05:25PM-07:40PM - LaLiga 2026/27: Alaves vs Elche [SG]",
-        "EVENT 02 - 20-Dec 05:25PM-07:30PM - LaLiga 2026/27: Getafe vs Levante [SG]",
+        "EVENT 01 - 20-Dec 04:20PM-06:30PM - Arsenal v Manchester United (MW16) [SG]",
+        "EVENT 02 - 20-Dec 04:25PM-06:25PM - Bundesliga 2026/27: FC Union vs Hoffenheim [SG]",
+        "EVENT 04 - 20-Dec 05:25PM-07:40PM - LaLiga 2026/27: Alaves vs Elche [SG]",
+        "EVENT 05 - 20-Dec 05:25PM-07:30PM - LaLiga 2026/27: Getafe vs Levante [SG]",
         "EVENT 06 - 20-Dec 06:25PM-08:30PM - Bundesliga 2026/27: Schalke vs Monchengladbach [SG]",
-        "EVENT 02 - 20-Dec 07:52PM-10:00PM - LaLiga 2 2026/27: Castellon vs Granada [SG]",
-        "EVENT 01 - 20-Dec 07:55PM-10:00PM - LaLiga 2026/27: Deportivo vs Real Madrid [SG]",
+        "EVENT 05 - 20-Dec 07:52PM-10:00PM - LaLiga 2 2026/27: Castellon vs Granada [SG]",
+        "EVENT 04 - 20-Dec 07:55PM-10:00PM - LaLiga 2026/27: Deportivo vs Real Madrid [SG]",
         "EVENT 01 - 21-Dec 04:55PM-07:00PM - Super Lig 2026/27: Trabzonspor vs Kocaelispor [SG]",
         "EVENT 03 - 21-Dec 07:50PM-10:00PM - Chelsea v Aston Villa (MW16) [SG]",
         "EVENT 04 - 21-Dec 07:55PM-10:00PM - LaLiga 2026/27: Athletic Bilbao vs Real Betis [SG]"
@@ -428,12 +406,7 @@
           "time": "02:00",
           "name": "CINCINNATI - CLEMSON",
           "datetime": "2026-12-20 02:00:00",
-          "channels": [
-            {
-              "name": "ESPNU",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "BASKETBALL",
@@ -756,16 +729,7 @@
           "time": "23:00",
           "name": "SWEDEN U20 - CANADA U20",
           "datetime": "2026-12-20 23:00:00",
-          "channels": [
-            {
-              "name": "TSN 4",
-              "category": "SPORT | USA & CANADA"
-            },
-            {
-              "name": "TSN 5",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "VOLLEYBALL",
@@ -1078,11 +1042,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "BBC Events 01 - no_brand_title: بث مباشر | حزب الله يحشد مناصريه في وسط بيروت - 20/12/2026 11:28 - 16:00",
-        "BBC Events 02 - Premiership Women's Rugby: Saracens v Gloucester-Hartpury - 20/12/2026 14:39 - 17:00",
-        "BBC Events 05 - no_brand_title: BBC Weather Live - 20/12/2026 05:38 - 05:07",
-        "BBC Events 06 - Women's Super League: Manchester United v Tottenham Hotspur - 20/12/2026 14:15 - 16:44",
-        "BBC Events 07 - Rugby - Celtic Challenge: Celtic Challenge: Gwalia Lightning v Brython Thunder - 20/12/2026 14:36 - 17:30"
+        "BBC Events 01 - Winterwatch: Winter Celebrations - 20/12/2026 16:45 - 19:00",
+        "BBC Events 05 - no_brand_title: BBC Weather Live - 20/12/2026 05:38 - 05:07"
       ],
       "sections": [],
       "events": []
@@ -1128,31 +1089,28 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 20/12/2026 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA 2: En Español-Albacete vs. RCD Mallorca",
-        "ESPN Event 02 - 20/12/2026 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA: Rayo Vallecano vs. Malaga CF (Matchday #17)",
-        "ESPN Event 03 - 20/12/2026 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA 2: Albacete vs. RCD Mallorca",
-        "ESPN Event 06 - 20/12/2026 - 13:00 UK / 08:00 ET - Hockey - NHL: Ottawa Senators vs. Chicago Blackhawks",
-        "ESPN Event 04 - 20/12/2026 - 13:20 UK / 08:20 ET - Soccer - Dutch Eredivisie: Feyenoord vs. FC Twente",
-        "ESPN Event 05 - 20/12/2026 - 15:00 UK / 10:00 ET - Soccer - Spanish LALIGA: En Español-Celta de Vigo vs. Atlético de Madrid (Fecha #17)",
+        "ESPN Event 01 - 20/12/2026 - 15:00 UK / 10:00 ET - Soccer - Spanish LALIGA: Celta de Vigo vs. Atletico de Madrid (Matchday #17)",
+        "ESPN Event 02 - 20/12/2026 - 15:00 UK / 10:00 ET - Soccer - Spanish LALIGA: En Español-Celta de Vigo vs. Atlético de Madrid (Fecha #17)",
         "ESPN Event 08 - 20/12/2026 - 15:10 UK / 10:10 ET - Soccer - Spanish LALIGA: Celta de Vigo vs. Atletico de Madrid (Matchday #17)",
         "ESPN Event 09 - 20/12/2026 - 15:25 UK / 10:25 ET - Soccer - German 3. Liga: TSV Havelse vs. SC Verl",
-        "ESPN Event 10 - 20/12/2026 - 15:35 UK / 10:35 ET - Soccer - Dutch Eredivisie: Go Ahead Eagles vs. Ajax",
-        "ESPN Event 02 - 20/12/2026 - 17:15 UK / 12:15 ET - Soccer - Spanish LALIGA: En Español-D. Alavés vs. Elche CF (Fecha #17)",
-        "ESPN Event 01 - 20/12/2026 - 17:20 UK / 12:20 ET - Soccer - Spanish LALIGA: Getafe CF vs. Levante UD (Matchday #17)",
-        "ESPN Event 04 - 20/12/2026 - 17:20 UK / 12:20 ET - Soccer - Spanish LALIGA: D. Alaves vs. Elche CF (Matchday #17)",
-        "ESPN Event 06 - 20/12/2026 - 17:30 UK / 12:30 ET - Hockey - NHL: Philadelphia Flyers vs. Boston Bruins",
-        "ESPN Event 03 - 20/12/2026 - 18:00 UK / 13:00 ET - Basketball - NBA G League: Westchester Knicks vs. Iowa Wolves",
-        "ESPN Event 07 - 20/12/2026 - 18:00 UK / 13:00 ET - Golf - WTGL: New York Golf Club vs. Atlanta Drive GC (Semifinal)",
-        "ESPN Event 11 - 20/12/2026 - 18:30 UK / 13:30 ET - Soccer - German 3. Liga: Rot-Weiss Essen vs. Fortuna Dusseldorf",
-        "ESPN Event 12 - 20/12/2026 - 18:55 UK / 13:55 ET - Soccer - Dutch Eredivisie: PSV vs. PEC Zwolle",
-        "ESPN Event 05 - 20/12/2026 - 19:30 UK / 14:30 ET - Soccer - Spanish LALIGA: En Español-Deportivo A Coruña vs. Real Madrid (Fecha #17)",
+        "ESPN Event 03 - 20/12/2026 - 15:40 UK / 10:40 ET - Soccer - Dutch Eredivisie: Go Ahead Eagles vs. Ajax",
+        "ESPN Event 04 - 20/12/2026 - 17:12 UK / 12:12 ET - Soccer - Spanish LALIGA: En Español-D. Alavés vs. Elche CF (Fecha #17)",
+        "ESPN Event 05 - 20/12/2026 - 17:15 UK / 12:15 ET - Soccer - Spanish LALIGA: En Español-Getafe CF vs. Levante UD",
+        "ESPN Event 06 - 20/12/2026 - 17:15 UK / 12:15 ET - Soccer - Spanish LALIGA: Getafe CF vs. Levante UD (Matchday #17)",
+        "ESPN Event 07 - 20/12/2026 - 17:16 UK / 12:16 ET - Soccer - Spanish LALIGA: D. Alaves vs. Elche CF (Matchday #17)",
+        "ESPN Event 10 - 20/12/2026 - 18:00 UK / 13:00 ET - Basketball - NBA G League: Westchester Knicks vs. Iowa Wolves",
+        "ESPN Event 11 - 20/12/2026 - 18:00 UK / 13:00 ET - Golf - WTGL: New York Golf Club vs. Atlanta Drive GC (Semifinal)",
+        "ESPN Event 12 - 20/12/2026 - 18:00 UK / 13:00 ET - Hockey - NHL: Philadelphia Flyers vs. Boston Bruins",
+        "ESPN Event 13 - 20/12/2026 - 18:30 UK / 13:30 ET - Soccer - German 3. Liga: Rot-Weiss Essen vs. Fortuna Dusseldorf",
+        "ESPN Event 14 - 20/12/2026 - 18:55 UK / 13:55 ET - Soccer - Dutch Eredivisie: PSV vs. PEC Zwolle",
+        "ESPN Event 01 - 20/12/2026 - 19:30 UK / 14:30 ET - Soccer - Spanish LALIGA: En Español-Deportivo A Coruña vs. Real Madrid (Fecha #17)",
         "ESPN Event 08 - 20/12/2026 - 19:30 UK / 14:30 ET - Soccer - Spanish LALIGA: Deportivo A Coruña vs. Real Madrid (Matchday #17)",
+        "ESPN Event 02 - 20/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: Castellón vs. Granada",
         "ESPN Event 09 - 20/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: En Español-Castellón vs. Granada",
-        "ESPN Event 10 - 20/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: Castellón vs. Granada",
-        "ESPN Event 02 - 20/12/2026 - 21:30 UK / 16:30 ET - Hockey - NHL: Dallas Stars vs. Winnipeg Jets",
+        "ESPN Event 03 - 20/12/2026 - 21:30 UK / 16:30 ET - Hockey - NHL: Dallas Stars vs. Winnipeg Jets",
         "ESPN Event 04 - 20/12/2026 - 21:30 UK / 16:30 ET - Hockey - NHL: Tampa Bay Lightning vs. Detroit Red Wings",
         "ESPN Event 01 - 20/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Nashville Predators vs. New Jersey Devils",
-        "ESPN Event 03 - 21/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: New York Rangers vs. New York Islanders",
+        "ESPN Event 02 - 21/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: New York Rangers vs. New York Islanders",
         "ESPN Event 05 - 21/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: Anaheim Ducks vs. Edmonton Oilers",
         "ESPN Event 06 - 21/12/2026 - 00:30 UK / 19:30 ET - Hockey - NHL: Seattle Kraken vs. Colorado Avalanche",
         "ESPN Event 01 - 21/12/2026 - 07:30 UK / 02:30 ET - Football - NFL: NFL Football: 2026 Week 15 Detroit Lions vs. Minnesota Vikings",
@@ -1340,7 +1298,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Paramount+ Event 02 - 10:50 - Serie A: Fiorentina vs. Bologna",
         "Paramount+ Event 03 - 11:20 - Barclays Women's Super League: Charlton Athletic vs. Arsenal",
         "Paramount+ Event 04 - 11:20 - Barclays Women's Super League: Man. City vs. Everton",
         "Paramount+ Event 05 - 11:25 - Scottish Professional Football League: Aberdeen vs. Celtic",
@@ -1411,8 +1368,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sport 3 - LIVE: PGA Champions Tour: R2 - 16:30 20/12/2026",
-        "Sky Sport 2 - LIVE: WTGL - 18:00 20/12/2026",
         "Sky Sport 1 - LIVE: World Darts Championship: D10 Eve - 19:00 20/12/2026",
         "Sky Sport 1 UHD - LIVE: World Darts Championship: D10 Eve - 19:00 20/12/2026",
         "Sky Sport 2 - LIVE: White Ferns v Bangladesh: 2nd ODI - 21:30 20/12/2026",
@@ -1464,12 +1419,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sports+ 1 | Nott'm Forest vs Everton",
-        "Sky Sports+ 2 | Brighton vs Ipswich",
-        "Sky Sports+ 3 | Sunderland vs Palace",
-        "Sky Sports+ 5 | Colchester vs Fleetwood",
-        "Sky Sports+ 6 | Liverpool vs Crystal Palace",
-        "Sky Sports+ 7 | West Ham vs Birmingham",
         "Sky Sports+ 8 | Arsenal vs Man Utd",
         "Sky Sports+ 9 | Arsenal vs Manchester United: Performance View",
         "Melbourne Stars vs Brisbane Heat",
@@ -1526,13 +1475,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 04 : French Language Broadcast: Ottawa @ Chicago - Sun 20/12 1:00pm",
-        "Sportsnet 05 : Ottawa @ Chicago - Sun 20/12 1:00pm",
-        "Sportsnet 06 : Feyenoord vs. FC Twente - Sun 20/12 1:20pm",
-        "Sportsnet 01 : Liverpool vs. Crystal Palace - Sun 20/12 1:50pm",
-        "Sportsnet 07 : West Ham United vs. Birmingham City - Sun 20/12 1:50pm",
-        "Sportsnet 08 : Manchester United vs. Tottenham Hotspur - Sun 20/12 2:20pm",
-        "Sportsnet 09 : Bristol Bears vs. Harlequins - Sun 20/12 2:50pm",
         "Sportsnet 10 : Go Ahead Eagles vs. AFC Ajax - Sun 20/12 3:35pm",
         "Sportsnet 11 : GSOC Players' Cup - Women's Final - Sun 20/12 5:00pm",
         "Sportsnet 02 : Philadelphia @ Boston - Sun 20/12 6:00pm",
@@ -1561,14 +1503,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Stan 04 : Goal Rush: Brighton & Hove Albion v Ipswich Town • 21 Dec - Premier League 2026/2027 - Sun 20/12 1:00pm",
-        "Stan 08 : Brighton & Hove Albion v Ipswich Town - Premier League Matchweek 16 2026/2027 - Sun 20/12 1:50pm",
-        "Stan 05 : Nottingham Forest v Everton - Premier League Matchweek 16 2026/2027 - Sun 20/12 1:50pm",
-        "Stan 09 : Sunderland v Crystal Palace - Premier League Matchweek 16 2026/2027 - Sun 20/12 1:50pm",
-        "Stan 06 : Liverpool v Crystal Palace - WSL 2026/27 - Sun 20/12 1:50pm",
-        "Stan 07 : West Ham United v Birmingham City - WSL 2026/27 - Sun 20/12 1:50pm",
-        "Stan 10 : Men's Elite: Koksijde - UCI Cyclo-cross World Cup 2026/27 - Sun 20/12 2:00pm",
-        "Stan 11 : Manchester United v Tottenham Hotspur - WSL 2026/27 - Sun 20/12 2:21pm",
         "Stan 12 : Bristol v Harlequins - PREM Rugby Round 7 2026/27 - Sun 20/12 2:56pm",
         "Stan 14 : 4K • Arsenal v Manchester United - Premier League Matchweek 16 2026/2027 - Sun 20/12 4:21pm",
         "Stan 13 : Arsenal v Manchester United - Premier League Matchweek 16 2026/2027 - Sun 20/12 4:21pm",
@@ -1637,7 +1571,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "TSN 02 : NFL Fantasy Focus - Sun 20/12 3:00pm",
         "TSN 03 : LaLiga: Alaves vs. Elche - Sun 20/12 5:18pm",
         "TSN 04 : LaLiga: Getafe vs. Levante - Sun 20/12 5:18pm",
         "TSN 01 : NCAA Men's Basketball: Houston vs. Florida State - Sun 20/12 6:00pm",
