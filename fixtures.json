@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-20T12:00:54.393440+00:00",
+  "scraped_at": "2026-12-20T13:00:00.552864+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -659,7 +659,12 @@
           "time": "23:00",
           "name": "TEXAS LEGENDS - DELAWARE BLUE COATS",
           "datetime": "2026-12-20 23:00:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "ESPNU",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "EQUESTRIAN",
@@ -773,6 +778,18 @@
           "channels": [
             {
               "name": "ABC",
+              "category": "TV | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "WINTERSPORTS",
+          "time": "19:00",
+          "name": "FREESKI HALFPIPE (MEN)",
+          "datetime": "2026-12-20 19:00:00",
+          "channels": [
+            {
+              "name": "NBC",
               "category": "TV | USA & CANADA"
             }
           ]
@@ -1065,6 +1082,7 @@
       "status": "ok",
       "fixtures": [
         "BBC Events 01 - no_brand_title: بث مباشر | حزب الله يحشد مناصريه في وسط بيروت - 20/12/2026 11:28 - 16:00",
+        "BBC Events 03 - Winterwatch: Winter Celebrations - 20/12/2026 12:00 - 14:15",
         "BBC Events 05 - no_brand_title: BBC Weather Live - 20/12/2026 05:38 - 05:07"
       ],
       "sections": [],
@@ -1111,7 +1129,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 03 - 20/12/2026 - 08:30 UK / 03:30 ET - Football - NFL: Seattle Seahawks vs. Philadelphia Eagles",
         "ESPN Event 02 - 20/12/2026 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA 2: Albacete vs. RCD Mallorca",
         "ESPN Event 03 - 20/12/2026 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA 2: En Español-Albacete vs. RCD Mallorca",
         "ESPN Event 04 - 20/12/2026 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA: Rayo Vallecano vs. Malaga CF (Matchday #17)",
@@ -1396,7 +1413,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sport 2 - LIVE: World Darts Championship: D10 Aft - 12:30 20/12/2026",
         "Sky Sport 5 - LIVE: WSL: West Ham v Birmingham - 13:50 20/12/2026",
         "Sky Sport 9 - LIVE: WSL: Liverpool v Crystal Palace - 13:50 20/12/2026",
         "Sky Sport 1 - LIVE: PREM: Bristol Bears v Harlequins - 14:55 20/12/2026",
@@ -1454,12 +1470,13 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sports+ 1 | Perth Scorchers vs Hobart Hurricanes",
-        "Sky Sports+ 4 | Charlton vs Arsenal",
         "Sky Sports+ 1 | Nott'm Forest vs Everton",
         "Sky Sports+ 2 | Brighton vs Ipswich",
         "Sky Sports+ 3 | Sunderland vs Palace",
+        "Sky Sports+ 4 | Charlton vs Arsenal",
         "Sky Sports+ 5 | Colchester vs Fleetwood",
+        "Sky Sports+ 6 | Liverpool vs Crystal Palace",
+        "Sky Sports+ 7 | West Ham vs Birmingham",
         "Melbourne Stars vs Brisbane Heat",
         "Mansfield vs Leyton Orient",
         "Bolton vs Burnley",
@@ -1471,9 +1488,7 @@
         "Chelsea vs Aston Villa: Performance View",
         "Blackburn vs Birmingham",
         "Bradford vs Stockport",
-        "Liverpool vs Crystal Palace",
         "Bristol R vs Walsall",
-        "West Ham vs Birmingham",
         "Burton vs Sheffield Wednesday",
         "Arsenal vs Man Utd",
         "Cardiff vs Millwall",
