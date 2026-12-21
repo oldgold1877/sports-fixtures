@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-21T08:15:27.701438+00:00",
+  "scraped_at": "2026-12-21T12:00:45.527334+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -7,62 +7,7 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [],
-      "sections": [
-        {
-          "section": "Sports Scene",
-          "entries": [
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 12 - BETVICTOR SCOTTISH OPEN 2026 - Stream 1 — start Mon 14/12 10:00am — end Mon 21/12 3:00am"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 13 - BETVICTOR SCOTTISH OPEN 2026 - Stream 2 — start Mon 14/12 10:00am — end Mon 21/12 3:00am"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 14 - BETVICTOR SCOTTISH OPEN 2026 - Stream 3 — start Mon 14/12 10:00am — end Mon 21/12 3:00am"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 15 - BETVICTOR SCOTTISH OPEN 2026 - Stream 4 — start Mon 14/12 10:00am — end Mon 21/12 3:00am"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 02 - 18:00-22:00 - Boxing: Miller vs Yoka"
-            }
-          ]
-        },
-        {
-          "section": "Live Events",
-          "entries": [
-            {
-              "type": "fixture",
-              "text": "THE BELOW ARE LIVE DURING SESSION TIME ONLY"
-            },
-            {
-              "type": "fixture",
-              "text": "LIVE EVENT 01 - 1pm Miller v Yoka"
-            },
-            {
-              "type": "fixture",
-              "text": "LIVE EVENT 02 - 7pm Bahamondes v Covington"
-            },
-            {
-              "type": "fixture",
-              "text": "LIVE EVENT 03 - 7pm GCW For All The Dogs"
-            },
-            {
-              "type": "fixture",
-              "text": "LIVE EVENT 11 - 11pm GCW Highest In The Room"
-            },
-            {
-              "type": "fixture",
-              "text": "LIVE EVENT 12 - 4:30amPancrase 369"
-            }
-          ]
-        }
-      ],
+      "sections": [],
       "events": []
     },
     {
@@ -73,7 +18,9 @@
       "fixtures": [
         "EVENT 01 - 21-Dec 04:55PM-07:00PM - Super Lig 2026/27: Trabzonspor vs Kocaelispor [SG]",
         "EVENT 03 - 21-Dec 07:50PM-10:00PM - Chelsea v Aston Villa (MW16) [SG]",
-        "EVENT 04 - 21-Dec 07:55PM-10:00PM - LaLiga 2026/27: Athletic Bilbao vs Real Betis [SG]"
+        "EVENT 04 - 21-Dec 07:55PM-10:00PM - LaLiga 2026/27: Athletic Bilbao vs Real Betis [SG]",
+        "EVENT 01 - 23-Dec 10:00AM-12:00PM - East Asia Super League 2026/27 Nagasaki Velca vs Fubon Braves [SG]",
+        "EVENT 02 - 23-Dec 12:00PM-02:00PM - East Asia Super League 2026/27 HK Eastern vs Ryukyu Golden Kings [SG]"
       ],
       "sections": [],
       "events": []
@@ -265,7 +212,7 @@
         {
           "sport": "BASKETBALL",
           "time": "19:00",
-          "name": "SAN DIEGO CLIPPERS - WINDY CITY BULLS",
+          "name": "AGUA CALIENTE CLIPPERS - WINDY CITY BULLS",
           "datetime": "2026-12-21 19:00:00",
           "channels": [
             {
@@ -458,6 +405,18 @@
         },
         {
           "sport": "BASKETBALL",
+          "time": "02:00",
+          "name": "UTEP - KENT STATE",
+          "datetime": "2026-12-22 02:00:00",
+          "channels": [
+            {
+              "name": "FOX",
+              "category": "TV | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "BASKETBALL",
           "time": "03:00",
           "name": "LOS ANGELES LAKERS - INDIANA PACERS",
           "datetime": "2026-12-22 03:00:00",
@@ -575,7 +534,6 @@
         "Sky Sports Main Event UHD - Live: NFL Football - Denver Broncos at Las Vegas Raiders - Sun 20/12 11:00pm",
         "Sky Sports Main Event UHD - Football Night in America - Episode 19 - Mon 21/12 12:30am",
         "Sky Sports F1 UHD - PDC World Darts Championship - Day 10 - Mon 21/12 12:30am",
-        "Sky Sports Main Event UHD - Live: Test Cricket - 1st Test, Day 5: South Africa v England - Mon 21/12 7:30am",
         "Sky Sports F1 UHD - Live: PDC World Darts Championship - Day 11 - Mon 21/12 12:30pm",
         "Sky Sports Main Event UHD - The Premier League Show - Episode 180 - Mon 21/12 5:00pm",
         "Sky Sports UHD 1 - Live: Monday Night Football - Chelsea v Aston Villa - Mon 21/12 6:30pm",
@@ -591,8 +549,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "BBC Events 01 - no_brand_title: Fanny Cradock Cooks for Christmas - 21/12/2026 06:10 - 10:00",
-        "BBC Events 02 - no_brand_title: BBC Weather Live - 21/12/2026 07:19 - 23:55"
+        "BBC Events 02 - no_brand_title: BBC Weather Live - 21/12/2026 07:19 - 23:55",
+        "BBC Events 03 - Premiership Women's Rugby: Saracens v Gloucester-Hartpury - 21/12/2026 10:00 - 12:09"
       ],
       "sections": [],
       "events": []
@@ -638,16 +596,16 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 21/12/2026 - 07:30 UK / 02:30 ET - Football - NFL: NFL Football: 2026 Week 15 Detroit Lions vs. Minnesota Vikings",
-        "ESPN Event 02 - 21/12/2026 - 07:55 UK / 02:55 ET - Soccer - Australian A-League Men: Macarthur FC vs. Central Coast Mariners FC",
         "ESPN Event 01 - 21/12/2026 - 16:00 UK / 11:00 ET - Football - NCAA Football: App State vs. Middle Tennessee",
         "ESPN Event 02 - 21/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: #11 Wake Forest vs. Georgia Tech",
-        "ESPN Event 03 - 21/12/2026 - 19:00 UK / 14:00 ET - Hockey - NHL: Washington Capitals vs. Toronto Maple Leafs",
-        "ESPN Event 04 - 21/12/2026 - 19:20 UK / 14:20 ET - Soccer - Spanish LALIGA 2: RC Celta Fortuna vs. Eldense",
-        "ESPN Event 05 - 21/12/2026 - 19:20 UK / 14:20 ET - Soccer - Spanish LALIGA 2: En Español-RC Celta Fortuna vs. Eldense",
-        "ESPN Event 06 - 21/12/2026 - 19:30 UK / 14:30 ET - Football - NCAA Football: Western Michigan vs. Texas State",
-        "ESPN Event 07 - 21/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA: Athletic Club vs. Real Betis (Matchday #17)",
-        "ESPN Event 08 - 21/12/2026 - 19:55 UK / 14:55 ET - Soccer - Spanish LALIGA: En Español-Athletic Club vs. Real Betis",
+        "ESPN Event 03 - 21/12/2026 - 17:00 UK / 12:00 ET - Basketball - NBA G League: Coachella Valley Lakers vs. Maine Celtics (Semifinals)",
+        "ESPN Event 04 - 21/12/2026 - 19:00 UK / 14:00 ET - Hockey - NHL: Washington Capitals vs. Toronto Maple Leafs",
+        "ESPN Event 05 - 21/12/2026 - 19:20 UK / 14:20 ET - Soccer - Spanish LALIGA 2: RC Celta Fortuna vs. Eldense",
+        "ESPN Event 06 - 21/12/2026 - 19:20 UK / 14:20 ET - Soccer - Spanish LALIGA 2: En Español-RC Celta Fortuna vs. Eldense",
+        "ESPN Event 07 - 21/12/2026 - 19:30 UK / 14:30 ET - Football - NCAA Football: Western Michigan vs. Texas State",
+        "ESPN Event 08 - 21/12/2026 - 19:30 UK / 14:30 ET - Basketball - NBA G League: Greensboro Swarm vs. Sioux Falls Skyforce (Semifinals)",
+        "ESPN Event 09 - 21/12/2026 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA: Athletic Club vs. Real Betis (Matchday #17)",
+        "ESPN Event 10 - 21/12/2026 - 19:55 UK / 14:55 ET - Soccer - Spanish LALIGA: En Español-Athletic Club vs. Real Betis",
         "ESPN Event 01 - 21/12/2026 - 22:00 UK / 17:00 ET - Basketball - NBA G League: Long Island Nets vs. Rip City Remix",
         "ESPN Event 02 - 21/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Columbus Blue Jackets vs. Philadelphia Flyers",
         "ESPN Event 03 - 21/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: St. Louis Blues vs. Florida Panthers",
@@ -658,13 +616,27 @@
         "ESPN Event 08 - 22/12/2026 - 01:15 UK / 20:15 ET - Football - NFL: MNF Playbook with Next Gen Stats: New England Patriots vs. Kansas City Chiefs",
         "ESPN Event 09 - 22/12/2026 - 01:30 UK / 20:30 ET - Hockey - NHL: Utah Mammoth vs. Vancouver Canucks",
         "ESPN Event 01 - 22/12/2026 - 02:30 UK / 21:30 ET - Hockey - NHL: Carolina Hurricanes vs. Vegas Golden Knights",
-        "ESPN Event 02 - 22/12/2026 - 05:15 UK / 00:15 ET - Football - NFL: New England Patriots vs. Kansas City Chiefs",
-        "ESPN Event 01 - 22/12/2026 - 10:00 UK / 05:00 ET - Football - NFL: New England Patriots vs. Kansas City Chiefs",
         "ESPN Event 01 - 22/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: #1 Miami vs. North Carolina",
         "ESPN Event 02 - 22/12/2026 - 17:00 UK / 12:00 ET - Basketball - NBA G League: Oklahoma City Blue vs. Noblesville Boom",
         "ESPN Event 03 - 22/12/2026 - 18:30 UK / 13:30 ET - Football - NCAA Football: Delaware vs. Miami (OH)",
         "ESPN Event 04 - 22/12/2026 - 19:00 UK / 14:00 ET - Football - NFL: MNF Playbook with Next Gen Stats: New England Patriots vs. Kansas City Chiefs",
-        "ESPN Event 05 - 22/12/2026 - 19:30 UK / 14:30 ET - Basketball - NBA G League: Iowa Wolves vs. Laketown Squadron"
+        "ESPN Event 05 - 22/12/2026 - 19:30 UK / 14:30 ET - Basketball - NBA G League: Iowa Wolves vs. Laketown Squadron",
+        "ESPN Event 01 - 22/12/2026 - 22:00 UK / 17:00 ET - Football - NCAA Football: Toledo vs. Georgia Southern",
+        "ESPN Event 02 - 22/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Montreal Canadiens vs. Columbus Blue Jackets",
+        "ESPN Event 03 - 22/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Toronto Maple Leafs vs. Detroit Red Wings",
+        "ESPN Event 04 - 23/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: Buffalo Sabres vs. Pittsburgh Penguins",
+        "ESPN Event 05 - 23/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: New Jersey Devils vs. New York Rangers",
+        "ESPN Event 06 - 23/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: Boston Bruins vs. New York Islanders",
+        "ESPN Event 07 - 23/12/2026 - 00:30 UK / 19:30 ET - Hockey - NHL: Calgary Flames vs. Dallas Stars",
+        "ESPN Event 08 - 23/12/2026 - 00:30 UK / 19:30 ET - Hockey - NHL: Winnipeg Jets vs. Nashville Predators",
+        "ESPN Event 09 - 23/12/2026 - 01:00 UK / 20:00 ET - Hockey - NHL: Los Angeles Kings vs. Minnesota Wild",
+        "ESPN Event 10 - 23/12/2026 - 01:00 UK / 20:00 ET - Basketball - NBA G League: Mexico City Capitanes vs. Cleveland Charge",
+        "ESPN Event 11 - 23/12/2026 - 01:30 UK / 20:30 ET - Football - NCAA Football: Arizona State vs. #22 Washington",
+        "ESPN Event 01 - 23/12/2026 - 02:10 UK / 21:10 ET - Hockey - NHL: San Jose Sharks vs. Seattle Kraken",
+        "ESPN Event 01 - 23/12/2026 - 19:00 UK / 14:00 ET - Football - NCAA Football: Louisiana vs. Jacksonville State",
+        "ESPN Event 02 - 23/12/2026 - 22:30 UK / 17:30 ET - Football - NCAA Football: UTSA vs. Air Force",
+        "ESPN Event 01 - 24/12/2026 - 00:30 UK / 19:30 ET - Football - NCAA Football: Stanford vs. Oregon State",
+        "ESPN Event 03 - 24/12/2026 - 02:00 UK / 21:00 ET - Football - NCAA Football: Liberty vs. New Mexico"
       ],
       "sections": [],
       "events": []
@@ -908,7 +880,13 @@
         "Sky Sport 1 - LIVE: PREM: Sale Sharks v Gloucester - 17:25 26/12/2026",
         "Sky Sport 1 UHD - LIVE: PREM: Sale Sharks v Gloucester - 17:25 26/12/2026",
         "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 3rd Test D2 - 22:30 26/12/2026",
-        "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 3rd Test D2 - 22:30 26/12/2026"
+        "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 3rd Test D2 - 22:30 26/12/2026",
+        "Sky Sport 2 - LIVE: ALW: Melbourne City v Sydney FC - 04:10 27/12/2026",
+        "Sky Sport 3 - LIVE: ALW: Adelaide Utd v Mariners - 05:45 27/12/2026",
+        "Sky Sport 2 - LIVE: ALM: Melbourne City v Auckland FC - 06:55 27/12/2026",
+        "Sky Sport 1 - LIVE: BBL: Thunder v Renegades - 07:30 27/12/2026",
+        "Sky Sport 1 UHD - LIVE: BBL: Thunder v Renegades - 07:30 27/12/2026",
+        "Sky Sport 3 - LIVE: ALM: Adelaide Utd v Mariners - 08:30 27/12/2026"
       ],
       "sections": [],
       "events": []
@@ -978,7 +956,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 01 : Sportsnet Central: Dec. 20 - Mon 21/12 10:00am",
         "Sportsnet 01 : The Raptors Show: Dec. 21 - Mon 21/12 4:00pm",
         "Sportsnet 02 : The FAN Hockey Show: Dec. 21 - Mon 21/12 5:00pm",
         "Sportsnet 04 : Washington @ Toronto - Mon 21/12 6:30pm",
