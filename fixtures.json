@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-21T16:30:23.998977+00:00",
+  "scraped_at": "2026-12-21T18:00:51.587026+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -224,7 +224,16 @@
           "time": "03:00",
           "name": "SOUTHERN CAL - DUKE",
           "datetime": "2026-12-21 03:00:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "ESPN",
+              "category": "SPORT | USA & CANADA"
+            },
+            {
+              "name": "TSN 2",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "BASKETBALL",
@@ -389,12 +398,7 @@
           "time": "00:00",
           "name": "CLEVELAND CAVALIERS - NEW YORK KNICKS",
           "datetime": "2026-12-22 00:00:00",
-          "channels": [
-            {
-              "name": "TSN 2",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "BASKETBALL",
@@ -580,8 +584,7 @@
       "fixtures": [
         "BBC Events 01 - no_brand_title: Woman Abused for 13 Years Facing Husband in Court - 21/12/2026 12:06 - 11:44",
         "BBC Events 02 - no_brand_title: BBC Weather Live - 21/12/2026 07:19 - 23:55",
-        "BBC Events 03 - no_brand_title: Sentencing in Joanne Young Case - 21/12/2026 14:06 - 17:30",
-        "BBC Events 05 - Equestrian: London International Horse Show: Grand Prix - 21/12/2026 15:45 - 17:29"
+        "BBC Events 04 - Winterwatch: Winter Celebrations - 21/12/2026 17:30 - 19:00"
       ],
       "sections": [],
       "events": []
@@ -926,6 +929,7 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
+        "Sky Sports+ 3 | Chelsea vs Villa",
         "Mansfield vs Leyton Orient",
         "Bolton vs Burnley",
         "Hull vs Liverpool",
@@ -935,7 +939,6 @@
         "Wolves vs Swansea",
         "Newcastle vs Man City",
         "Man Utd vs Forest",
-        "Chelsea vs Villa",
         "Barnet vs Colchester",
         "Man United vs Nottingham Forest: Performance View",
         "Chelsea vs Aston Villa: Performance View",
@@ -984,7 +987,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 01 : The Raptors Show: Dec. 21 - Mon 21/12 4:00pm",
         "Sportsnet 02 : The FAN Hockey Show: Dec. 21 - Mon 21/12 5:00pm",
         "Sportsnet 04 : Washington @ Toronto - Mon 21/12 6:30pm",
         "Sportsnet 03 : Frankly Hockey: Dec. 21 - Mon 21/12 7:00pm",
