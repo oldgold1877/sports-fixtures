@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-22T12:00:45.025155+00:00",
+  "scraped_at": "2026-12-22T14:45:05.153383+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -99,7 +99,12 @@
           "time": "00:00",
           "name": "CLEVELAND CAVALIERS - NEW YORK KNICKS",
           "datetime": "2026-12-22 00:00:00",
-          "channels": []
+          "channels": [
+            {
+              "name": "TSN 2",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
         },
         {
           "sport": "BASKETBALL",
@@ -569,8 +574,10 @@
       "status": "ok",
       "fixtures": [
         "BBC Events 02 - no_brand_title: BBC Weather Live - 22/12/2026 05:17 - 23:39",
+        "BBC Events 03 - no_brand_title: Fanny Cradock Cooks for Christmas - 22/12/2026 12:00 - 18:00",
         "BBC Events 04 - no_brand_title: Sixth Man Being Sentenced in Joanne Young Case - 22/12/2026 10:10 - 09:01",
-        "BBC Events 06 - no_brand_title: MENA LIVE STREAMING - Macron in Lebanon 22/12/2026 - 22/12/2026 10:51 - 10:50"
+        "BBC Events 06 - no_brand_title: MENA LIVE STREAMING - Macron in Lebanon 22/12/2026 - 22/12/2026 10:51 - 10:50",
+        "BBC Events 08 - no_brand_title: MENA LIVE STREAMING - عالم الظهيرة  22/12/2026 - 22/12/2026 11:54 - 11:53"
       ],
       "sections": [],
       "events": []
@@ -615,7 +622,38 @@
       "type": "plain",
       "last_updated": "",
       "status": "ok",
-      "fixtures": [],
+      "fixtures": [
+        "ESPN Event 01 - 22/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: #1 Miami vs. North Carolina",
+        "ESPN Event 02 - 22/12/2026 - 17:00 UK / 12:00 ET - Basketball - NBA G League: Oklahoma City Blue vs. Noblesville Boom",
+        "ESPN Event 03 - 22/12/2026 - 18:30 UK / 13:30 ET - Football - NCAA Football: Delaware vs. Miami (OH)",
+        "ESPN Event 05 - 22/12/2026 - 19:30 UK / 14:30 ET - Basketball - NBA G League: Iowa Wolves vs. Laketown Squadron",
+        "ESPN Event 01 - 22/12/2026 - 22:00 UK / 17:00 ET - Football - NCAA Football: Toledo vs. Georgia Southern",
+        "ESPN Event 02 - 22/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Montreal Canadiens vs. Columbus Blue Jackets",
+        "ESPN Event 03 - 22/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Toronto Maple Leafs vs. Detroit Red Wings",
+        "ESPN Event 04 - 23/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: Buffalo Sabres vs. Pittsburgh Penguins",
+        "ESPN Event 05 - 23/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: New Jersey Devils vs. New York Rangers",
+        "ESPN Event 06 - 23/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: Boston Bruins vs. New York Islanders",
+        "ESPN Event 07 - 23/12/2026 - 00:30 UK / 19:30 ET - Hockey - NHL: Calgary Flames vs. Dallas Stars",
+        "ESPN Event 08 - 23/12/2026 - 00:30 UK / 19:30 ET - Hockey - NHL: Winnipeg Jets vs. Nashville Predators",
+        "ESPN Event 09 - 23/12/2026 - 01:00 UK / 20:00 ET - Hockey - NHL: Los Angeles Kings vs. Minnesota Wild",
+        "ESPN Event 10 - 23/12/2026 - 01:00 UK / 20:00 ET - Basketball - NBA G League: Mexico City Capitanes vs. Cleveland Charge",
+        "ESPN Event 11 - 23/12/2026 - 01:00 UK / 20:00 ET - Football - NFL: Chicago Bears vs. Buffalo Bills",
+        "ESPN Event 12 - 23/12/2026 - 01:30 UK / 20:30 ET - Football - NCAA Football: Arizona State vs. #22 Washington",
+        "ESPN Event 01 - 23/12/2026 - 02:10 UK / 21:10 ET - Hockey - NHL: San Jose Sharks vs. Seattle Kraken",
+        "ESPN Event 02 - 23/12/2026 - 06:00 UK / 01:00 ET - Football - NFL: Seattle Seahawks vs. Philadelphia Eagles",
+        "ESPN Event 01 - 23/12/2026 - 19:00 UK / 14:00 ET - Football - NCAA Football: Louisiana vs. Jacksonville State",
+        "ESPN Event 02 - 23/12/2026 - 19:00 UK / 14:00 ET - Football - NFL: Denver Broncos vs. Las Vegas Raiders",
+        "ESPN Event 03 - 23/12/2026 - 22:30 UK / 17:30 ET - Football - NCAA Football: UTSA vs. Air Force",
+        "ESPN Event 01 - 24/12/2026 - 00:30 UK / 19:30 ET - Football - NCAA Football: Stanford vs. Oregon State",
+        "ESPN Event 02 - 24/12/2026 - 01:00 UK / 20:00 ET - Football - NFL: Detroit Lions vs. Minnesota Vikings",
+        "ESPN Event 04 - 24/12/2026 - 02:00 UK / 21:00 ET - Football - NCAA Football: Liberty vs. New Mexico",
+        "ESPN Event 01 - 24/12/2026 - 06:00 UK / 01:00 ET - Football - NFL: Chicago Bears vs. Buffalo Bills",
+        "ESPN Event 01 - 24/12/2026 - 19:00 UK / 14:00 ET - Football - NFL: Chicago Bears vs. Buffalo Bills",
+        "ESPN Event 02 - 24/12/2026 - 19:30 UK / 14:30 ET - Football - NCAA Football: Wyoming vs. Tulane",
+        "ESPN Event 01 - 25/12/2026 - 00:00 UK / 19:00 ET - Football - NCAA Football: San Diego State vs. UNLV",
+        "ESPN Event 02 - 25/12/2026 - 00:00 UK / 19:00 ET - Football - NFL: Buffalo Bills vs. Denver Broncos",
+        "ESPN Event 03 - 25/12/2026 - 01:00 UK / 20:00 ET - Football - NFL: NFL Football: 2025 NFC Wild Card GB vs. CHI"
+      ],
       "sections": [],
       "events": []
     },
@@ -808,19 +846,18 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sport 1 - LIVE: World Darts Championship: D12 Aft - 12:30 22/12/2026",
-        "Sky Sport 1 UHD - LIVE: World Darts Championship: D12 Aft - 12:30 22/12/2026",
-        "Sky Sport 2 - LIVE: India v Sri Lanka: 1st T20 - 13:20 22/12/2026",
         "Sky Sport 2 - LIVE: World Darts Championship: D12 Eve - 19:00 22/12/2026",
         "Sky Sport 1 - LIVE: White Ferns v Bangladesh: 3rd ODI - 21:30 22/12/2026",
         "Sky Sport 1 UHD - LIVE: White Ferns v Bangladesh: 3rd ODI - 21:30 22/12/2026",
-        "Sky Sport 2 - LIVE: WTGL Final - 01:00 23/12/2026",
+        "Sky Sport 2 - LIVE: WTGL Finals M1 NYGC v Detroit MC - 01:00 23/12/2026",
         "Sky Sport 1 - LIVE: BBL: Strikers v Thunder - 07:45 23/12/2026",
         "Sky Sport 1 UHD - LIVE: BBL: Strikers v Thunder - 07:45 23/12/2026",
         "Sky Sport 1 - LIVE: World Darts Championship: D13 Aft - 12:30 23/12/2026",
         "Sky Sport 1 UHD - LIVE: World Darts Championship: D13 Aft - 12:30 23/12/2026",
         "Sky Sport 1 - LIVE: World Darts Championship: D13 Eve - 19:00 23/12/2026",
         "Sky Sport 1 UHD - LIVE: World Darts Championship: D13 Eve - 19:00 23/12/2026",
+        "Sky Sport 1 - LIVE: WTGL Finals M2&3 NYGC v Detroit MC - 00:00 24/12/2026",
+        "Sky Sport 1 UHD - LIVE: WTGL Finals M2&3 NYGC v Detroit MC - 00:00 24/12/2026",
         "Sky Sport 1 - LIVE: BBL: Renegades v Hurricanes - 07:45 24/12/2026",
         "Sky Sport 1 UHD - LIVE: BBL: Renegades v Hurricanes - 07:45 24/12/2026",
         "Sky Sport 1 - LIVE: India v Sri Lanka: 2nd T20 - 13:20 24/12/2026",
@@ -850,11 +887,18 @@
         "Sky Sport 1 UHD - LIVE: PREM: Exeter Chiefs v Saracens - 15:00 27/12/2026",
         "Sky Sport 1 - LIVE: PREM: Bath v Leicester Tigers - 17:25 27/12/2026",
         "Sky Sport 1 UHD - LIVE: PREM: Bath v Leicester Tigers - 17:25 27/12/2026",
-        "Sky Sport 2 - LIVE: World Darts Championship: D14 Eve - 19:00 27/12/2026",
         "Sky Sport 3 - LIVE: TGL: Boston Common v Motor City - 19:00 27/12/2026",
+        "Sky Sport 2 - LIVE: World Darts Championship: D14 Eve - 19:00 27/12/2026",
         "Sky Sport 3 - LIVE: TGL: Jupiter Links v Los Angeles - 21:00 27/12/2026",
         "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 3rd Test D3 - 22:30 27/12/2026",
-        "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 3rd Test D3 - 22:30 27/12/2026"
+        "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 3rd Test D3 - 22:30 27/12/2026",
+        "Sky Sport 3 - LIVE: ALW: Western Sydney v Canberra Utd - 05:55 28/12/2026",
+        "Sky Sport 1 - LIVE: BBL: Heat v Strikers - 07:30 28/12/2026",
+        "Sky Sport 1 UHD - LIVE: BBL: Heat v Strikers - 07:30 28/12/2026",
+        "Sky Sport 2 - LIVE: ALM: Sydney FC v Macarthur - 07:55 28/12/2026",
+        "Sky Sport 2 - LIVE: PWR: Harlequins v Loughborough - 12:10 28/12/2026",
+        "Sky Sport 1 - LIVE: World Darts Championship: D15 Aft - 12:30 28/12/2026",
+        "Sky Sport 1 UHD - LIVE: World Darts Championship: D15 Aft - 12:30 28/12/2026"
       ],
       "sections": [],
       "events": []
@@ -945,7 +989,8 @@
         "Sportsnet 02 : The FAN Hockey Show: Dec. 23 - Wed 23/12 5:00pm",
         "Sportsnet 03 : Frankly Hockey: Dec. 23 - Wed 23/12 7:00pm",
         "Sportsnet 01 : Real Kyper & Bourne: Dec. 23 - Wed 23/12 9:00pm",
-        "Sportsnet 02 : The FAN Pregame: Dec. 23 - Wed 23/12 11:00pm"
+        "Sportsnet 02 : The FAN Pregame: Dec. 23 - Wed 23/12 11:00pm",
+        "Sportsnet 03 : Chicago @ Miami - Thu 24/12 12:30am"
       ],
       "sections": [],
       "events": []
