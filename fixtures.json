@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-22T14:45:05.153383+00:00",
+  "scraped_at": "2026-12-22T17:49:54.394812+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -7,7 +7,21 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [],
-      "sections": [],
+      "sections": [
+        {
+          "section": "Sports Scene",
+          "entries": [
+            {
+              "type": "date",
+              "text": "Tuesday 22 December 2026"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 08 - 20:00-22:00 - Supercoppa Italiana: Internazionale vs Lazio 1080p"
+            }
+          ]
+        }
+      ],
       "events": []
     },
     {
@@ -623,8 +637,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 22/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: #1 Miami vs. North Carolina",
         "ESPN Event 02 - 22/12/2026 - 17:00 UK / 12:00 ET - Basketball - NBA G League: Oklahoma City Blue vs. Noblesville Boom",
+        "ESPN Event 01 - 22/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: #1 Miami vs. North Carolina",
         "ESPN Event 03 - 22/12/2026 - 18:30 UK / 13:30 ET - Football - NCAA Football: Delaware vs. Miami (OH)",
         "ESPN Event 05 - 22/12/2026 - 19:30 UK / 14:30 ET - Basketball - NBA G League: Iowa Wolves vs. Laketown Squadron",
         "ESPN Event 01 - 22/12/2026 - 22:00 UK / 17:00 ET - Football - NCAA Football: Toledo vs. Georgia Southern",
@@ -635,8 +649,8 @@
         "ESPN Event 06 - 23/12/2026 - 00:00 UK / 19:00 ET - Hockey - NHL: Boston Bruins vs. New York Islanders",
         "ESPN Event 07 - 23/12/2026 - 00:30 UK / 19:30 ET - Hockey - NHL: Calgary Flames vs. Dallas Stars",
         "ESPN Event 08 - 23/12/2026 - 00:30 UK / 19:30 ET - Hockey - NHL: Winnipeg Jets vs. Nashville Predators",
-        "ESPN Event 09 - 23/12/2026 - 01:00 UK / 20:00 ET - Hockey - NHL: Los Angeles Kings vs. Minnesota Wild",
-        "ESPN Event 10 - 23/12/2026 - 01:00 UK / 20:00 ET - Basketball - NBA G League: Mexico City Capitanes vs. Cleveland Charge",
+        "ESPN Event 09 - 23/12/2026 - 01:00 UK / 20:00 ET - Golf - WTGL: Motor City Golf Club vs. New York Golf Club (Finals, Match 1)",
+        "ESPN Event 10 - 23/12/2026 - 01:00 UK / 20:00 ET - Hockey - NHL: Los Angeles Kings vs. Minnesota Wild",
         "ESPN Event 11 - 23/12/2026 - 01:00 UK / 20:00 ET - Football - NFL: Chicago Bears vs. Buffalo Bills",
         "ESPN Event 12 - 23/12/2026 - 01:30 UK / 20:30 ET - Football - NCAA Football: Arizona State vs. #22 Washington",
         "ESPN Event 01 - 23/12/2026 - 02:10 UK / 21:10 ET - Hockey - NHL: San Jose Sharks vs. Seattle Kraken",
@@ -909,6 +923,10 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
+        "Sky Sports+ 35 | Barnet vs Leicester",
+        "Sky Sports+ 36 | Luton vs Crystal Palace U21",
+        "Sky Sports+ 37 | Notts County vs Blackpool",
+        "Sky Sports+ 38 | Wycombe vs Arsenal U21",
         "Mansfield vs Leyton Orient",
         "Bolton vs Burnley",
         "Hull vs Liverpool",
@@ -951,11 +969,7 @@
         "Stevenage vs Reading",
         "Stoke vs Wrexham",
         "Tranmere vs Accrington",
-        "West Ham vs Norwich",
-        "Barnet vs Leicester",
-        "Luton vs Crystal Palace U21",
-        "Notts County vs Blackpool",
-        "Wycombe vs Arsenal U21"
+        "West Ham vs Norwich"
       ],
       "sections": [],
       "events": []
@@ -966,7 +980,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 01 : The Raptors Show: Dec. 22 - Tue 22/12 4:00pm",
         "Sportsnet 02 : The FAN Hockey Show: Dec. 22 - Tue 22/12 5:00pm",
         "Sportsnet 03 : Frankly Hockey: Dec. 22 - Tue 22/12 7:00pm",
         "Sportsnet 01 : Real Kyper & Bourne: Dec. 22 - Tue 22/12 9:00pm",
