@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-23T18:00:57.698677+00:00",
+  "scraped_at": "2026-12-23T21:50:45.228728+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -7,7 +7,21 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [],
-      "sections": [],
+      "sections": [
+        {
+          "section": "Sports Scene",
+          "entries": [
+            {
+              "type": "date",
+              "text": "Thursday 24 December 2026"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 03 - 01:00-03:00 - AEW Dynamite 1080p"
+            }
+          ]
+        }
+      ],
       "events": []
     },
     {
@@ -64,44 +78,21 @@
           "time": "19:00",
           "name": "JACKSONVILLE STATE - LOUISIANA",
           "datetime": "2026-12-23 19:00:00",
-          "channels": [
-            {
-              "name": "ESPN",
-              "category": "SPORT | USA & CANADA"
-            },
-            {
-              "name": "TSN 3",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "FOOTBALL",
           "time": "22:30",
           "name": "AIR FORCE - UTSA",
           "datetime": "2026-12-23 22:30:00",
-          "channels": [
-            {
-              "name": "ESPN",
-              "category": "SPORT | USA & CANADA"
-            },
-            {
-              "name": "TSN 3",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "BASKETBALL",
           "time": "00:00",
           "name": "PRINCETON - TEMPLE",
           "datetime": "2026-12-23 00:00:00",
-          "channels": [
-            {
-              "name": "SNY",
-              "category": "TV | USA & CANADA"
-            }
-          ]
+          "channels": []
         },
         {
           "sport": "BASKETBALL",
@@ -463,6 +454,7 @@
       "status": "ok",
       "fixtures": [
         "BBC Events 01 - no_brand_title: BBC Weather Live - 23/12/2026 05:14 - 05:00",
+        "BBC Events 02 - no_brand_title: Fanny Cradock Cooks for Christmas - 23/12/2026 18:00 - 00:00",
         "BBC Events 03 - no_brand_title: Phone In - What Makes a Movie Star? - 23/12/2026 09:54 - 08:37",
         "BBC Events 04 - no_brand_title: MENA LIVE STREAMING - Lebanon 23/12/2026 - 23/12/2026 10:25 - 10:24",
         "BBC Events 05 - no_brand_title: MENA LIVE STREAMING - عالم الظهيرة  23/12 /2026 - 23/12/2026 11:02 - 11:01",
@@ -504,8 +496,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 23/12/2026 - 19:00 UK / 14:00 ET - Football - NCAA Football: Louisiana vs. Jacksonville State",
         "ESPN Event 02 - 23/12/2026 - 19:00 UK / 14:00 ET - Football - NFL: Denver Broncos vs. Las Vegas Raiders",
+        "ESPN Event 01 - 23/12/2026 - 19:00 UK / 14:00 ET - Football - NCAA Football: Louisiana vs. Jacksonville State",
         "ESPN Event 03 - 23/12/2026 - 22:30 UK / 17:30 ET - Football - NCAA Football: UTSA vs. Air Force",
         "ESPN Event 04 - 23/12/2026 - 22:30 UK / 17:30 ET - Basketball - Boys High School Basketball: Southeastern Prep (FL) vs. Dynamic Prep (TX)",
         "ESPN Event 01 - 24/12/2026 - 00:00 UK / 19:00 ET - Golf - WTGL: New York Golf Club vs. Motor City Golf Club (Finals, Match 2)",
@@ -715,8 +707,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sport 1 - LIVE: World Darts Championship: D13 Eve - 19:00 23/12/2026",
-        "Sky Sport 1 UHD - LIVE: World Darts Championship: D13 Eve - 19:00 23/12/2026",
         "Sky Sport 1 - LIVE: WTGL Finals M2&3 NYGC v Detroit MC - 00:00 24/12/2026",
         "Sky Sport 1 UHD - LIVE: WTGL Finals M2&3 NYGC v Detroit MC - 00:00 24/12/2026",
         "Sky Sport 1 - LIVE: BBL: Renegades v Hurricanes - 07:45 24/12/2026",
@@ -824,8 +814,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 02 : The FAN Hockey Show: Dec. 23 - Wed 23/12 5:00pm",
-        "Sportsnet 03 : Frankly Hockey: Dec. 23 - Wed 23/12 7:00pm",
         "Sportsnet 01 : Real Kyper & Bourne: Dec. 23 - Wed 23/12 9:00pm",
         "Sportsnet 02 : The FAN Pregame: Dec. 23 - Wed 23/12 11:00pm",
         "Sportsnet 03 : Chicago @ Miami - Thu 24/12 12:30am",
@@ -847,7 +835,8 @@
         "Sportsnet 05 : Detroit @ Nashville - Sun 27/12 12:00am",
         "Sportsnet 03 : New Jersey @ Buffalo - Sun 27/12 12:00am",
         "Sportsnet 04 : New York Islanders @ Boston - Sun 27/12 12:00am",
-        "Sportsnet 06 : Pittsburgh @ Carolina - Sun 27/12 12:00am"
+        "Sportsnet 06 : Pittsburgh @ Carolina - Sun 27/12 12:00am",
+        "Sportsnet 07 : Toronto @ Montreal - Sun 27/12 12:00am"
       ],
       "sections": [],
       "events": []
