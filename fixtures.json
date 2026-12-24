@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-24T14:34:38.154237+00:00",
+  "scraped_at": "2026-12-24T17:31:25.895277+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -7,7 +7,17 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [],
-      "sections": [],
+      "sections": [
+        {
+          "section": "Sports Scene",
+          "entries": [
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 01 - 13:00-19:00 - Boxing: MVP Jake Paul Vs Doumbe Prelims"
+            }
+          ]
+        }
+      ],
       "events": []
     },
     {
@@ -17,7 +27,13 @@
       "status": "ok",
       "fixtures": [
         "EVENT 01 - 26-Dec 08:00AM-10:00AM - East Asia Super League 2026/27 HK Eastern vs Taoyuan Pauian Pilots [SG]",
-        "EVENT 02 - 26-Dec 12:20PM-02:50PM - Aston Villa v Leeds United (MW17) [SG]"
+        "EVENT 02 - 26-Dec 12:20PM-02:50PM - Aston Villa v Leeds United (MW17) (261226) [SG]",
+        "EVENT 01 - 26-Dec 02:50PM-05:00PM - Everton vs Sunderland (MW17) (261226) - Premier League 2026/27 [SG]",
+        "EVENT 03 - 26-Dec 02:50PM-05:00PM - Fulham vs Brighton and Hove Albion (MW17) - Premier League 2026/27 [SG]",
+        "EVENT 04 - 26-Dec 02:50PM-05:00PM - Ipswich Town vs Brentford (MW17) - Premier League 2026/27 [SG]",
+        "EVENT 05 - 26-Dec 02:50PM-05:20PM - Tottenham Hotspur v Bournemouth (MW17) (Goal Rush) [SG]",
+        "EVENT 06 - 26-Dec 02:50PM-05:00PM - Tottenham Hotspur vs Bournemouth (MW17) (261226) - Premier League 2026/27 [SG]",
+        "EVENT 01 - 26-Dec 05:20PM-07:50PM - Hull City v Liverpool (MW17) (271226) [SG]"
       ],
       "sections": [],
       "events": []
@@ -612,13 +628,13 @@
         "Sky Sport 1 UHD - LIVE: BBL: Thunder v Renegades - 07:30 27/12/2026",
         "Sky Sport 3 - LIVE: ALM: Adelaide Utd v Mariners - 08:30 27/12/2026",
         "Sky Sport 3 - LIVE: World Darts Championship: D14 Aft - 12:30 27/12/2026",
-        "Sky Sport 2 - LIVE: India v Sri Lanka: 3rd T20 - 13:00 27/12/2026",
+        "Sky Sport 2 - LIVE: India v Sri Lanka: 3rd T20 - 13:20 27/12/2026",
         "Sky Sport 1 - LIVE: PREM: Exeter Chiefs v Saracens - 15:00 27/12/2026",
         "Sky Sport 1 UHD - LIVE: PREM: Exeter Chiefs v Saracens - 15:00 27/12/2026",
         "Sky Sport 1 - LIVE: PREM: Bath v Leicester Tigers - 17:25 27/12/2026",
         "Sky Sport 1 UHD - LIVE: PREM: Bath v Leicester Tigers - 17:25 27/12/2026",
-        "Sky Sport 2 - LIVE: World Darts Championship: D14 Eve - 19:00 27/12/2026",
         "Sky Sport 3 - LIVE: TGL: Boston Common v Motor City - 19:00 27/12/2026",
+        "Sky Sport 2 - LIVE: World Darts Championship: D14 Eve - 19:00 27/12/2026",
         "Sky Sport 3 - LIVE: TGL: Jupiter Links v Los Angeles - 21:00 27/12/2026",
         "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 3rd Test D3 - 22:30 27/12/2026",
         "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 3rd Test D3 - 22:30 27/12/2026",
@@ -639,7 +655,13 @@
         "Sky Sport 1 UHD - LIVE: World Darts Championship: D16 Aft - 12:30 29/12/2026",
         "Sky Sport 2 - LIVE: World Darts Championship: D16 Eve - 19:00 29/12/2026",
         "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 3rd Test D5 - 22:30 29/12/2026",
-        "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 3rd Test D5 - 22:30 29/12/2026"
+        "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 3rd Test D5 - 22:30 29/12/2026",
+        "Sky Sport 2 - LIVE: ALW: Brisbane Roar v Perth Glory - 05:45 30/12/2026",
+        "Sky Sport 1 - LIVE: BBL: Scorchers v Thunder - 07:30 30/12/2026",
+        "Sky Sport 1 UHD - LIVE: BBL: Scorchers v Thunder - 07:30 30/12/2026",
+        "Sky Sport 2 - LIVE: ALM: Brisbane v Perth Glory - 08:35 30/12/2026",
+        "Sky Sport 1 - LIVE: World Darts Championship: D17 Aft - 12:30 30/12/2026",
+        "Sky Sport 1 UHD - LIVE: World Darts Championship: D17 Aft - 12:30 30/12/2026"
       ],
       "sections": [],
       "events": []
@@ -800,39 +822,7 @@
       "type": "plain",
       "last_updated": "",
       "status": "ok",
-      "fixtures": [
-        "TSN 01 : NBA on TSN: Dunk the Halls Spurs vs. Knicks - Fri 25/12 5:00pm",
-        "TSN 01 : 2026 Spengler Cup: SCL Tigers vs. Adler Mannheim - Sat 26/12 2:00pm",
-        "TSN 02 : 2026 Spengler Cup: Frolunda HC vs. USA - Sat 26/12 7:00pm",
-        "TSN 03 : NCAA Football: Fenway Bowl James Madison vs. Pittsburgh - Sat 26/12 7:00pm",
-        "TSN 04 : NCAA Football: Ventures Bowl Marshall vs. Central Michigan - Sat 26/12 10:30pm",
-        "TSN 05 : NBA on TSN: Pistons vs. Bulls - Sun 27/12 1:00am",
-        "TSN 01 : 2026 Spengler Cup: Ilves Tampere vs. TBD - Sun 27/12 2:00pm",
-        "TSN 02 : NFL Fantasy Focus - Sun 27/12 3:00pm",
-        "TSN 04 : NFL RedZone - Sun 27/12 6:00pm",
-        "TSN 03 : NFL on TSN: Chargers vs. Dolphins - Sun 27/12 6:00pm",
-        "TSN 05 : 2026 Spengler Cup: HC Davos vs. TBD - Sun 27/12 7:00pm",
-        "TSN 06 : NBA on TSN: Pacers vs. Nuggets - Mon 28/12 1:00am",
-        "TSN 07 : NBA on TSN: Grizzlies vs. Lakers - Mon 28/12 2:00am",
-        "TSN 01 : 2026 Spengler Cup: TBD vs. Ilves Tampere - Mon 28/12 2:00pm",
-        "TSN 02 : Pat McAfee Show - Mon 28/12 5:00pm",
-        "TSN 03 : Rich Eisen Show - Mon 28/12 5:00pm",
-        "TSN 04 : 2026 Spengler Cup: TBD vs. HC Davos - Mon 28/12 7:00pm",
-        "TSN 05 : NCAA Women`s Basketball: Syracuse vs. Duke - Mon 28/12 11:00pm",
-        "TSN 06 : NCAA Women`s Basketball: UNC Wilmington vs. North Carolina - Tue 29/12 1:00am",
-        "TSN 07 : Field Pass with The Pat McAfee Show: Giants vs. Lions - Tue 29/12 1:15am",
-        "TSN 01 : 2026 Spengler Cup: Quarterfinal TBD vs. TBD - Tue 29/12 2:00pm",
-        "TSN 02 : NCAA Men`s Basketball: Virginia vs. Clemson - Tue 29/12 5:00pm",
-        "TSN 03 : NCAA Football: Pop Tarts Bowl Oklahoma State vs. Clemson - Tue 29/12 10:30pm",
-        "TSN 04 : NCAA Men`s Basketball: LSU New Orleans vs. Kansas - Wed 30/12 1:00am",
-        "TSN 05 : NCAA Football: Alamo Bowl Houston vs. Oregon - Wed 30/12 2:00am",
-        "TSN 06 : NBA on TSN: 76ers vs. Kings - Wed 30/12 3:00am",
-        "TSN 07 : NCAA Men`s Basketball: Air Force vs. Utah - Wed 30/12 3:00am",
-        "TSN 01 : 2026 Spengler Cup: Semifinal TBD vs. TBD - Wed 30/12 2:00pm",
-        "TSN 02 : NCAA Men`s Basketball: Duke vs. Georgia Tech - Thu 31/12 12:30am",
-        "TSN 03 : NBA on TSN: Knicks vs. Jazz - Thu 31/12 2:00am",
-        "TSN 04 : NCAA Men`s Basketball: East Carolina vs. Memphis - Thu 31/12 2:30am"
-      ],
+      "fixtures": [],
       "sections": [],
       "events": []
     },
