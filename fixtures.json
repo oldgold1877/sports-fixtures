@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-25T18:00:40.605732+00:00",
+  "scraped_at": "2026-12-25T21:50:34.565141+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -11,18 +11,6 @@
         {
           "section": "Sports Scene",
           "entries": [
-            {
-              "type": "date",
-              "text": "Friday 25 December 2026"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 03 - 18:00-21:00 - NFL: Green Bay Packers at Chicago Bears 1080p"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 09 - 18:00-21:00 - NFL: Green Bay Packers at Chicago Bears 1080p"
-            },
             {
               "type": "date",
               "text": "Saturday 26 December 2026"
@@ -56,7 +44,8 @@
         "EVENT 01 - 26-Dec 05:20PM-07:50PM - Hull City v Liverpool (MW17) [SG]",
         "EVENT 02 - 26-Dec 07:50PM-10:00PM - Newcastle United v Manchester City (MW17) [SG]",
         "EVENT 03 - 27-Dec 01:50PM-04:20PM - Coventry City v Chelsea (MW17) [SG]",
-        "EVENT 02 - 27-Dec 04:20PM-06:50PM - Manchester United v Nottingham Forest (MW17) [SG]"
+        "EVENT 02 - 27-Dec 04:20PM-06:50PM - Manchester United v Nottingham Forest (MW17) [SG]",
+        "EVENT 01 - 27-Dec 06:50PM-09:00PM - Crystal Palace v Arsenal (MW17) [SG]"
       ],
       "sections": [],
       "events": []
@@ -538,6 +527,7 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
+        "BBC Events 01 - no_brand_title: Fanny Cradock Cooks for Christmas - 25/12/2026 18:00 - 00:00",
         "BBC Events 02 - no_brand_title: BBC Weather Live - 25/12/2026 05:57 - 00:03",
         "BBC Events 05 - no_brand_title: Following Santa Worldwide - 24/12/2026 22:05 - 22:03"
       ],
@@ -570,11 +560,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 02 - 25/12/2026 - 16:59 UK / 11:59 ET - Basketball - NBA: Dunk the Halls: San Antonio Spurs vs. New York Knicks",
-        "ESPN Event 01 - 25/12/2026 - 17:00 UK / 12:00 ET - Basketball - NBA: San Antonio Spurs vs. New York Knicks",
-        "ESPN Event 03 - 25/12/2026 - 17:00 UK / 12:00 ET - Basketball - NBA: Above the Rim: San Antonio Spurs vs. New York Knicks",
-        "ESPN Event 05 - 25/12/2026 - 19:30 UK / 14:30 ET - Basketball - NBA: Miami Heat vs. Boston Celtics",
-        "ESPN Event 06 - 25/12/2026 - 19:30 UK / 14:30 ET - Basketball - NBA: Above the Rim: Miami Heat vs. Boston Celtics",
+        "ESPN Event 06 - 25/12/2026 - 19:47 UK / 14:47 ET - Basketball - NBA: Above the Rim: Miami Heat vs. Boston Celtics",
+        "ESPN Event 01 - 25/12/2026 - 19:48 UK / 14:48 ET - Basketball - NBA: Miami Heat vs. Boston Celtics",
         "ESPN Event 02 - 25/12/2026 - 22:00 UK / 17:00 ET - Basketball - NBA: Above the Rim: Philadelphia 76ers vs. Los Angeles Lakers",
         "ESPN Event 03 - 25/12/2026 - 22:00 UK / 17:00 ET - Basketball - NBA: Philadelphia 76ers vs. Los Angeles Lakers",
         "ESPN Event 01 - 26/12/2026 - 01:00 UK / 20:00 ET - Basketball - NBA: Above the Rim: Oklahoma City Thunder vs. Minnesota Timberwolves",
@@ -1066,7 +1053,47 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "TSN 01 : NBA on TSN: Dunk the Halls - Spurs vs. Knicks - Fri 25/12 5:00pm"
+        "TSN 01 : NBA on TSN: Dunk the Halls Spurs vs. Knicks - Fri 25/12 5:00pm",
+        "TSN 01 : 2026 Spengler Cup: SCL Tigers vs. Adler Mannheim - Sat 26/12 2:00pm",
+        "TSN 02 : 2026 Spengler Cup: Frolunda HC vs. USA - Sat 26/12 7:00pm",
+        "TSN 03 : NCAA Football: Fenway Bowl James Madison vs. Pittsburgh - Sat 26/12 7:00pm",
+        "TSN 04 : NCAA Football: Ventures Bowl Marshall vs. Central Michigan - Sat 26/12 10:30pm",
+        "TSN 05 : NBA on TSN: Pistons vs. Bulls - Sun 27/12 1:00am",
+        "TSN 01 : 2026 Spengler Cup: Ilves Tampere vs. TBD - Sun 27/12 2:00pm",
+        "TSN 02 : NFL Fantasy Focus - Sun 27/12 3:00pm",
+        "TSN 04 : NFL RedZone - Sun 27/12 6:00pm",
+        "TSN 03 : NFL on TSN: Chargers vs. Dolphins - Sun 27/12 6:00pm",
+        "TSN 05 : 2026 Spengler Cup: HC Davos vs. TBD - Sun 27/12 7:00pm",
+        "TSN 06 : NBA on TSN: Pacers vs. Nuggets - Mon 28/12 1:00am",
+        "TSN 07 : NBA on TSN: Grizzlies vs. Lakers - Mon 28/12 2:00am",
+        "TSN 01 : 2026 Spengler Cup: TBD vs. Ilves Tampere - Mon 28/12 2:00pm",
+        "TSN 02 : Pat McAfee Show - Mon 28/12 5:00pm",
+        "TSN 03 : Rich Eisen Show - Mon 28/12 5:00pm",
+        "TSN 04 : 2026 Spengler Cup: TBD vs. HC Davos - Mon 28/12 7:00pm",
+        "TSN 05 : NCAA Women`s Basketball: Syracuse vs. Duke - Mon 28/12 11:00pm",
+        "TSN 06 : NCAA Women`s Basketball: UNC Wilmington vs. North Carolina - Tue 29/12 1:00am",
+        "TSN 07 : Field Pass with The Pat McAfee Show: Giants vs. Lions - Tue 29/12 1:15am",
+        "TSN 01 : 2026 Spengler Cup: Quarterfinal TBD vs. TBD - Tue 29/12 2:00pm",
+        "TSN 02 : NCAA Men`s Basketball: Virginia vs. Clemson - Tue 29/12 5:00pm",
+        "TSN 03 : NCAA Football: Pop Tarts Bowl Oklahoma State vs. Clemson - Tue 29/12 10:30pm",
+        "TSN 04 : NCAA Men`s Basketball: LSU New Orleans vs. Kansas - Wed 30/12 1:00am",
+        "TSN 05 : NCAA Football: Alamo Bowl Houston vs. Oregon - Wed 30/12 2:00am",
+        "TSN 06 : NBA on TSN: 76ers vs. Kings - Wed 30/12 3:00am",
+        "TSN 07 : NCAA Men`s Basketball: Air Force vs. Utah - Wed 30/12 3:00am",
+        "TSN 01 : 2026 Spengler Cup: Semifinal TBD vs. TBD - Wed 30/12 2:00pm",
+        "TSN 02 : NCAA Men`s Basketball: Duke vs. Georgia Tech - Thu 31/12 12:30am",
+        "TSN 03 : NBA on TSN: Knicks vs. Jazz - Thu 31/12 2:00am",
+        "TSN 04 : NCAA Men`s Basketball: East Carolina vs. Memphis - Thu 31/12 2:30am",
+        "TSN 01 : 2026 Spengler Cup: Final TBD vs. TBD - Thu 31/12 11:00am",
+        "TSN 02 : NCAA Football: ReliaQuest Bowl Florida vs. Nebraska - Thu 31/12 5:00pm",
+        "TSN 03 : NCAA Football: Las Vegas Bowl USC vs. Ole Miss - Thu 31/12 8:45pm",
+        "TSN 04 : NCAA Men`s Basketball: Western Kentucky vs. Kennesaw State - Thu 31/12 11:00pm",
+        "TSN 05 : NCAA Women`s Basketball: Alabama vs. South Carolina - Fri 01/01 12:00am",
+        "TSN 06 : NCAA Football: Texas Bowl Baylor vs. Missouri - Fri 01/01 12:30am",
+        "TSN 07 : NCAA Women`s Basketball: Oklahoma vs. Ole Miss - Fri 01/01 1:00am",
+        "TSN 08 : 2027 United Cup Tennis: Day #1 - Fri 01/01 1:30am",
+        "TSN 09 : 2027 United Cup Tennis: Day #1 (Perth) - Fri 01/01 1:50am",
+        "TSN 01 : NCAA Women`s Basketball: Arkansas vs. Vanderbilt - Fri 01/01 2:00am"
       ],
       "sections": [],
       "events": []
