@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-25T14:28:05.442110+00:00",
+  "scraped_at": "2026-12-25T17:28:51.036704+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -7,7 +7,37 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [],
-      "sections": [],
+      "sections": [
+        {
+          "section": "Sports Scene",
+          "entries": [
+            {
+              "type": "date",
+              "text": "Friday 25 December 2026"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 03 - 18:00-21:00 - NFL: Green Bay Packers at Chicago Bears 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 09 - 18:00-21:00 - NFL: Green Bay Packers at Chicago Bears 1080p"
+            },
+            {
+              "type": "date",
+              "text": "Saturday 26 December 2026"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 03 - 01:15-04:30 - NFL: Los Angeles Rams at Seattle Seahawks 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 09 - 01:15-04:30 - NFL: Los Angeles Rams at Seattle Seahawks 1080p"
+            }
+          ]
+        }
+      ],
       "events": []
     },
     {
@@ -17,15 +47,16 @@
       "status": "ok",
       "fixtures": [
         "EVENT 01 - 26-Dec 08:00AM-10:00AM - East Asia Super League 2026/27 HK Eastern vs Taoyuan Pauian Pilots [SG]",
-        "EVENT 02 - 26-Dec 12:20PM-02:50PM - Aston Villa v Leeds United (MW17) (261226) [SG]",
-        "EVENT 01 - 26-Dec 02:50PM-05:00PM - Everton vs Sunderland (MW17) (261226) - Premier League 2026/27 [SG]",
+        "EVENT 02 - 26-Dec 12:20PM-02:50PM - Aston Villa v Leeds United (MW17) [SG]",
+        "EVENT 01 - 26-Dec 02:50PM-05:00PM - Everton vs Sunderland (MW17) - Premier League 2026/27 [SG]",
         "EVENT 03 - 26-Dec 02:50PM-05:00PM - Fulham vs Brighton and Hove Albion (MW17) - Premier League 2026/27 [SG]",
         "EVENT 04 - 26-Dec 02:50PM-05:00PM - Ipswich Town vs Brentford (MW17) - Premier League 2026/27 [SG]",
         "EVENT 05 - 26-Dec 02:50PM-05:20PM - Tottenham Hotspur v Bournemouth (MW17) (Goal Rush) [SG]",
-        "EVENT 06 - 26-Dec 02:50PM-05:00PM - Tottenham Hotspur vs Bournemouth (MW17) (261226) - Premier League 2026/27 [SG]",
-        "EVENT 01 - 26-Dec 05:20PM-07:50PM - Hull City v Liverpool (MW17) (271226) [SG]",
-        "EVENT 02 - 26-Dec 07:50PM-10:00PM - Newcastle United v Manchester City (MW17) (271226) [SG]",
-        "EVENT 03 - 27-Dec 01:50PM-04:20PM - Coventry City v Chelsea (MW17) (271226) [SG]"
+        "EVENT 06 - 26-Dec 02:50PM-05:00PM - Tottenham Hotspur vs Bournemouth (MW17) - Premier League 2026/27 [SG]",
+        "EVENT 01 - 26-Dec 05:20PM-07:50PM - Hull City v Liverpool (MW17) [SG]",
+        "EVENT 02 - 26-Dec 07:50PM-10:00PM - Newcastle United v Manchester City (MW17) [SG]",
+        "EVENT 03 - 27-Dec 01:50PM-04:20PM - Coventry City v Chelsea (MW17) [SG]",
+        "EVENT 02 - 27-Dec 04:20PM-06:50PM - Manchester United v Nottingham Forest (MW17) [SG]"
       ],
       "sections": [],
       "events": []
@@ -540,8 +571,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
+        "ESPN Event 02 - 25/12/2026 - 16:59 UK / 11:59 ET - Basketball - NBA: Dunk the Halls: San Antonio Spurs vs. New York Knicks",
         "ESPN Event 01 - 25/12/2026 - 17:00 UK / 12:00 ET - Basketball - NBA: San Antonio Spurs vs. New York Knicks",
-        "ESPN Event 02 - 25/12/2026 - 17:00 UK / 12:00 ET - Basketball - NBA: Dunk the Halls: San Antonio Spurs vs. New York Knicks",
         "ESPN Event 03 - 25/12/2026 - 17:00 UK / 12:00 ET - Basketball - NBA: Above the Rim: San Antonio Spurs vs. New York Knicks",
         "ESPN Event 05 - 25/12/2026 - 19:30 UK / 14:30 ET - Basketball - NBA: Miami Heat vs. Boston Celtics",
         "ESPN Event 06 - 25/12/2026 - 19:30 UK / 14:30 ET - Basketball - NBA: Above the Rim: Miami Heat vs. Boston Celtics",
@@ -859,7 +890,11 @@
         "Sky Sport 1 - LIVE: World Darts Championship: D17 Aft - 12:30 30/12/2026",
         "Sky Sport 1 UHD - LIVE: World Darts Championship: D17 Aft - 12:30 30/12/2026",
         "Sky Sport 1 - LIVE: World Darts Championship: D17 Eve - 19:00 30/12/2026",
-        "Sky Sport 1 UHD - LIVE: World Darts Championship: D17 Eve - 19:00 30/12/2026"
+        "Sky Sport 1 UHD - LIVE: World Darts Championship: D17 Eve - 19:00 30/12/2026",
+        "Sky Sport 3 - LIVE: ALW: Mariners v Melbourne City - 05:10 31/12/2026",
+        "Sky Sport 2 - LIVE: ALM: Mariners v Melbourne City - 07:30 31/12/2026",
+        "Sky Sport 1 - LIVE: BBL: Strikers v Stars - 08:00 31/12/2026",
+        "Sky Sport 1 UHD - LIVE: BBL: Strikers v Stars - 08:00 31/12/2026"
       ],
       "sections": [],
       "events": []
