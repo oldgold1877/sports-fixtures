@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-26T18:00:55.046558+00:00",
+  "scraped_at": "2026-12-26T20:39:25.209670+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -17,18 +17,6 @@
             },
             {
               "type": "fixture",
-              "text": "SPORTS SCENE 04 - 17:30-19:30 - EPL: Hull City vs Liverpool 4K"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 05 - 17:30-19:30 - EPL: Hull City vs Liverpool 1080p"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 11 - 17:30-19:30 - EPL: Hull City vs Liverpool 720p"
-            },
-            {
-              "type": "fixture",
               "text": "SPORTS SCENE 04 - 20:00-22:00 - EPL: Newcastle United vs Manchester City 4K"
             },
             {
@@ -38,6 +26,18 @@
             {
               "type": "fixture",
               "text": "SPORTS SCENE 11 - 20:00-22:00 - EPL: Newcastle United vs Manchester City 720p"
+            },
+            {
+              "type": "date",
+              "text": "Sunday 27 December 2026"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 03 - 01:00-03:30 - NFL: Washington Commanders at Minnesota Vikings 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 09 - 01:00-03:30 - NFL: Washington Commanders at Minnesota Vikings 1080p"
             }
           ]
         }
@@ -50,8 +50,7 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "EVENT 01 - 26-Dec 05:20PM-07:50PM - Hull City v Liverpool (MW17) [SG]",
-        "EVENT 02 - 26-Dec 07:50PM-10:00PM - Newcastle United v Manchester City (MW17) [SG]",
+        "EVENT 01 - 26-Dec 07:50PM-10:00PM - Newcastle United v Manchester City (MW17) [SG]",
         "EVENT 03 - 27-Dec 01:50PM-04:20PM - Coventry City v Chelsea (MW17) [SG]",
         "EVENT 02 - 27-Dec 04:20PM-06:50PM - Manchester United v Nottingham Forest (MW17) [SG]",
         "EVENT 01 - 27-Dec 06:50PM-09:00PM - Crystal Palace v Arsenal (MW17) [SG]"
@@ -700,7 +699,6 @@
         "BBC Events 01 - no_brand_title: Russia Launches Attack After Christmas Ceasefire Expires - 26/12/2026 13:26 - 10:16",
         "BBC Events 02 - no_brand_title: BBC Weather Live - 26/12/2026 06:38 - 06:34",
         "BBC Events 04 - no_brand_title: MENA LIVE STREAMING - عالم الظهيرة /26/12/2026 - 26/12/2026 11:45 - 11:44",
-        "BBC Events 06 - no_brand_title: URC Rugby: Ospreys v Scarlets - 26/12/2026 17:06 - 19:20",
         "BBC Events 09 - Winterwatch: Winter Celebrations - 26/12/2026 18:00 - 00:00"
       ],
       "sections": [],
@@ -746,12 +744,11 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 03 - 26/12/2026 - 14:06 UK / 09:06 ET - Hockey - Spengler Cup: SCL Tigers vs. Adler Mannheim (Preliminary Round)",
         "ESPN Event 04 - 26/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: Virginia vs. Northwestern",
         "ESPN Event 02 - 26/12/2026 - 19:00 UK / 14:00 ET - Football - NCAA Football: James Madison vs. Pittsburgh",
-        "ESPN Event 03 - 26/12/2026 - 19:15 UK / 14:15 ET - Hockey - Spengler Cup: Frolunda HC vs. U.S. Collegiate Selects (Preliminary Round)",
-        "ESPN Event 01 - 26/12/2026 - 20:30 UK / 15:30 ET - Football - NCAA Football: Illinois vs. North Carolina",
+        "ESPN Event 03 - 26/12/2026 - 19:13 UK / 14:13 ET - Hockey - Spengler Cup: Frolunda HC vs. U.S. Collegiate Selects (Preliminary Round)",
         "ESPN Event 05 - 26/12/2026 - 20:30 UK / 15:30 ET - Football - NCAA Football: En Español-Illinois vs. North Carolina",
+        "ESPN Event 01 - 26/12/2026 - 20:30 UK / 15:30 ET - Football - NCAA Football: Illinois vs. North Carolina",
         "ESPN Event 04 - 26/12/2026 - 21:30 UK / 16:30 ET - Football - NFL: Cincinnati Bengals vs. Indianapolis Colts",
         "ESPN Event 06 - 26/12/2026 - 22:30 UK / 17:30 ET - Football - NCAA Football: Marshall vs. Central Michigan",
         "ESPN Event 07 - 26/12/2026 - 22:30 UK / 17:30 ET - Hockey - NHL: Tampa Bay Lightning vs. Florida Panthers",
@@ -950,13 +947,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Paramount+ Event 03 - 14:00 - English Football League: West Ham United vs. Norwich City",
-        "Paramount+ Event 04 - 14:00 - English Football League: Wolves vs. Swansea City",
-        "Paramount+ Event 05 - 14:00 - English Football League: Salford City vs. Grimsby Town",
-        "Paramount+ Event 06 - 14:00 - English Football League: Peterborough United vs. Wycombe Wanderers",
-        "Paramount+ Event 07 - 14:00 - English Football League: Stoke City vs. Wrexham",
-        "Paramount+ Event 08 - 14:00 - English Football League: Charlton Athletic vs. Southampton",
-        "Paramount+ Event 10 - 14:00 - English Football League: Blackburn Rovers vs. Birmingham City",
         "Paramount+ Event 11 - 17:10 - Scottish Professional Football League: Kilmarnock vs. Rangers",
         "Paramount+ Event 01 - 11:25 - Scottish Professional Football League: Heart of Midlothian vs. Hibernian"
       ],
@@ -1043,8 +1033,8 @@
         "Sky Sport 1 UHD - LIVE: PREM: Exeter Chiefs v Saracens - 15:00 27/12/2026",
         "Sky Sport 1 - LIVE: PREM: Bath v Leicester Tigers - 17:25 27/12/2026",
         "Sky Sport 1 UHD - LIVE: PREM: Bath v Leicester Tigers - 17:25 27/12/2026",
-        "Sky Sport 2 - LIVE: World Darts Championship: D14 Eve - 19:00 27/12/2026",
         "Sky Sport 3 - LIVE: TGL: Boston Common v Motor City - 19:00 27/12/2026",
+        "Sky Sport 2 - LIVE: World Darts Championship: D14 Eve - 19:00 27/12/2026",
         "Sky Sport 3 - LIVE: TGL: Jupiter Links v Los Angeles - 21:00 27/12/2026",
         "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 3rd Test D3 - 22:30 27/12/2026",
         "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 3rd Test D3 - 22:30 27/12/2026",
@@ -1081,7 +1071,12 @@
         "Sky Sport 1 - LIVE: ALM: Auckland FC v Adelaide Utd - 03:30 01/01/2027",
         "Sky Sport 1 UHD - LIVE: ALM: Auckland FC v Adelaide Utd - 03:30 01/01/2027",
         "Sky Sport 2 - LIVE: BBL: Renegades v Sixers - 04:30 01/01/2027",
-        "Sky Sport 3 - LIVE: ALW: Newcastle Jets v Phoenix - 05:55 01/01/2027"
+        "Sky Sport 3 - LIVE: ALW: Newcastle Jets v Phoenix - 05:55 01/01/2027",
+        "Sky Sport 1 - LIVE: ALM: Western Sydney v Macarthur - 07:30 01/01/2027",
+        "Sky Sport 1 UHD - LIVE: ALM: Western Sydney v Macarthur - 07:30 01/01/2027",
+        "Sky Sport 2 - LIVE: BBL: Heat v Hurricanes - 08:15 01/01/2027",
+        "Sky Sport 1 - LIVE: World Darts Championship: QF Aft - 12:30 01/01/2027",
+        "Sky Sport 1 UHD - LIVE: World Darts Championship: QF Aft - 12:30 01/01/2027"
       ],
       "sections": [],
       "events": []
@@ -1092,30 +1087,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sports+ 8 | Barnet vs Colchester",
-        "Sky Sports+ 9 | Blackburn vs Birmingham",
-        "Sky Sports+ 10 | Bradford vs Stockport",
-        "Sky Sports+ 11 | Bristol R vs Walsall",
-        "Sky Sports+ 12 | Burton vs Sheffield Wednesday",
-        "Sky Sports+ 13 | Cardiff vs Millwall",
-        "Sky Sports+ 14 | Charlton vs Southampton",
-        "Sky Sports+ 15 | Cheltenham vs Port Vale",
-        "Sky Sports+ 16 | Chesterfield vs Northampton",
-        "Sky Sports+ 17 | Crawley vs Gillingham",
-        "Sky Sports+ 18 | Doncaster vs Wigan",
-        "Sky Sports+ 19 | Exeter vs Newport",
-        "Sky Sports+ 20 | Fleetwood vs Crewe",
-        "Sky Sports+ 21 | Huddersfield vs Blackpool",
-        "Sky Sports+ 22 | Leicester vs Wimbledon",
-        "Sky Sports+ 23 | Lincoln vs West Brom",
-        "Sky Sports+ 24 | Luton vs Bromley",
-        "Sky Sports+ 25 | Mansfield vs Barnsley",
-        "Sky Sports+ 26 | Mk Dons vs L Orient",
-        "Sky Sports+ 27 | Notts vs Cambridge U",
-        "Sky Sports+ 28 | Oldham vs York",
-        "Sky Sports+ 29 | Portsmouth vs Watford",
-        "Sky Sports+ 30 | Preston vs Derby",
-        "Sky Sports+ 31 | Rotherham vs Rochdale",
         "Brisbane Heat vs Adelaide Strikers",
         "Hobart Hurricanes  vs  Melbourne Stars",
         "Spurs vs Brighton",
@@ -1137,7 +1108,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 02 : Sale Sharks vs. Gloucester Rugby - Sat 26/12 5:20pm",
         "Sportsnet 01 : Tampa Bay @ Florida - Sat 26/12 11:00pm",
         "Sportsnet 02 : Toronto @ Orlando - Sat 26/12 11:30pm",
         "Sportsnet 05 : Detroit @ Nashville - Sun 27/12 12:00am",
@@ -1160,7 +1130,8 @@
         "Sportsnet 05 : Oklahoma City @ Houston - Sun 27/12 8:30pm",
         "Sportsnet 01 : New York Rangers @ St. Louis - Sun 27/12 10:00pm",
         "Sportsnet 03 : Brooklyn @ New York - Sun 27/12 11:00pm",
-        "Sportsnet 06 : Edmonton @ Columbus - Sun 27/12 11:00pm"
+        "Sportsnet 06 : Edmonton @ Columbus - Sun 27/12 11:00pm",
+        "Sportsnet 04 : Boston @ New Jersey - Mon 28/12 12:00am"
       ],
       "sections": [],
       "events": []
@@ -1171,14 +1142,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Stan 04 : Everton v Sunderland - Premier League Matchweek 17 2026/2027 - Sat 26/12 2:51pm",
-        "Stan 07 : Fulham v Brighton & Hove Albion - Premier League Matchweek 17 2026/2027 - Sat 26/12 2:51pm",
-        "Stan 08 : Goal Rush: Spurs v Bournemouth • 27 Dec - Premier League 2026/2027 - Sat 26/12 2:51pm",
-        "Stan 06 : Ipswich Town v Brentford - Premier League Matchweek 17 2026/2027 - Sat 26/12 2:51pm",
-        "Stan 05 : Tottenham Hotspur v Bournemouth - Premier League Matchweek 17 2026/2027 - Sat 26/12 2:51pm",
-        "Stan 09 : Bristol v Newcastle - PREM Rugby Round 8 2026/27 - Sat 26/12 3:01pm",
-        "Stan 11 : 4K • Hull City v Liverpool - Premier League Matchweek 17 2026/2027 - Sat 26/12 5:21pm",
-        "Stan 10 : Hull City v Liverpool - Premier League Matchweek 17 2026/2027 - Sat 26/12 5:21pm",
+        "Stan 10 : Hull City v Liverpool - Premier League Matchweek 17 2026/2027 - Sat 26/12 5:17pm",
+        "Stan 11 : 4K • Hull City v Liverpool - Premier League Matchweek 17 2026/2027 - Sat 26/12 5:20pm",
         "Stan 12 : Sale v Gloucester - PREM Rugby Round 8 2026/27 - Sat 26/12 5:26pm",
         "Stan 01 : Newcastle United v Manchester City - Premier League Matchweek 17 2026/2027 - Sat 26/12 7:51pm",
         "Stan 02 : PL Saturday Wrap: Matchweek 17 - Dec 27 - Sat 26/12 10:31pm",
@@ -1227,7 +1192,16 @@
         "Stan 01 : Gloucester v Bristol - PREM Rugby Round 9 2026/27 - Fri 01/01 7:41pm",
         "Stan 03 : Day 2 - United Cup 2027 - Fri 01/01 11:01pm",
         "Stan 04 : Parry v Raducanu - Group D United Cup 2027 - Fri 01/01 11:21pm",
-        "Stan 05 : Fils v Fery - Group D United Cup 2027 - Sat 02/01 1:01am"
+        "Stan 05 : Fils v Fery - Group D United Cup 2027 - Sat 02/01 1:01am",
+        "Stan 06 : Cocciaretto v Tauson - Group C United Cup 2027 - Sat 02/01 1:51am",
+        "Stan 01 : TBD v TBD - Group D United Cup 2027 - Sat 02/01 2:31am",
+        "Stan 02 : Cobolli v Rune - Group C United Cup 2027 - Sat 02/01 3:31am",
+        "Stan 07 : TBD v TBD - Group C United Cup 2027 - Sat 02/01 5:01am",
+        "Stan 03 : Noskova v Sakkari - Group B United Cup 2027 - Sat 02/01 6:21am",
+        "Stan 04 : Lehecka v Tsitsipas - Group B United Cup 2027 - Sat 02/01 8:01am",
+        "Stan 01 : Gauff v Putintseva - Group A United Cup 2027 - Sat 02/01 9:01am",
+        "Stan 05 : TBD v TBD - Group B United Cup 2027 - Sat 02/01 9:31am",
+        "Stan 02 : Shelton v Shevchenko - Group A United Cup 2027 - Sat 02/01 10:31am"
       ],
       "sections": [],
       "events": []
