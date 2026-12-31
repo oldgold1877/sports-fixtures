@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-30T22:59:41.715424+00:00",
+  "scraped_at": "2026-12-31T08:15:48.175719+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -7,7 +7,41 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [],
-      "sections": [],
+      "sections": [
+        {
+          "section": "Sports Scene",
+          "entries": [
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 12 - 19:30-21:30 - EPL: Newcastle United vs Nottingham Forest 1080p (TEST STREAM)"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 13 - 19:30-21:30 - EPL: Coventry City vs Brentford 1080p (TEST STREAM)"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 14 - 19:30-21:30 - EPL: Crystal Palace vs AFC Bournemouth 1080p (TEST STREAM)"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 15 - 19:30-21:30 - EPL: Manchester United vs Sunderland 1080p (TEST STREAM)"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 02 - 19:45-21:45 - SPL: Dundee Utd vs Celtic 1080p"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 04 - 19:45-21:45 - SPL: Dundee Utd vs Celtic 720p [Celtic TV] - USE THIS IF YOU HAVE ISSUES"
+            },
+            {
+              "type": "fixture",
+              "text": "SPORTS SCENE 16 - 19:45-21:45 - SPL: Rangers vs Dundee 720p [Rangers TV] - USE THIS IF YOU HAVE ISSUES"
+            }
+          ]
+        }
+      ],
       "events": []
     },
     {
@@ -23,300 +57,6 @@
     },
     {
       "name": "TODAYS EVENTS",
-      "type": "events",
-      "last_updated": "",
-      "status": "ok",
-      "fixtures": [],
-      "sections": [],
-      "events": [
-        {
-          "sport": "FOOTBALL",
-          "time": "02:00",
-          "name": "OREGON - HOUSTON",
-          "datetime": "2026-12-30 02:00:00",
-          "channels": [
-            {
-              "name": "ESPN",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "FOOTBALL",
-          "time": "16:30",
-          "name": "AUBURN - LOUISVILLE",
-          "datetime": "2026-12-30 16:30:00",
-          "channels": [
-            {
-              "name": "ESPN",
-              "category": "SPORT | USA & CANADA"
-            },
-            {
-              "name": "TSN 3",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "FOOTBALL",
-          "time": "20:00",
-          "name": "KENTUCKY - PENN STATE",
-          "datetime": "2026-12-30 20:00:00",
-          "channels": [
-            {
-              "name": "ESPN",
-              "category": "SPORT | USA & CANADA"
-            },
-            {
-              "name": "TSN 3",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "FOOTBALL",
-          "time": "20:15",
-          "name": "ASTON VILLA - LIVERPOOL FC",
-          "datetime": "2026-12-30 20:15:00",
-          "channels": [
-            {
-              "name": "USA NETWORK",
-              "category": "TV | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "BASKETBALL",
-          "time": "01:00",
-          "name": "DALLAS MAVERICKS - MIAMI HEAT",
-          "datetime": "2026-12-30 01:00:00",
-          "channels": [
-            {
-              "name": "NBC",
-              "category": "TV | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "BASKETBALL",
-          "time": "01:00",
-          "name": "MICHIGAN STATE - PENNSYLVANIA",
-          "datetime": "2026-12-30 01:00:00",
-          "channels": [
-            {
-              "name": "FOX SPORTS 1",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "BASKETBALL",
-          "time": "01:30",
-          "name": "IOWA - SOUTH DAKOTA",
-          "datetime": "2026-12-30 01:30:00",
-          "channels": [
-            {
-              "name": "BIG TEN NETWORK",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "BASKETBALL",
-          "time": "03:00",
-          "name": "PORTLAND TRAIL BLAZERS - BROOKLYN NETS",
-          "datetime": "2026-12-30 03:00:00",
-          "channels": [
-            {
-              "name": "YES",
-              "category": "TV | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "BASKETBALL",
-          "time": "03:00",
-          "name": "UCLA - SAN DIEGO STATE",
-          "datetime": "2026-12-30 03:00:00",
-          "channels": [
-            {
-              "name": "FOX SPORTS 1",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "BASKETBALL",
-          "time": "03:30",
-          "name": "LOS ANGELES LAKERS - HOUSTON ROCKETS",
-          "datetime": "2026-12-30 03:30:00",
-          "channels": [
-            {
-              "name": "NBC",
-              "category": "TV | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "BASKETBALL",
-          "time": "17:00",
-          "name": "MICHIGAN - TOLEDO",
-          "datetime": "2026-12-30 17:00:00",
-          "channels": [
-            {
-              "name": "BIG TEN NETWORK",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "BASKETBALL",
-          "time": "19:00",
-          "name": "NEBRASKA - NEW HAVEN",
-          "datetime": "2026-12-30 19:00:00",
-          "channels": [
-            {
-              "name": "BIG TEN NETWORK",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "BASKETBALL",
-          "time": "21:00",
-          "name": "OHIO STATE - OREGON",
-          "datetime": "2026-12-30 21:00:00",
-          "channels": [
-            {
-              "name": "BIG TEN NETWORK",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "BASKETBALL",
-          "time": "23:00",
-          "name": "PROVIDENCE - ST. JOHN'S",
-          "datetime": "2026-12-30 23:00:00",
-          "channels": [
-            {
-              "name": "FOX SPORTS 1",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "BASKETBALL",
-          "time": "23:00",
-          "name": "PURDUE - SOUTHERN CAL",
-          "datetime": "2026-12-30 23:00:00",
-          "channels": [
-            {
-              "name": "BIG TEN NETWORK",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "BASKETBALL",
-          "time": "23:00",
-          "name": "YOUNGSTOWN STATE - NORTHERN ILLINOIS",
-          "datetime": "2026-12-30 23:00:00",
-          "channels": [
-            {
-              "name": "ESPN",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "ICE HOCKEY",
-          "time": "00:00",
-          "name": "MONTREAL CANADIENS - COLUMBUS BLUE JACKETS",
-          "datetime": "2026-12-30 00:00:00",
-          "channels": [
-            {
-              "name": "TSN 2",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "ICE HOCKEY",
-          "time": "00:00",
-          "name": "OTTAWA SENATORS - DALLAS STARS",
-          "datetime": "2026-12-30 00:00:00",
-          "channels": [
-            {
-              "name": "TSN 5",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "ICE HOCKEY",
-          "time": "01:30",
-          "name": "SWEDEN U20 - GERMANY U20",
-          "datetime": "2026-12-30 01:30:00",
-          "channels": [
-            {
-              "name": "TSN 3",
-              "category": "SPORT | USA & CANADA"
-            },
-            {
-              "name": "TSN 4",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "ICE HOCKEY",
-          "time": "03:00",
-          "name": "VEGAS VANGUARDS W - NEW YORK SIRENS",
-          "datetime": "2026-12-30 03:00:00",
-          "channels": [
-            {
-              "name": "NESN",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "ICE HOCKEY",
-          "time": "19:00",
-          "name": "NORWAY U20 - LATVIA U20",
-          "datetime": "2026-12-30 19:00:00",
-          "channels": [
-            {
-              "name": "TSN 1",
-              "category": "SPORT | USA & CANADA"
-            },
-            {
-              "name": "TSN 5",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "ICE HOCKEY",
-          "time": "22:30",
-          "name": "GERMANY U20 - SLOVAKIA U20",
-          "datetime": "2026-12-30 22:30:00",
-          "channels": [
-            {
-              "name": "TSN 1",
-              "category": "SPORT | USA & CANADA"
-            },
-            {
-              "name": "TSN 5",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "TOMORROWS EVENTS",
       "type": "events",
       "last_updated": "",
       "status": "ok",
@@ -698,17 +438,331 @@
       ]
     },
     {
+      "name": "TOMORROWS EVENTS",
+      "type": "events",
+      "last_updated": "",
+      "status": "ok",
+      "fixtures": [],
+      "sections": [],
+      "events": [
+        {
+          "sport": "FOOTBALL",
+          "time": "00:30",
+          "name": "MISSOURI - BAYLOR",
+          "datetime": "2027-01-01 00:30:00",
+          "channels": [
+            {
+              "name": "ESPN",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "FOOTBALL",
+          "time": "01:15",
+          "name": "CINCINNATI BENGALS - BALTIMORE RAVENS",
+          "datetime": "2027-01-01 01:15:00",
+          "channels": [
+            {
+              "name": "TSN 5",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "FOOTBALL",
+          "time": "16:30",
+          "name": "AL NASSR - AL HILAL",
+          "datetime": "2027-01-01 16:30:00",
+          "channels": [
+            {
+              "name": "FOX SPORTS 2",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "FOOTBALL",
+          "time": "17:00",
+          "name": "NOTRE DAME - IOWA",
+          "datetime": "2027-01-01 17:00:00",
+          "channels": [
+            {
+              "name": "TBS",
+              "category": "TV | USA & CANADA"
+            },
+            {
+              "name": "TNT US",
+              "category": "TV | USA & CANADA"
+            },
+            {
+              "name": "TSN 1",
+              "category": "SPORT | USA & CANADA"
+            },
+            {
+              "name": "TSN 3",
+              "category": "SPORT | USA & CANADA"
+            },
+            {
+              "name": "TSN 4",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "FOOTBALL",
+          "time": "20:00",
+          "name": "LEEDS UNITED - EVERTON",
+          "datetime": "2027-01-01 20:00:00",
+          "channels": [
+            {
+              "name": "USA NETWORK",
+              "category": "TV | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "FOOTBALL",
+          "time": "21:00",
+          "name": "UNIVERSITY OF GEORGIA - BYU",
+          "datetime": "2027-01-01 21:00:00",
+          "channels": [
+            {
+              "name": "ABC",
+              "category": "TV | USA & CANADA"
+            },
+            {
+              "name": "ESPN",
+              "category": "SPORT | USA & CANADA"
+            },
+            {
+              "name": "ESPNU",
+              "category": "SPORT | USA & CANADA"
+            },
+            {
+              "name": "TSN 1",
+              "category": "SPORT | USA & CANADA"
+            },
+            {
+              "name": "TSN 3",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "BASKETBALL",
+          "time": "00:00",
+          "name": "BUTLER - UCONN",
+          "datetime": "2027-01-01 00:00:00",
+          "channels": [
+            {
+              "name": "FOX SPORTS 1",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "BASKETBALL",
+          "time": "01:00",
+          "name": "WICHITA STATE - NORTH TEXAS",
+          "datetime": "2027-01-01 01:00:00",
+          "channels": [
+            {
+              "name": "ESPNU",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "BASKETBALL",
+          "time": "02:00",
+          "name": "PHOENIX SUNS - NEW YORK KNICKS",
+          "datetime": "2027-01-01 02:00:00",
+          "channels": [
+            {
+              "name": "NBA TV",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "BASKETBALL",
+          "time": "17:00",
+          "name": "PURDUE - MICHIGAN",
+          "datetime": "2027-01-01 17:00:00",
+          "channels": [
+            {
+              "name": "BIG TEN NETWORK",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "BASKETBALL",
+          "time": "19:00",
+          "name": "MICHIGAN STATE - IOWA",
+          "datetime": "2027-01-01 19:00:00",
+          "channels": [
+            {
+              "name": "BIG TEN NETWORK",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "BASKETBALL",
+          "time": "19:00",
+          "name": "STONY BROOK - TOWSON",
+          "datetime": "2027-01-01 19:00:00",
+          "channels": [
+            {
+              "name": "SNY",
+              "category": "TV | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "BASKETBALL",
+          "time": "20:00",
+          "name": "WESTCHESTER KNICKS - OSCEOLA MAGIC",
+          "datetime": "2027-01-01 20:00:00",
+          "channels": [
+            {
+              "name": "NBA TV",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "BASKETBALL",
+          "time": "21:00",
+          "name": "PENN STATE - OREGON",
+          "datetime": "2027-01-01 21:00:00",
+          "channels": [
+            {
+              "name": "BIG TEN NETWORK",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "BASKETBALL",
+          "time": "22:00",
+          "name": "WASHINGTON WIZARDS - SAN ANTONIO SPURS",
+          "datetime": "2027-01-01 22:00:00",
+          "channels": [
+            {
+              "name": "NBA TV",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "EQUESTRIAN",
+          "time": "17:00",
+          "name": "AMERICA'S DAY AT THE RACES",
+          "datetime": "2027-01-01 17:00:00",
+          "channels": [
+            {
+              "name": "FOX SPORTS 1",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "FIGHTING",
+          "time": "20:45",
+          "name": "AEW DYNAMITE",
+          "datetime": "2027-01-01 20:45:00",
+          "channels": [
+            {
+              "name": "TSN 4",
+              "category": "SPORT | USA & CANADA"
+            },
+            {
+              "name": "TSN 5",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "ICE HOCKEY",
+          "time": "01:00",
+          "name": "CALGARY FLAMES - WINNIPEG JETS",
+          "datetime": "2027-01-01 01:00:00",
+          "channels": [
+            {
+              "name": "TSN 3",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "ICE HOCKEY",
+          "time": "01:00",
+          "name": "MINNESOTA FROST - HAMILTON HAVOC W",
+          "datetime": "2027-01-01 01:00:00",
+          "channels": [
+            {
+              "name": "NESN",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "ICE HOCKEY",
+          "time": "01:05",
+          "name": "SIOUX CITY - FARGO FORCE",
+          "datetime": "2027-01-01 01:05:00",
+          "channels": [
+            {
+              "name": "NBC",
+              "category": "TV | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "ICE HOCKEY",
+          "time": "01:30",
+          "name": "USA U20 - SWEDEN U20",
+          "datetime": "2027-01-01 01:30:00",
+          "channels": [
+            {
+              "name": "TSN 2",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        },
+        {
+          "sport": "ICE HOCKEY",
+          "time": "20:00",
+          "name": "CHICAGO BLACKHAWKS - BOSTON BRUINS",
+          "datetime": "2027-01-01 20:00:00",
+          "channels": [
+            {
+              "name": "NESN",
+              "category": "SPORT | USA & CANADA"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "UHD EVENTS",
       "type": "plain",
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sports Main Event UHD - Live: NBA Basketball - Miami Heat at Dallas Mavericks - Wed 30/12 12:00am",
-        "Sky Sports F1 UHD - PDC World Darts Championship - Day 16 - Wed 30/12 12:30am",
-        "Sky Sports F1 UHD - Live: PDC World Darts Championship - Day 17 - Wed 30/12 12:30pm",
-        "Sky Sports Main Event UHD - The Premier League Show - Episode 185 - Wed 30/12 5:00pm",
-        "Sky Sports UHD 2 - Live: Premier League - Fulham v Arsenal - Wed 30/12 6:00pm",
-        "Sky Sports Main Event UHD - Ref Watch - Thu 31/12 3:00pm"
+        "Sky Sports F1 UHD - PDC World Darts Championship - Day 17 - Thu 31/12 12:30am",
+        "Sky Sports Main Event UHD - Ref Watch - Thu 31/12 3:00pm",
+        "Sky Sports Main Event UHD - Live: NFL Football - Baltimore Ravens at Cincinnati Bengals - Fri 01/01 12:00am",
+        "Sky Sports Main Event UHD - Live Tennis: United Cup 2027 - Group A: Croatia v Kazakhstan - Fri 01/01 5:15am",
+        "Sky Sports UHD 2 - Live: EFL Championship - Millwall v Wolverhampton Wanderers - Fri 01/01 12:00pm",
+        "Sky Sports F1 UHD - Live: PDC World Darts Championship - Quarter-Finals - Fri 01/01 12:30pm",
+        "Sky Sports UHD 2 - Live: EFL League Two - Accrington Stanley v Shrewsbury Town - Fri 01/01 2:45pm",
+        "Sky Sports Main Event UHD - WHOOP Soccer Special - Episode 2 - Fri 01/01 4:30pm",
+        "TNT Ultimate UHD - Live: PREM Rugby - Gloucester v Bristol Bears - Fri 01/01 7:00pm",
+        "Sky Sports UHD 1 - Live: Friday Night Football - Leeds United v Everton - Fri 01/01 7:30pm"
       ],
       "sections": [],
       "events": []
@@ -719,9 +773,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "BBC Events 03 - Winterwatch: Winter Celebrations - 30/12/2026 22:30 - 23:59",
-        "BBC Events 04 - no_brand_title: Google AI Code Stolen in Hack - 30/12/2026 05:58 - 05:57",
-        "BBC Events 05 - no_brand_title: Trump: US Speaking to Cuban Officials on 'Daily and Hourly Basis' - 30/12/2026 06:24 - 06:23"
+        "BBC Events 01 - no_brand_title: BBC Weather Live - 31/12/2026 06:52 - 20:42",
+        "BBC Events 02 - Winterwatch: Winter Celebrations - 31/12/2026 06:00 - 12:00"
       ],
       "sections": [],
       "events": []
@@ -732,22 +785,14 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Euro Basketball League 01 : Riga Zelli  vs Recoletas Salud San Pablo Burgos  - Wed 30/12 05:00pm",
-        "Euro Basketball League 02 : Tofas Bursa vs Slask Wroclaw - Wed 30/12 05:00pm",
-        "Euro Basketball League 03 : U-BT Cluj-Napoca vs Skyliners Frankfurt - Wed 30/12 05:00pm",
-        "Euro Basketball League 04 : Anadolu Efes Istanbul vs FC Barcelona - Wed 30/12 05:30pm",
-        "Euro Basketball League 05 : Cedevita Olimpija Ljubljana vs Aris Thessaloniki - Wed 30/12 05:30pm",
-        "Euro Basketball League 06 : ratiopharm ulm vs Lietkabelis Panevezys - Wed 30/12 06:00pm",
-        "Euro Basketball League 07 : Bosna BH Telecom Sarajevo vs Roma Basketball - Wed 30/12 06:30pm",
-        "Euro Basketball League 08 : FC Bayern Munich vs Besiktas Fuzul Istanbul - Wed 30/12 07:00pm",
-        "Euro Basketball League 09 : Hapoel Midtown Jerusalem vs Le Mans Sarthe Basket - Wed 30/12 07:00pm",
-        "Euro Basketball League 10 : LDLC ASVEL Villeurbanne vs Olympiacos Piraeus - Wed 30/12 07:00pm",
-        "Euro Basketball League 11 : Napoli Basketball vs Neptunas Klaipeda - Wed 30/12 07:00pm",
-        "Euro Basketball League 12 : Virtus Bologna vs Armani Olimpia Milan - Wed 30/12 07:30pm",
-        "Euro Basketball League 13 : Paris Basketball vs Crvena Zvezda Meridianbet Belgrade - Wed 30/12 07:45pm",
         "Euro Basketball League 01 : Adelaide 36ers vs South East Melbourne Phoenix - Sat 02/01 08:30am",
         "Euro Basketball League 02 : Armani Olimpia Milano vs Openjobmetis Varese - Sat 02/01 04:00pm",
-        "Euro Basketball League 03 : AllStar Game - Sat 02/01 05:15pm"
+        "Euro Basketball League 03 : AllStar Game - Sat 02/01 05:15pm",
+        "Euro Basketball League 01 : Napoli Basketball vs Virtus Costa Bologna - Sun 03/01 11:00am",
+        "Euro Basketball League 02 : Beijing vs Sichuan - Sun 03/01 11:35am",
+        "Euro Basketball League 03 : Aris Thessaloniki vs Iraklis - Sun 03/01 03:30pm",
+        "Euro Basketball League 04 : Nancy vs Cosea JL Bourg-en-Bresse - Sun 03/01 04:00pm",
+        "Euro Basketball League 05 : Panathinaikos AKTOR Athens vs Olympiacos Piraeus - Sun 03/01 07:00pm"
       ],
       "sections": [],
       "events": []
@@ -758,18 +803,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 02 - 30/12/2026 - 20:00 UK / 15:00 ET - Football - NCAA Football: Penn State vs. #24 Kentucky",
-        "ESPN Event 03 - 30/12/2026 - 23:30 UK / 18:30 ET - Hockey - NHL: Buffalo Sabres vs. Florida Panthers",
-        "ESPN Event 02 - 31/12/2026 - 00:00 UK / 19:00 ET - Basketball - NBA G League: Capital City Go-Go vs. College Park Skyhawks",
-        "ESPN Event 04 - 31/12/2026 - 00:00 UK / 19:00 ET - Basketball - NBA G League: Windy City Bulls vs. Greensboro Swarm",
-        "ESPN Event 01 - 31/12/2026 - 00:30 UK / 19:30 ET - Hockey - NHL: Edmonton Oilers vs. Boston Bruins",
-        "ESPN Event 05 - 31/12/2026 - 00:30 UK / 19:30 ET - Basketball - NBA G League: Stockton Kings vs. Iowa Wolves",
-        "ESPN Event 06 - 31/12/2026 - 01:00 UK / 20:00 ET - Football - NFL: Green Bay Packers vs. Chicago Bears",
-        "ESPN Event 07 - 31/12/2026 - 01:00 UK / 20:00 ET - Basketball - NBA G League: Salt Lake City Stars vs. Oklahoma City Blue",
-        "ESPN Event 08 - 31/12/2026 - 02:00 UK / 21:00 ET - Hockey - NHL: Seattle Kraken vs. Vancouver Canucks",
-        "ESPN Event 09 - 31/12/2026 - 02:30 UK / 21:30 ET - Hockey - NHL: Toronto Maple Leafs vs. Los Angeles Kings",
-        "ESPN Event 10 - 31/12/2026 - 03:00 UK / 22:00 ET - Basketball - NBA G League: Memphis Hustle vs. Coachella Valley Lakers",
-        "ESPN Event 02 - 31/12/2026 - 04:00 UK / 23:00 ET - Football - NFL: Jacksonville Jaguars vs. Dallas Cowboys",
         "ESPN Event 01 - 31/12/2026 - 05:10 UK / 00:10 ET - Soccer - Australian A-League Women: Central Coast Mariners FC vs. Melbourne City FC",
         "ESPN Event 03 - 31/12/2026 - 07:55 UK / 02:55 ET - Soccer - Australian A-League Men: Central Coast Mariners FC vs. Melbourne City FC",
         "ESPN Event 01 - 31/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: #19 Florida vs. Nebraska",
@@ -835,7 +868,7 @@
     {
       "name": "GAA PLUS",
       "type": "plain",
-      "last_updated": "Last Updated: Wed Dec 30, 2026 12:00am GMT",
+      "last_updated": "Last Updated: Thu Dec 31, 2026 12:00am GMT",
       "status": "ok",
       "fixtures": [
         "GAA Plus 01: AIB All-Ireland Club Football Championship - NEMO RANGERS v SALTHILL-KNOCKNACARRA - Sun 03/01 1:30pm",
@@ -877,12 +910,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Pelicans at Pistons - Thu 31/12 12:00am",
-        "Wizards at Raptors - Thu 31/12 12:30am",
-        "Celtics at Bulls - Thu 31/12 01:00am",
-        "76ers at Suns - Thu 31/12 02:00am",
-        "Knicks at Jazz - Thu 31/12 02:00am",
-        "Rockets at Warriors - Thu 31/12 03:00am",
         "Spurs at Hornets - Thu 31/12 06:00pm",
         "Bucks at Hawks - Thu 31/12 08:00pm",
         "Clippers at Cavaliers - Thu 31/12 08:00pm",
@@ -891,7 +918,13 @@
         "Nets at Kings - Thu 31/12 11:00pm",
         "Lakers at Pelicans - Fri 01/01 01:00am",
         "Heat at Thunder - Fri 01/01 01:00am",
-        "Knicks at Suns - Fri 01/01 02:00am"
+        "Knicks at Suns - Fri 01/01 02:00am",
+        "Spurs at Wizards - Fri 01/01 10:00pm",
+        "Magic at Pistons - Sat 02/01 12:30am",
+        "Clippers at Raptors - Sat 02/01 12:30am",
+        "76ers at Bucks - Sat 02/01 01:00am",
+        "Mavericks at Rockets - Sat 02/01 01:30am",
+        "Celtics at Jazz - Sat 02/01 02:30am"
       ],
       "sections": [],
       "events": []
@@ -911,11 +944,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Washington Capitals at New York Islanders - Wed 30/12 09:00pm",
-        "Buffalo Sabres at Florida Panthers - Thu 31/12 12:00am",
-        "Edmonton Oilers at Boston Bruins - Thu 31/12 12:30am",
-        "Seattle Kraken at Vancouver Canucks - Thu 31/12 02:30am",
-        "Toronto Maple Leafs at Los Angeles Kings - Thu 31/12 03:00am",
         "Carolina Hurricanes at Detroit Red Wings - Thu 31/12 07:00pm",
         "Montreal Canadiens at Tampa Bay Lightning - Thu 31/12 07:00pm",
         "Pittsburgh Penguins at Ottawa Senators - Thu 31/12 07:00pm",
@@ -930,7 +958,12 @@
         "Philadelphia Flyers at San Jose Sharks - Fri 01/01 09:00pm",
         "Minnesota Wild at Pittsburgh Penguins - Fri 01/01 11:00pm",
         "Montreal Canadiens at Florida Panthers - Sat 02/01 06:00pm",
-        "Edmonton Oilers at Detroit Red Wings - Sat 02/01 08:30pm"
+        "Edmonton Oilers at Detroit Red Wings - Sat 02/01 08:30pm",
+        "Buffalo Sabres at Tampa Bay Lightning - Sun 03/01 12:00am",
+        "Calgary Flames at Winnipeg Jets - Sun 03/01 12:00am",
+        "Ottawa Senators at Washington Capitals - Sun 03/01 12:00am",
+        "St. Louis Blues at Minnesota Wild - Sun 03/01 12:00am",
+        "Toronto Maple Leafs at San Jose Sharks - Sun 03/01 12:00am"
       ],
       "sections": [],
       "events": []
@@ -941,10 +974,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "PDC Darts 1 : 2026/27 World Championships | Day 17 - Afternoon Session - 2026/27 World Championships | English - Wed 30/12 12:30pm",
-        "PDC Darts 2 : 2026/27 World Championships | Day 17 - Afternoon Session - 2026/27 World Championships | Italian - Wed 30/12 12:30pm",
-        "PDC Darts 3 : 2026/27 World Championships | Day 17 - Evening Session - 2026/27 World Championships | English - Wed 30/12 7:00pm",
-        "PDC Darts 4 : 2026/27 World Championships | Day 17 - Evening Session - 2026/27 World Championships | Italian - Wed 30/12 7:00pm",
         "PDC Darts 1 : 2026/27 World Championships | Day 18 - Afternoon Session - 2026/27 World Championships | English - Fri 01/01 12:30pm",
         "PDC Darts 2 : 2026/27 World Championships | Day 18 - Afternoon Session - 2026/27 World Championships | French - Fri 01/01 12:30pm",
         "PDC Darts 3 : 2026/27 World Championships | Day 18 - Afternoon Session - 2026/27 World Championships | Italian - Fri 01/01 12:30pm",
@@ -971,7 +1000,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Paramount+ Event 01 - 19:10 - Scottish Professional Football League: Dundee United vs. Celtic",
         "Paramount+ Event 01 - 11:50 - English Football League: Millwall vs. Wolves",
         "Paramount+ Event 02 - 14:00 - English Football League: Middlesbrough vs. Preston North End",
         "Paramount+ Event 03 - 14:00 - English Football League: Sheffield Wednesday vs. Huddersfield Town",
@@ -980,7 +1008,15 @@
         "Paramount+ Event 07 - 14:00 - English Football League: Accrington Stanley vs. Shrewsbury Town",
         "Paramount+ Event 08 - 14:00 - English Football League: Birmingham City vs. Portsmouth",
         "Paramount+ Event 09 - 14:00 - English Football League: Bristol City vs. West Ham United",
-        "Paramount+ Event 10 - 16:30 - English Football League: Burnley vs. Sheffield United"
+        "Paramount+ Event 10 - 16:30 - English Football League: Burnley vs. Sheffield United",
+        "Paramount+ Event 01 - 10:50 - Serie A: Cagliari vs. Genoa",
+        "Paramount+ Event 02 - 11:55 - Scottish Professional Football League: Dundee vs. Dundee United",
+        "Paramount+ Event 03 - 13:20 - Serie A: Fiorentina vs. Lazio",
+        "Paramount+ Event 04 - 13:20 - Serie A: Torino vs. Venezia",
+        "Paramount+ Event 05 - 14:20 - English Football League: Northampton Town vs. Bristol Rovers",
+        "Paramount+ Event 06 - 14:20 - English Football League: Plymouth Argyle vs. Luton Town",
+        "Paramount+ Event 07 - 15:30 - Serie A: Roma vs. Frosinone",
+        "Paramount+ Event 08 - 18:30 - Serie A: Monza vs. Milan"
       ],
       "sections": [],
       "events": []
@@ -991,14 +1027,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Peacock 1 : Fulham v. Arsenal (Premier League) - Wed 30/12 7:20pm",
-        "Peacock 2 : Man United v. Sunderland (Premier League) - Wed 30/12 7:20pm",
-        "Peacock 3 : Crystal Palace v. Bournemouth (Premier League) - Wed 30/12 7:20pm",
-        "Peacock 4 : Coventry City v. Brentford (Premier League) - Wed 30/12 7:20pm",
-        "Peacock 5 : Newcastle v. Nott'm Forest (Premier League) - Wed 30/12 7:20pm",
-        "Peacock 6 : Goal Rush: Matchweek 18 (Premier League) - Wed 30/12 7:20pm",
-        "Peacock 7 : Performance View: MU v. SUN (Premier League) - Wed 30/12 7:20pm",
-        "Peacock 8 : Ipswich Town v. Chelsea (Premier League) - Wed 30/12 8:05pm",
         "Peacock 1 : Marquette vs. Creighton (Basketball) - Thu 31/12 9:30pm",
         "Peacock 1 : Stonehill vs. Notre Dame (Hockey) - Fri 01/01 11:00pm",
         "Peacock 1 : Men's GS: Kranjska Gora Run 1 (Alpine Skiing) - Sat 02/01 9:00am",
@@ -1014,7 +1042,14 @@
         "Peacock 1 : USC vs. Indiana (Basketball) - Sat 02/01 7:00pm",
         "Peacock 2 : Commanders vs. Jaguars (NFL) - Sat 02/01 8:30pm",
         "Peacock 3 : Stonehill vs. Notre Dame (Hockey) - Sat 02/01 9:00pm",
-        "Peacock 1 : Chiefs vs. Chargers (NFL) - Sun 03/01 1:00am"
+        "Peacock 1 : Chiefs vs. Chargers (NFL) - Sun 03/01 1:00am",
+        "Peacock 1 : M Slalom: Kranjska Gora Run 1 (Alpine Skiing) - Sun 03/01 9:00am",
+        "Peacock 1 : M Slalom: Kranjska Gora Run 2 (Alpine Skiing) - Sun 03/01 12:00pm",
+        "Peacock 1 : Villanova vs. Georgetown (Basketball) - Sun 03/01 5:00pm",
+        "Peacock 1 : UConn vs. Creighton (Basketball) - Sun 03/01 7:00pm",
+        "Peacock 1 : UConn vs. DePaul (Basketball) - Sun 03/01 9:00pm",
+        "Peacock 1 : Broncos vs. Patriots (NFL) - Mon 04/01 12:00am",
+        "Peacock 2 : Sunday Night Football Final (NFL) - Mon 04/01 4:30am"
       ],
       "sections": [],
       "events": []
@@ -1034,10 +1069,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sport 3 - LIVE: ALW: Mariners v Melbourne City - 05:10 31/12/2026",
-        "Sky Sport 2 - LIVE: ALM: Mariners v Melbourne City - 07:30 31/12/2026",
-        "Sky Sport 1 - LIVE: BBL: Strikers v Stars - 08:00 31/12/2026",
-        "Sky Sport 1 UHD - LIVE: BBL: Strikers v Stars - 08:00 31/12/2026",
         "Sky Sport 1 - LIVE: ALM: Auckland FC v Adelaide Utd - 03:45 01/01/2027",
         "Sky Sport 1 UHD - LIVE: ALM: Auckland FC v Adelaide Utd - 03:45 01/01/2027",
         "Sky Sport 2 - LIVE: BBL: Renegades v Sixers - 04:30 01/01/2027",
@@ -1071,18 +1102,21 @@
         "Sky Sport 1 UHD - LIVE: TGL: The Bay v New York - 18:00 03/01/2027",
         "Sky Sport 4 - LIVE: World Darts Championship: Final - 19:30 03/01/2027",
         "Sky Sport 5 - LIVE: Bowls NZ National Champs D3 - 22:30 03/01/2027",
-        "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 4th Test D1 - 22:30 03/01/2027",
-        "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 4th Test D1 - 22:30 03/01/2027",
+        "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 4th T D1 P1 - 22:30 03/01/2027",
+        "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 4th T D1 P1 - 22:30 03/01/2027",
         "Sky Sport 6 - LIVE: WNCL: Queensland V ACT - 23:25 03/01/2027",
         "Sky Sport 1 - LIVE: BBL: Stars v Renegades - 07:00 04/01/2027",
         "Sky Sport 1 UHD - LIVE: BBL: Stars v Renegades - 07:00 04/01/2027",
         "Sky Sport 1 - LIVE: BBL: Scorchers v Heat - 10:15 04/01/2027",
         "Sky Sport 1 UHD - LIVE: BBL: Scorchers v Heat - 10:15 04/01/2027",
         "Sky Sport Select - LIVE: Bowls NZ National Champs D4 - 19:30 04/01/2027",
-        "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 4th Test D2 - 22:30 04/01/2027",
-        "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 4th Test D2 - 22:30 04/01/2027",
+        "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 4th T D2 P1 - 22:30 04/01/2027",
+        "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 4th T D2 P1 - 22:30 04/01/2027",
         "Sky Sport 1 - LIVE: BBL: Hurricanes v Thunder - 07:30 05/01/2027",
-        "Sky Sport 1 UHD - LIVE: BBL: Hurricanes v Thunder - 07:30 05/01/2027"
+        "Sky Sport 1 UHD - LIVE: BBL: Hurricanes v Thunder - 07:30 05/01/2027",
+        "Sky Sport 1 - LIVE: Australia v BLACKCAPS: 4th T D3 P1 - 22:30 05/01/2027",
+        "Sky Sport 1 UHD - LIVE: Australia v BLACKCAPS: 4th T D3 P1 - 22:30 05/01/2027",
+        "Sky Sport 9 - LIVE: WNCL: Queensland V ACT - 23:25 05/01/2027"
       ],
       "sections": [],
       "events": []
@@ -1093,10 +1127,9 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sky Sports+ 5 | Ipswich vs Chelsea",
-        "Sky Sports+ 7 | Aston Villa vs Liverpool",
         "Brisbane Heat  vs  Hobart Hurricanes",
         "West Brom vs Stoke",
+        "Leeds vs Everton",
         "Fleetwood Town vs Sheffield Wednesday",
         "Barnsley vs Notts County",
         "Birmingham vs Portsmouth",
@@ -1111,16 +1144,20 @@
         "Middlesbrough vs Preston",
         "Newport vs Barnet",
         "Norwich vs Lincoln",
-        "Southampton vs Cardiff",
+        "Port Vale vs Fleetwood",
         "Reading vs Mk Dons",
+        "Rochdale vs Chesterfield",
         "Sheffield Wednesday vs Huddersfield",
+        "Southampton vs Cardiff",
+        "Swansea vs Charlton",
+        "Swindon vs Crawley",
+        "Walsall vs Cheltenham",
+        "Watford vs Qpr",
         "Wigan vs Bradford",
         "Wimbledon vs Peterborough",
+        "Wrexham vs Bolton",
         "Wycombe vs Leicester",
-        "Port Vale vs Fleetwood",
-        "Rochdale vs Chesterfield",
-        "Swindon vs Crawley",
-        "Walsall vs Cheltenham"
+        "York vs Salford"
       ],
       "sections": [],
       "events": []
@@ -1131,14 +1168,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 04 : Washington @ New York Islanders - Wed 30/12 9:00pm",
-        "Sportsnet 02 : The FAN Pregame: Dec. 30 - Wed 30/12 11:00pm",
-        "Sportsnet 03 : Buffalo @ Florida - Thu 31/12 12:00am",
-        "Sportsnet 05 : New Orleans @ Detroit - Thu 31/12 12:00am",
-        "Sportsnet 01 : New York @ Utah - Thu 31/12 2:00am",
-        "Sportsnet 06 : Seattle @ Vancouver - Thu 31/12 2:30am",
-        "Sportsnet 02 : Houston @ Golden State - Thu 31/12 3:00am",
-        "Sportsnet 07 : Toronto @ Los Angeles - Thu 31/12 3:00am",
         "Sportsnet 01 : Sportsnet Central: Dec. 30 - Thu 31/12 10:00am",
         "Sportsnet 01 : The Raptors Show: Dec. 31 - Thu 31/12 4:00pm",
         "Sportsnet 02 : The FAN Hockey Show: Dec. 31 - Thu 31/12 5:00pm",
@@ -1154,7 +1183,16 @@
         "Sportsnet 11 : Real Kyper & Bourne: Dec. 31 - Thu 31/12 9:00pm",
         "Sportsnet 02 : New York @ Seattle - Thu 31/12 10:00pm",
         "Sportsnet 13 : American Sign Language - NHL Winter Classic: Colorado @ Utah - Thu 31/12 11:00pm",
-        "Sportsnet 12 : NHL Winter Classic: Colorado @ Utah - Thu 31/12 11:00pm"
+        "Sportsnet 12 : NHL Winter Classic: Colorado @ Utah - Thu 31/12 11:00pm",
+        "Sportsnet 14 : The FAN Pregame: Dec. 31 - Thu 31/12 11:00pm",
+        "Sportsnet 04 : Hamilton @ Minnesota - Fri 01/01 1:00am",
+        "Sportsnet 03 : Los Angeles Lakers @ New Orleans - Fri 01/01 1:00am",
+        "Sportsnet 16 : Miami @ Oklahoma City - Fri 01/01 1:00am",
+        "Sportsnet 15 : TNA iMPACT! - Fri 01/01 1:00am",
+        "Sportsnet 17 : Winnipeg @ Calgary - Fri 01/01 1:00am",
+        "Sportsnet 05 : New York Rangers @ Dallas - Fri 01/01 2:00am",
+        "Sportsnet 01 : Sportsnet Central: Dec. 31 - Fri 01/01 10:00am",
+        "Sportsnet 01 : Florida @ Nashville - Fri 01/01 7:00pm"
       ],
       "sections": [],
       "events": []
@@ -1165,7 +1203,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Stan 09 : Morning Show: Day 6 • Sydney Hobart 2026 - Wed 30/12 11:01pm",
         "Stan 01 : Day 1 Channel - United Cup 2027 - Fri 01/01 1:31am",
         "Stan 02 : Prizmic v Shevchenko - Group A United Cup 2027 - Fri 01/01 1:51am",
         "Stan 03 : Vekic v Putintseva - Group A United Cup 2027 - Fri 01/01 3:31am",
@@ -1221,7 +1258,11 @@
         "Stan 04 : 4K • Chelsea v Newcastle United - Premier League Matchweek 19 2026/2027 - Sun 03/01 1:51pm",
         "Stan 02 : Men's Elite: Zonhoven - UCI Cyclo-cross World Cup 2026/27 - Sun 03/01 2:01pm",
         "Stan 05 : Northampton v Sale - PREM Rugby Round 9 2026/27 - Sun 03/01 2:56pm",
-        "Stan 06 : Manchester City v Tottenham Hotspur - Premier League Matchweek 19 2026/2027 - Sun 03/01 4:21pm"
+        "Stan 01 : 4K • Manchester City v Tottenham Hotspur - Premier League Matchweek 19 2026/2027 - Sun 03/01 4:21pm",
+        "Stan 06 : Manchester City v Tottenham Hotspur - Premier League Matchweek 19 2026/2027 - Sun 03/01 4:21pm",
+        "Stan 07 : PL Weekend Wrap: Matchweek 19 - Jan 4 - Sun 03/01 7:01pm",
+        "Stan 01 : Day 4 Channel - United Cup 2027 - Sun 03/01 11:01pm",
+        "Stan 02 : Lehecka v Marozsan - Group B United Cup 2027 - Sun 03/01 11:21pm"
       ],
       "sections": [],
       "events": []
@@ -1241,10 +1282,17 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "TSN 01 : NCAA Men's Basketball: Duke vs. Georgia Tech - Thu 31/12 12:30am",
-        "TSN 02 : NBA on TSN: Knicks vs. Jazz - Thu 31/12 2:00am",
-        "TSN 03 : NCAA Men's Basketball: East Carolina vs. Memphis - Thu 31/12 2:30am",
-        "TSN 04 : 2027 Pro Bowl Selection Show - Thu 31/12 3:00am"
+        "TSN 01 : 2026 Spengler Cup: Final - USA vs. Frolunda HC - Thu 31/12 11:00am",
+        "TSN 02 : NCAA Football: ReliaQuest Bowl - Florida vs. Nebraska - Thu 31/12 5:00pm",
+        "TSN 01 : Rich Eisen Show - Thu 31/12 5:00pm",
+        "TSN 03 : NCAA Football: Las Vegas Bowl - USC vs. Ole Miss - Thu 31/12 8:45pm",
+        "TSN 01 : NCAA Men's Basketball: Western Kentucky vs. Kennesaw State - Thu 31/12 11:00pm",
+        "TSN 02 : NCAA Women's Basketball: Alabama vs. South Carolina - Fri 01/01 12:00am",
+        "TSN 04 : NCAA Football: Texas Bowl - Baylor vs. Missouri - Fri 01/01 12:30am",
+        "TSN 05 : NCAA Women's Basketball: Oklahoma vs. Ole Miss - Fri 01/01 1:00am",
+        "TSN 06 : 2027 United Cup Tennis: Day #1 - Fri 01/01 1:30am",
+        "TSN 07 : 2027 United Cup Tennis: Day #1 (Perth) - Fri 01/01 1:50am",
+        "TSN 08 : NCAA Women's Basketball: Arkansas vs. Vanderbilt - Fri 01/01 2:00am"
       ],
       "sections": [],
       "events": []
@@ -1254,10 +1302,7 @@
       "type": "plain",
       "last_updated": "",
       "status": "ok",
-      "fixtures": [
-        "CFFC BJJ 19 - Wed 30/12 2:00am",
-        "APFC: IFL 6 MUMBAI VS CHENNAI - Wed 30/12 3:00pm"
-      ],
+      "fixtures": [],
       "sections": [],
       "events": []
     }
