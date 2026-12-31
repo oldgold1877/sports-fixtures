@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-31T08:15:48.175719+00:00",
+  "scraped_at": "2026-12-31T12:01:05.015146+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -7,41 +7,7 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [],
-      "sections": [
-        {
-          "section": "Sports Scene",
-          "entries": [
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 12 - 19:30-21:30 - EPL: Newcastle United vs Nottingham Forest 1080p (TEST STREAM)"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 13 - 19:30-21:30 - EPL: Coventry City vs Brentford 1080p (TEST STREAM)"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 14 - 19:30-21:30 - EPL: Crystal Palace vs AFC Bournemouth 1080p (TEST STREAM)"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 15 - 19:30-21:30 - EPL: Manchester United vs Sunderland 1080p (TEST STREAM)"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 02 - 19:45-21:45 - SPL: Dundee Utd vs Celtic 1080p"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 04 - 19:45-21:45 - SPL: Dundee Utd vs Celtic 720p [Celtic TV] - USE THIS IF YOU HAVE ISSUES"
-            },
-            {
-              "type": "fixture",
-              "text": "SPORTS SCENE 16 - 19:45-21:45 - SPL: Rangers vs Dundee 720p [Rangers TV] - USE THIS IF YOU HAVE ISSUES"
-            }
-          ]
-        }
-      ],
+      "sections": [],
       "events": []
     },
     {
@@ -774,7 +740,8 @@
       "status": "ok",
       "fixtures": [
         "BBC Events 01 - no_brand_title: BBC Weather Live - 31/12/2026 06:52 - 20:42",
-        "BBC Events 02 - Winterwatch: Winter Celebrations - 31/12/2026 06:00 - 12:00"
+        "BBC Events 03 - no_brand_title: At Least 28 Killed in Avalanche in Indian Kashmir - 31/12/2026 10:03 - 09:36",
+        "BBC Events 04 - no_brand_title: Celebrations From Around The World as 2027 Begins - 31/12/2026 10:09 - 05:00"
       ],
       "sections": [],
       "events": []
@@ -803,8 +770,7 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 31/12/2026 - 05:10 UK / 00:10 ET - Soccer - Australian A-League Women: Central Coast Mariners FC vs. Melbourne City FC",
-        "ESPN Event 03 - 31/12/2026 - 07:55 UK / 02:55 ET - Soccer - Australian A-League Men: Central Coast Mariners FC vs. Melbourne City FC",
+        "ESPN Event 02 - 31/12/2026 - 11:04 UK / 06:04 ET - Hockey - Spengler Cup: U.S. Collegiate Selects vs. Frolunda HC (Championship)",
         "ESPN Event 01 - 31/12/2026 - 17:00 UK / 12:00 ET - Football - NCAA Football: #19 Florida vs. Nebraska",
         "ESPN Event 02 - 31/12/2026 - 18:00 UK / 13:00 ET - Football - NCAA Football: #13 Wake Forest vs. SMU",
         "ESPN Event 03 - 31/12/2026 - 18:30 UK / 13:30 ET - Hockey - NHL: Montreal Canadiens vs. Tampa Bay Lightning",
@@ -840,7 +806,6 @@
         "ESPN Event 13 - 01/01/2027 - 21:10 UK / 16:10 ET - Football - NCAA Football: Field Pass with the Pat McAfee Show - #8 BYU vs. #1 Georgia",
         "ESPN Event 14 - 01/01/2027 - 22:00 UK / 17:00 ET - Football - NFL: Buffalo Bills vs. Los Angeles Rams",
         "ESPN Event 01 - 01/01/2027 - 23:00 UK / 18:00 ET - Football - NFL: Chicago Bears vs. Detroit Lions",
-        "ESPN Event 02 - 02/01/2027 - 00:00 UK / 19:00 ET - Football - NFL: Philadelphia Eagles vs. Dallas Cowboys",
         "ESPN Event 03 - 02/01/2027 - 01:00 UK / 20:00 ET - Football - NFL: Buffalo Bills vs. Denver Broncos",
         "ESPN Event 04 - 02/01/2027 - 01:00 UK / 20:00 ET - Football - NCAA Football: Wake Forest Radio - #5 Texas vs #4 Wake Forest",
         "ESPN Event 05 - 02/01/2027 - 01:00 UK / 20:00 ET - Football - NCAA Football: Texas Radio - #5 Texas vs. #4 Wake Forest",
@@ -848,7 +813,40 @@
         "ESPN Event 07 - 02/01/2027 - 01:10 UK / 20:10 ET - Football - NCAA Football: #5 Texas vs. #4 Wake Forest (Quarterfinal #4)",
         "ESPN Event 08 - 02/01/2027 - 01:10 UK / 20:10 ET - Football - NCAA Football: SkyCast+: #5 Texas vs. #4 Wake Forest",
         "ESPN Event 09 - 02/01/2027 - 01:10 UK / 20:10 ET - Football - NCAA Football: Command Center - #5 Texas vs. #4 Wake Forest",
-        "ESPN Event 10 - 02/01/2027 - 01:10 UK / 20:10 ET - Football - NCAA Football: Texas Radio - #5 Texas vs. #4 Wake Forest"
+        "ESPN Event 10 - 02/01/2027 - 01:10 UK / 20:10 ET - Football - NCAA Football: Texas Radio - #5 Texas vs. #4 Wake Forest",
+        "ESPN Event 02 - 02/01/2027 - 02:00 UK / 21:00 ET - Football - NFL: Buffalo Bills vs. Green Bay Packers",
+        "ESPN Event 01 - 02/01/2027 - 03:00 UK / 22:00 ET - Football - NFL: Buffalo Bills vs. Los Angeles Rams",
+        "ESPN Event 11 - 02/01/2027 - 03:55 UK / 22:55 ET - Soccer - Australian A-League Men: Wellington Phoenix vs. Newcastle Jets",
+        "ESPN Event 12 - 02/01/2027 - 04:00 UK / 23:00 ET - Football - NFL: Chicago Bears vs. Detroit Lions",
+        "ESPN Event 03 - 02/01/2027 - 05:00 UK / 00:00 ET - Football - NFL: Philadelphia Eagles vs. Dallas Cowboys",
+        "ESPN Event 04 - 02/01/2027 - 05:45 UK / 00:45 ET - Soccer - Australian A-League Women: Sydney FC vs. Brisbane Roar FC",
+        "ESPN Event 05 - 02/01/2027 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Women: Canberra United vs. Melbourne Victory",
+        "ESPN Event 02 - 02/01/2027 - 06:00 UK / 01:00 ET - Football - NFL: Buffalo Bills vs. Denver Broncos",
+        "ESPN Event 06 - 02/01/2027 - 06:55 UK / 01:55 ET - Soccer - Australian A-League Women: Western Sydney Wanderers FC vs. Adelaide United",
+        "ESPN Event 01 - 02/01/2027 - 07:00 UK / 02:00 ET - Football - NFL: Buffalo Bills vs. Green Bay Packers",
+        "ESPN Event 07 - 02/01/2027 - 08:00 UK / 03:00 ET - Football - NFL: Buffalo Bills vs. Los Angeles Rams",
+        "ESPN Event 08 - 02/01/2027 - 08:35 UK / 03:35 ET - Soccer - Australian A-League Men: Sydney FC vs. Brisbane Roar FC",
+        "ESPN Event 03 - 02/01/2027 - 09:00 UK / 04:00 ET - Football - NFL: Chicago Bears vs. Detroit Lions",
+        "ESPN Event 02 - 02/01/2027 - 10:00 UK / 05:00 ET - Football - NFL: Philadelphia Eagles vs. Dallas Cowboys",
+        "ESPN Event 01 - 02/01/2027 - 11:00 UK / 06:00 ET - Football - NFL: Buffalo Bills vs. Denver Broncos",
+        "ESPN Event 04 - 02/01/2027 - 12:00 UK / 07:00 ET - Football - NFL: Buffalo Bills vs. Green Bay Packers",
+        "ESPN Event 05 - 02/01/2027 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA: Rayo Vallecano vs. Atletico de Madrid (Matchday #18)",
+        "ESPN Event 06 - 02/01/2027 - 12:55 UK / 07:55 ET - Soccer - Spanish LALIGA: En Español-Rayo Vallecano vs. Atlético de Madrid (Fecha #18)",
+        "ESPN Event 03 - 02/01/2027 - 13:00 UK / 08:00 ET - Football - NFL: Buffalo Bills vs. Los Angeles Rams",
+        "ESPN Event 02 - 02/01/2027 - 14:00 UK / 09:00 ET - Football - NFL: Chicago Bears vs. Detroit Lions",
+        "ESPN Event 01 - 02/01/2027 - 15:00 UK / 10:00 ET - Soccer - Spanish LALIGA: En Español-Levante UD vs. Valencia CF (Fecha #18)",
+        "ESPN Event 07 - 02/01/2027 - 15:05 UK / 10:05 ET - Soccer - Spanish LALIGA: Levante UD vs. Valencia CF (Matchday #18)",
+        "ESPN Event 08 - 02/01/2027 - 15:05 UK / 10:05 ET - Soccer - Spanish LALIGA 2: Girona FC vs. CE Sabadell FC",
+        "ESPN Event 09 - 02/01/2027 - 15:05 UK / 10:05 ET - Soccer - Spanish LALIGA 2: En Español-Girona FC vs. CE Sabadell FC",
+        "ESPN Event 03 - 02/01/2027 - 17:00 UK / 12:00 ET - Football - NCAA Football: #14 Oklahoma vs. #25 Wisconsin",
+        "ESPN Event 04 - 02/01/2027 - 17:00 UK / 12:00 ET - Football - NFL: Chicago Bears vs. Detroit Lions",
+        "ESPN Event 05 - 02/01/2027 - 17:15 UK / 12:15 ET - Soccer - Spanish LALIGA: En Español-Real Sociedad vs. Osasuna",
+        "ESPN Event 06 - 02/01/2027 - 17:20 UK / 12:20 ET - Soccer - Spanish LALIGA: Real Sociedad vs. CA Osasuna (Matchday #18)",
+        "ESPN Event 10 - 02/01/2027 - 17:30 UK / 12:30 ET - Hockey - NHL: Montreal Canadiens vs. Florida Panthers",
+        "ESPN Event 01 - 02/01/2027 - 19:30 UK / 14:30 ET - Soccer - Spanish LALIGA: RCD Espanyol vs. FC Barcelona (Matchday #18)",
+        "ESPN Event 02 - 02/01/2027 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: Granada vs. Almería",
+        "ESPN Event 07 - 02/01/2027 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: En Español-Granada vs. Almería",
+        "ESPN Event 08 - 02/01/2027 - 20:00 UK / 15:00 ET - Hockey - NHL: Edmonton Oilers vs. Detroit Red Wings"
       ],
       "sections": [],
       "events": []
@@ -1168,7 +1166,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 01 : Sportsnet Central: Dec. 30 - Thu 31/12 10:00am",
         "Sportsnet 01 : The Raptors Show: Dec. 31 - Thu 31/12 4:00pm",
         "Sportsnet 02 : The FAN Hockey Show: Dec. 31 - Thu 31/12 5:00pm",
         "Sportsnet 03 : San Antonio @ Charlotte - Thu 31/12 6:00pm",
