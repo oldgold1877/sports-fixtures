@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2027-01-01T08:15:22.705121+00:00",
+  "scraped_at": "2027-01-01T12:00:36.453762+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -47,7 +47,8 @@
         "EVENT 01 - 02-Jan 05:20PM-07:30PM - Bournemouth v Aston Villa (MW19) (030127) [SG]",
         "EVENT 03 - 02-Jan 05:25PM-07:40PM - LaLiga 2026/27: Real Sociedad vs Osasuna [SG]",
         "EVENT 01 - 02-Jan 07:52PM-10:00PM - LaLiga 2 2026/27: Granada vs Almeria [SG]",
-        "EVENT 03 - 02-Jan 07:55PM-10:00PM - LaLiga 2026/27: Espanyol vs Barcelona [SG]"
+        "EVENT 03 - 02-Jan 07:55PM-10:00PM - LaLiga 2026/27: Espanyol vs Barcelona [SG]",
+        "EVENT 01 - 03-Jan 09:00AM-11:00AM - East Asia Super League 2026/27 Taoyuan Pauian Pilots vs HK Eastern [SG]"
       ],
       "sections": [],
       "events": []
@@ -905,22 +906,6 @@
         {
           "sport": "ICE HOCKEY",
           "time": "18:00",
-          "name": "FINLAND U20 - SWITZERLAND U20",
-          "datetime": "2027-01-02 18:00:00",
-          "channels": [
-            {
-              "name": "TSN 1",
-              "category": "SPORT | USA & CANADA"
-            },
-            {
-              "name": "TSN 5",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "ICE HOCKEY",
-          "time": "18:00",
           "name": "FLORIDA PANTHERS - MONTREAL CANADIENS",
           "datetime": "2027-01-02 18:00:00",
           "channels": [
@@ -950,22 +935,6 @@
           "channels": [
             {
               "name": "NESN",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "ICE HOCKEY",
-          "time": "20:30",
-          "name": "CZECH REPUBLIC U20 - SWEDEN U20",
-          "datetime": "2027-01-02 20:30:00",
-          "channels": [
-            {
-              "name": "TSN 4",
-              "category": "SPORT | USA & CANADA"
-            },
-            {
-              "name": "TSN 5",
               "category": "SPORT | USA & CANADA"
             }
           ]
@@ -1029,9 +998,7 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "BBC Events 01 - Winterwatch: Winter Celebrations - 01/01/2027 06:00 - 12:00",
         "BBC Events 02 - no_brand_title: Cuba Calls for Dialogue with US - 01/01/2027 06:06 - 03:38",
-        "BBC Events 03 - no_brand_title: At Least 28 Killed in Avalanche in Indian Kashmir - 31/12/2026 10:03 - 09:36",
         "BBC Events 04 - no_brand_title: Archbishop of Canterbury's New Year Message - 01/01/2027 06:34 - 03:29",
         "BBC Events 05 - no_brand_title: BBC Weather Live - 01/01/2027 06:56 - 23:47"
       ],
@@ -1064,9 +1031,7 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 01/01/2027 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Women: Newcastle Jets vs. Wellington Phoenix",
-        "ESPN Event 02 - 01/01/2027 - 07:55 UK / 02:55 ET - Soccer - Australian A-League Men: Western Sydney Wanderers FC vs. Macarthur FC",
-        "ESPN Event 01 - 01/01/2027 - 10:00 UK / 05:00 ET - Football - NFL: NFL Football: Prime Vision 2026 Week 17 Baltimore Ravens vs. Cincinnati Bengals",
+        "ESPN Event 02 - 01/01/2027 - 10:00 UK / 05:00 ET - Football - NFL: NFL Football: Prime Vision 2026 Week 17 Baltimore Ravens vs. Cincinnati Bengals",
         "ESPN Event 01 - 01/01/2027 - 18:30 UK / 13:30 ET - Hockey - NHL: Florida Panthers vs. Nashville Predators",
         "ESPN Event 02 - 01/01/2027 - 19:00 UK / 14:00 ET - Football - NFL: Philadelphia Eagles vs. Dallas Cowboys",
         "ESPN Event 03 - 01/01/2027 - 19:30 UK / 14:30 ET - Hockey - NHL: Boston Bruins vs. Chicago Blackhawks",
@@ -1082,7 +1047,6 @@
         "ESPN Event 13 - 01/01/2027 - 21:10 UK / 16:10 ET - Football - NCAA Football: Field Pass with the Pat McAfee Show - #8 BYU vs. #1 Georgia",
         "ESPN Event 14 - 01/01/2027 - 22:00 UK / 17:00 ET - Football - NFL: Buffalo Bills vs. Los Angeles Rams",
         "ESPN Event 01 - 01/01/2027 - 23:00 UK / 18:00 ET - Football - NFL: Chicago Bears vs. Detroit Lions",
-        "ESPN Event 03 - 02/01/2027 - 01:00 UK / 20:00 ET - Football - NFL: Buffalo Bills vs. Denver Broncos",
         "ESPN Event 04 - 02/01/2027 - 01:00 UK / 20:00 ET - Football - NCAA Football: Wake Forest Radio - #5 Texas vs #4 Wake Forest",
         "ESPN Event 05 - 02/01/2027 - 01:00 UK / 20:00 ET - Football - NCAA Football: Texas Radio - #5 Texas vs. #4 Wake Forest",
         "ESPN Event 06 - 02/01/2027 - 01:10 UK / 20:10 ET - Football - NCAA Football: SkyCast w/Wake Forest Hometown Radio - #5 Texas vs. #4 Wake Forest",
@@ -1090,26 +1054,13 @@
         "ESPN Event 08 - 02/01/2027 - 01:10 UK / 20:10 ET - Football - NCAA Football: SkyCast+: #5 Texas vs. #4 Wake Forest",
         "ESPN Event 09 - 02/01/2027 - 01:10 UK / 20:10 ET - Football - NCAA Football: Command Center - #5 Texas vs. #4 Wake Forest",
         "ESPN Event 10 - 02/01/2027 - 01:10 UK / 20:10 ET - Football - NCAA Football: Texas Radio - #5 Texas vs. #4 Wake Forest",
-        "ESPN Event 02 - 02/01/2027 - 02:00 UK / 21:00 ET - Football - NFL: Buffalo Bills vs. Green Bay Packers",
-        "ESPN Event 01 - 02/01/2027 - 03:00 UK / 22:00 ET - Football - NFL: Buffalo Bills vs. Los Angeles Rams",
         "ESPN Event 11 - 02/01/2027 - 03:55 UK / 22:55 ET - Soccer - Australian A-League Men: Wellington Phoenix vs. Newcastle Jets",
-        "ESPN Event 12 - 02/01/2027 - 04:00 UK / 23:00 ET - Football - NFL: Chicago Bears vs. Detroit Lions",
-        "ESPN Event 03 - 02/01/2027 - 05:00 UK / 00:00 ET - Football - NFL: Philadelphia Eagles vs. Dallas Cowboys",
         "ESPN Event 04 - 02/01/2027 - 05:45 UK / 00:45 ET - Soccer - Australian A-League Women: Sydney FC vs. Brisbane Roar FC",
         "ESPN Event 05 - 02/01/2027 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Women: Canberra United vs. Melbourne Victory",
-        "ESPN Event 02 - 02/01/2027 - 06:00 UK / 01:00 ET - Football - NFL: Buffalo Bills vs. Denver Broncos",
         "ESPN Event 06 - 02/01/2027 - 06:55 UK / 01:55 ET - Soccer - Australian A-League Women: Western Sydney Wanderers FC vs. Adelaide United",
-        "ESPN Event 01 - 02/01/2027 - 07:00 UK / 02:00 ET - Football - NFL: Buffalo Bills vs. Green Bay Packers",
-        "ESPN Event 07 - 02/01/2027 - 08:00 UK / 03:00 ET - Football - NFL: Buffalo Bills vs. Los Angeles Rams",
         "ESPN Event 08 - 02/01/2027 - 08:35 UK / 03:35 ET - Soccer - Australian A-League Men: Sydney FC vs. Brisbane Roar FC",
-        "ESPN Event 03 - 02/01/2027 - 09:00 UK / 04:00 ET - Football - NFL: Chicago Bears vs. Detroit Lions",
-        "ESPN Event 02 - 02/01/2027 - 10:00 UK / 05:00 ET - Football - NFL: Philadelphia Eagles vs. Dallas Cowboys",
-        "ESPN Event 01 - 02/01/2027 - 11:00 UK / 06:00 ET - Football - NFL: Buffalo Bills vs. Denver Broncos",
-        "ESPN Event 04 - 02/01/2027 - 12:00 UK / 07:00 ET - Football - NFL: Buffalo Bills vs. Green Bay Packers",
         "ESPN Event 05 - 02/01/2027 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA: Rayo Vallecano vs. Atletico de Madrid (Matchday #18)",
         "ESPN Event 06 - 02/01/2027 - 12:55 UK / 07:55 ET - Soccer - Spanish LALIGA: En Español-Rayo Vallecano vs. Atlético de Madrid (Fecha #18)",
-        "ESPN Event 03 - 02/01/2027 - 13:00 UK / 08:00 ET - Football - NFL: Buffalo Bills vs. Los Angeles Rams",
-        "ESPN Event 02 - 02/01/2027 - 14:00 UK / 09:00 ET - Football - NFL: Chicago Bears vs. Detroit Lions",
         "ESPN Event 01 - 02/01/2027 - 15:00 UK / 10:00 ET - Soccer - Spanish LALIGA: En Español-Levante UD vs. Valencia CF (Fecha #18)",
         "ESPN Event 07 - 02/01/2027 - 15:05 UK / 10:05 ET - Soccer - Spanish LALIGA: Levante UD vs. Valencia CF (Matchday #18)",
         "ESPN Event 08 - 02/01/2027 - 15:05 UK / 10:05 ET - Soccer - Spanish LALIGA 2: Girona FC vs. CE Sabadell FC",
@@ -1122,7 +1073,28 @@
         "ESPN Event 01 - 02/01/2027 - 19:30 UK / 14:30 ET - Soccer - Spanish LALIGA: RCD Espanyol vs. FC Barcelona (Matchday #18)",
         "ESPN Event 02 - 02/01/2027 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: Granada vs. Almería",
         "ESPN Event 07 - 02/01/2027 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: En Español-Granada vs. Almería",
-        "ESPN Event 08 - 02/01/2027 - 20:00 UK / 15:00 ET - Hockey - NHL: Edmonton Oilers vs. Detroit Red Wings"
+        "ESPN Event 08 - 02/01/2027 - 20:00 UK / 15:00 ET - Hockey - NHL: Edmonton Oilers vs. Detroit Red Wings",
+        "ESPN Event 09 - 02/01/2027 - 20:30 UK / 15:30 ET - Football - NCAA Football: Memphis vs. Louisiana Tech",
+        "ESPN Event 03 - 02/01/2027 - 21:30 UK / 16:30 ET - Football - NFL: NFL Football: 2026 Week 16 Baltimore Ravens vs. Cincinnati Bengals",
+        "ESPN Event 04 - 02/01/2027 - 21:30 UK / 16:30 ET - Football - NCAA Football: Ohio vs. North Dakota State",
+        "ESPN Event 01 - 02/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: Toronto Maple Leafs vs. San Jose Sharks",
+        "ESPN Event 05 - 02/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: Buffalo Sabres vs. Tampa Bay Lightning",
+        "ESPN Event 06 - 02/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: St. Louis Blues vs. Minnesota Wild",
+        "ESPN Event 10 - 02/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: Boston Bruins vs. Columbus Blue Jackets",
+        "ESPN Event 11 - 02/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: Nashville Predators vs. Carolina Hurricanes",
+        "ESPN Event 12 - 02/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: Ottawa Senators vs. Washington Capitals",
+        "ESPN Event 02 - 03/01/2027 - 00:00 UK / 19:00 ET - Hockey - NHL: Calgary Flames vs. Winnipeg Jets",
+        "ESPN Event 07 - 03/01/2027 - 00:30 UK / 19:30 ET - Hockey - NHL: Chicago Blackhawks vs. Dallas Stars",
+        "ESPN Event 08 - 03/01/2027 - 00:30 UK / 19:30 ET - Football - NCAA Football: Iowa State vs. LSU",
+        "ESPN Event 09 - 03/01/2027 - 00:30 UK / 19:30 ET - Football - NFL: NFL Football: 2025 AFC Championship NE vs. DEN",
+        "ESPN Event 03 - 03/01/2027 - 01:30 UK / 20:30 ET - Hockey - NHL: New Jersey Devils vs. Los Angeles Kings",
+        "ESPN Event 04 - 03/01/2027 - 02:30 UK / 21:30 ET - Hockey - NHL: Colorado Avalanche vs. Vegas Golden Knights",
+        "ESPN Event 13 - 03/01/2027 - 02:30 UK / 21:30 ET - Hockey - NHL: New York Islanders vs. Seattle Kraken",
+        "ESPN Event 14 - 03/01/2027 - 02:30 UK / 21:30 ET - Hockey - NHL: Vancouver Canucks vs. Utah Mammoth",
+        "ESPN Event 01 - 03/01/2027 - 05:00 UK / 00:00 ET - Football - NFL: Washington Commanders vs. Jacksonville Jaguars",
+        "ESPN Event 02 - 03/01/2027 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Men: Melbourne Victory vs. Perth Glory",
+        "ESPN Event 03 - 03/01/2027 - 08:00 UK / 03:00 ET - Football - NFL: Kansas City Chiefs vs. Los Angeles Chargers",
+        "ESPN Event 01 - 03/01/2027 - 11:00 UK / 06:00 ET - Football - NFL: Washington Commanders vs. Jacksonville Jaguars"
       ],
       "sections": [],
       "events": []
@@ -1461,7 +1433,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 01 : Sportsnet Central: Dec. 31 - Fri 01/01 10:00am",
         "Sportsnet 01 : Florida @ Nashville - Fri 01/01 7:00pm",
         "Sportsnet 02 : Gloucester Rugby vs. Bristol Bears - Fri 01/01 7:35pm",
         "Sportsnet 03 : Boston @ Chicago - Fri 01/01 8:00pm",
@@ -1496,9 +1467,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Stan 04 : Vekic/Pavic v Kulambayeva/Popko - Group A United Cup 2027 - Fri 01/01 6:16am",
-        "Stan 01 : Chwalinska v Bencic - Group E United Cup 2027 - Fri 01/01 9:01am",
-        "Stan 02 : Hurkacz v Kym - Group E United Cup 2027 - Fri 01/01 10:31am",
+        "Stan 01 : Chwalinska v Bencic - Group E United Cup 2027 - Fri 01/01 9:23am",
+        "Stan 02 : Hurkacz v Kym - Group E United Cup 2027 - Fri 01/01 11:01am",
         "Stan 03 : Chwalinska/Zielinski v Bencic/Paul - Group E United Cup 2027 - Fri 01/01 12:01pm",
         "Stan 02 : Leeds United v Everton - Premier League Matchweek 19 2026/2027 - Fri 01/01 7:31pm",
         "Stan 01 : Gloucester v Bristol - PREM Rugby Round 9 2026/27 - Fri 01/01 7:41pm",
@@ -1506,16 +1476,16 @@
         "Stan 04 : Parry v Raducanu - Group D United Cup 2027 - Fri 01/01 11:21pm",
         "Stan 05 : Fils v Fery - Group D United Cup 2027 - Sat 02/01 1:01am",
         "Stan 06 : Cocciaretto v Tauson - Group C United Cup 2027 - Sat 02/01 1:51am",
-        "Stan 01 : TBD v TBD - Group D United Cup 2027 - Sat 02/01 2:31am",
+        "Stan 01 : Jeanjean/Guinard v Nicholls/Skupski - Group D United Cup 2027 - Sat 02/01 2:31am",
         "Stan 02 : Cobolli v Rune - Group C United Cup 2027 - Sat 02/01 3:31am",
-        "Stan 07 : TBD v TBD - Group C United Cup 2027 - Sat 02/01 5:01am",
+        "Stan 07 : Moratelli/Pellegrino v Tauson/Rune - Group C United Cup 2027 - Sat 02/01 5:01am",
         "Stan 03 : Noskova v Sakkari - Group B United Cup 2027 - Sat 02/01 6:21am",
         "Stan 04 : Lehecka v Tsitsipas - Group B United Cup 2027 - Sat 02/01 8:01am",
         "Stan 01 : Gauff v Putintseva - Group A United Cup 2027 - Sat 02/01 9:01am",
-        "Stan 05 : TBD v TBD - Group B United Cup 2027 - Sat 02/01 9:31am",
+        "Stan 05 : Maleckova/Nouza v Sakkari/Tsitsipas - Group B United Cup 2027 - Sat 02/01 9:31am",
         "Stan 02 : Shelton v Shevchenko - Group A United Cup 2027 - Sat 02/01 10:31am",
         "Stan 06 : Brighton & Hove Albion v Manchester United - Premier League Matchweek 19 2026/2027 - Sat 02/01 11:31am",
-        "Stan 07 : TBD v TBD - Group A United Cup 2027 - Sat 02/01 12:01pm",
+        "Stan 07 : Gauff/Harrison v Kulambayeva/Popko - Group A United Cup 2027 - Sat 02/01 12:01pm",
         "Stan 08 : 4K • Brighton & Hove Albion v Manchester United - Premier League Matchweek 19 2026/2027 - Sat 02/01 12:21pm",
         "Stan 03 : Arsenal v Ipswich Town - Premier League Matchweek 19 2026/2027 - Sat 02/01 2:51pm",
         "Stan 11 : Brentford v Crystal Palace - Premier League Matchweek 19 2026/2027 - Sat 02/01 2:51pm",
@@ -1556,7 +1526,9 @@
         "Stan 05 : Noskova v Bondar - Group B United Cup 2027 - Mon 04/01 1:01am",
         "Stan 04 : Pat Rafter Arena: Day 2 - Brisbane International 2027 - Mon 04/01 1:01am",
         "Stan 03 : Show Court 1: Day 2 - Brisbane International 2027 - Mon 04/01 1:01am",
-        "Stan 06 : Hurkacz v Hanfmann - Group E United Cup 2027 - Mon 04/01 1:51am"
+        "Stan 06 : Hurkacz v Hanfmann - Group E United Cup 2027 - Mon 04/01 1:51am",
+        "Stan 07 : TBD v TBD - Group B United Cup 2027 - Mon 04/01 2:31am",
+        "Stan 08 : Chwalinska v Korpatsch - Group E United Cup 2027 - Mon 04/01 3:31am"
       ],
       "sections": [],
       "events": []
@@ -1575,17 +1547,7 @@
       "type": "plain",
       "last_updated": "",
       "status": "ok",
-      "fixtures": [
-        "TSN 06 : 2027 United Cup Tennis: Day #1 - Fri 01/01 1:30am",
-        "TSN 07 : 2027 United Cup Tennis: Day #1 (Perth) - Fri 01/01 1:50am",
-        "TSN 01 : Field Pass with The Pat McAfee Show: Peach Bowl - BYU vs. Georgia - Fri 01/01 9:00pm",
-        "TSN 02 : SkyCast: CFP Quarterfinal - Peach Bowl - BYU vs. Georgia - Fri 01/01 9:00pm",
-        "TSN 03 : 2027 United Cup Tennis: Day #2 - Fri 01/01 11:00pm",
-        "TSN 04 : 2027 United Cup Tennis: Day #2 (Sydney) - Fri 01/01 11:20pm",
-        "TSN 05 : SkyCast: CFP Quarterfinal - Rose Bowl - Texas vs. Wake Forest - Sat 02/01 1:00am",
-        "TSN 06 : NBA on TSN: Mavericks vs. Rockets - Sat 02/01 1:30am",
-        "TSN 07 : 2027 United Cup Tennis: Day #2 (Perth) - Sat 02/01 1:50am"
-      ],
+      "fixtures": [],
       "sections": [],
       "events": []
     },
