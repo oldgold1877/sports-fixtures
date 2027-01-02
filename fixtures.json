@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2027-01-02T08:15:42.139134+00:00",
+  "scraped_at": "2027-01-02T12:00:45.483677+00:00",
   "categories": [
     {
       "name": "LIVE EVENTS",
@@ -185,6 +185,10 @@
             {
               "name": "ABC",
               "category": "TV | USA & CANADA"
+            },
+            {
+              "name": "TSN 2",
+              "category": "SPORT | USA & CANADA"
             }
           ]
         },
@@ -447,18 +451,6 @@
         {
           "sport": "BASKETBALL",
           "time": "21:00",
-          "name": "ARKANSAS - MISSOURI",
-          "datetime": "2027-01-02 21:00:00",
-          "channels": [
-            {
-              "name": "ESPNU",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "BASKETBALL",
-          "time": "21:00",
           "name": "BOSTON COLLEGE - NORTH CAROLINA",
           "datetime": "2027-01-02 21:00:00",
           "channels": [
@@ -476,18 +468,6 @@
           "channels": [
             {
               "name": "BIG TEN NETWORK",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "BASKETBALL",
-          "time": "21:00",
-          "name": "OKLAHOMA - KENTUCKY",
-          "datetime": "2027-01-02 21:00:00",
-          "channels": [
-            {
-              "name": "ESPN",
               "category": "SPORT | USA & CANADA"
             }
           ]
@@ -519,18 +499,6 @@
         {
           "sport": "BASKETBALL",
           "time": "23:00",
-          "name": "LIBERTY - UNIVERSITY OF DELAWARE",
-          "datetime": "2027-01-02 23:00:00",
-          "channels": [
-            {
-              "name": "ESPNU",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "BASKETBALL",
-          "time": "23:00",
           "name": "MARYLAND - UCLA",
           "datetime": "2027-01-02 23:00:00",
           "channels": [
@@ -548,18 +516,6 @@
           "channels": [
             {
               "name": "BIG TEN NETWORK",
-              "category": "SPORT | USA & CANADA"
-            }
-          ]
-        },
-        {
-          "sport": "BASKETBALL",
-          "time": "23:00",
-          "name": "TEXAS - FLORIDA",
-          "datetime": "2027-01-02 23:00:00",
-          "channels": [
-            {
-              "name": "ESPN",
               "category": "SPORT | USA & CANADA"
             }
           ]
@@ -1413,9 +1369,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "BBC Events 01 - Winterwatch: Winter Celebrations - 02/01/2027 06:00 - 12:00",
         "BBC Events 02 - no_brand_title: BBC Weather Live - 02/01/2027 06:49 - 18:59",
-        "BBC Events 06 - no_brand_title: Snow and Strong Wind Warnings in Place for Parts of UK - 01/01/2027 11:50 - 11:37"
+        "BBC Events 03 - no_brand_title: تغطية خاصة للحرب ضد إيران 02.01.27 - 02/01/2027 10:00 - 09:59"
       ],
       "sections": [],
       "events": []
@@ -1454,10 +1409,7 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "ESPN Event 01 - 02/01/2027 - 05:45 UK / 00:45 ET - Soccer - Australian A-League Women: Sydney FC vs. Brisbane Roar FC",
-        "ESPN Event 02 - 02/01/2027 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Women: Canberra United vs. Melbourne Victory",
-        "ESPN Event 06 - 02/01/2027 - 06:55 UK / 01:55 ET - Soccer - Australian A-League Women: Western Sydney Wanderers FC vs. Adelaide United",
-        "ESPN Event 08 - 02/01/2027 - 08:35 UK / 03:35 ET - Soccer - Australian A-League Men: Sydney FC vs. Brisbane Roar FC",
+        "ESPN Event 08 - 02/01/2027 - 08:40 UK / 03:40 ET - Soccer - Australian A-League Men: Sydney FC vs. Brisbane Roar FC",
         "ESPN Event 05 - 02/01/2027 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA: Rayo Vallecano vs. Atletico de Madrid (Matchday #18)",
         "ESPN Event 06 - 02/01/2027 - 12:55 UK / 07:55 ET - Soccer - Spanish LALIGA: En Español-Rayo Vallecano vs. Atlético de Madrid (Fecha #18)",
         "ESPN Event 01 - 02/01/2027 - 15:00 UK / 10:00 ET - Soccer - Spanish LALIGA: En Español-Levante UD vs. Valencia CF (Fecha #18)",
@@ -1465,7 +1417,6 @@
         "ESPN Event 08 - 02/01/2027 - 15:05 UK / 10:05 ET - Soccer - Spanish LALIGA 2: Girona FC vs. CE Sabadell FC",
         "ESPN Event 09 - 02/01/2027 - 15:05 UK / 10:05 ET - Soccer - Spanish LALIGA 2: En Español-Girona FC vs. CE Sabadell FC",
         "ESPN Event 03 - 02/01/2027 - 17:00 UK / 12:00 ET - Football - NCAA Football: #14 Oklahoma vs. #25 Wisconsin",
-        "ESPN Event 04 - 02/01/2027 - 17:00 UK / 12:00 ET - Football - NFL: Chicago Bears vs. Detroit Lions",
         "ESPN Event 05 - 02/01/2027 - 17:15 UK / 12:15 ET - Soccer - Spanish LALIGA: En Español-Real Sociedad vs. Osasuna",
         "ESPN Event 06 - 02/01/2027 - 17:20 UK / 12:20 ET - Soccer - Spanish LALIGA: Real Sociedad vs. CA Osasuna (Matchday #18)",
         "ESPN Event 10 - 02/01/2027 - 17:30 UK / 12:30 ET - Hockey - NHL: Montreal Canadiens vs. Florida Panthers",
@@ -1473,27 +1424,56 @@
         "ESPN Event 02 - 02/01/2027 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: Granada vs. Almería",
         "ESPN Event 07 - 02/01/2027 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: En Español-Granada vs. Almería",
         "ESPN Event 08 - 02/01/2027 - 20:00 UK / 15:00 ET - Hockey - NHL: Edmonton Oilers vs. Detroit Red Wings",
+        "ESPN Event 04 - 02/01/2027 - 20:30 UK / 15:30 ET - Hockey - International Ice Hockey Federation: Czechia vs. Sweden (Quarterfinals)",
         "ESPN Event 03 - 02/01/2027 - 21:10 UK / 16:10 ET - Football - NCAA Football: #5 Texas vs. #4 Wake Forest (Quarterfinal #4)",
-        "ESPN Event 04 - 02/01/2027 - 21:30 UK / 16:30 ET - Football - NFL: NFL Football: 2026 Week 16 Baltimore Ravens vs. Cincinnati Bengals",
         "ESPN Event 05 - 02/01/2027 - 21:30 UK / 16:30 ET - Football - NCAA Football: Ohio vs. North Dakota State",
+        "ESPN Event 06 - 02/01/2027 - 21:30 UK / 16:30 ET - Football - NFL: NFL Football: 2026 Week 16 Baltimore Ravens vs. Cincinnati Bengals",
         "ESPN Event 01 - 02/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: Toronto Maple Leafs vs. San Jose Sharks",
-        "ESPN Event 06 - 02/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: Buffalo Sabres vs. Tampa Bay Lightning",
-        "ESPN Event 09 - 02/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: St. Louis Blues vs. Minnesota Wild",
-        "ESPN Event 10 - 02/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: Boston Bruins vs. Columbus Blue Jackets",
-        "ESPN Event 11 - 02/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: Nashville Predators vs. Carolina Hurricanes",
-        "ESPN Event 12 - 02/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: Ottawa Senators vs. Washington Capitals",
+        "ESPN Event 09 - 02/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: Buffalo Sabres vs. Tampa Bay Lightning",
+        "ESPN Event 10 - 02/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: St. Louis Blues vs. Minnesota Wild",
+        "ESPN Event 11 - 02/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: Boston Bruins vs. Columbus Blue Jackets",
+        "ESPN Event 12 - 02/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: Nashville Predators vs. Carolina Hurricanes",
+        "ESPN Event 13 - 02/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: Ottawa Senators vs. Washington Capitals",
         "ESPN Event 02 - 03/01/2027 - 00:00 UK / 19:00 ET - Hockey - NHL: Calgary Flames vs. Winnipeg Jets",
         "ESPN Event 07 - 03/01/2027 - 00:30 UK / 19:30 ET - Hockey - NHL: Chicago Blackhawks vs. Dallas Stars",
         "ESPN Event 08 - 03/01/2027 - 00:30 UK / 19:30 ET - Football - NCAA Football: Iowa State vs. LSU",
-        "ESPN Event 13 - 03/01/2027 - 00:30 UK / 19:30 ET - Football - NFL: NFL Football: 2025 AFC Championship NE vs. DEN",
-        "ESPN Event 03 - 03/01/2027 - 01:30 UK / 20:30 ET - Hockey - NHL: New Jersey Devils vs. Los Angeles Kings",
-        "ESPN Event 04 - 03/01/2027 - 02:30 UK / 21:30 ET - Hockey - NHL: Colorado Avalanche vs. Vegas Golden Knights",
-        "ESPN Event 05 - 03/01/2027 - 02:30 UK / 21:30 ET - Hockey - NHL: New York Islanders vs. Seattle Kraken",
+        "ESPN Event 03 - 03/01/2027 - 01:30 UK / 20:30 ET - Hockey - International Ice Hockey Federation: Canada vs. Slovakia (Quarterfinals)",
+        "ESPN Event 04 - 03/01/2027 - 01:30 UK / 20:30 ET - Hockey - NHL: New Jersey Devils vs. Los Angeles Kings",
+        "ESPN Event 05 - 03/01/2027 - 02:30 UK / 21:30 ET - Hockey - NHL: Colorado Avalanche vs. Vegas Golden Knights",
+        "ESPN Event 06 - 03/01/2027 - 02:30 UK / 21:30 ET - Hockey - NHL: New York Islanders vs. Seattle Kraken",
         "ESPN Event 14 - 03/01/2027 - 02:30 UK / 21:30 ET - Hockey - NHL: Vancouver Canucks vs. Utah Mammoth",
         "ESPN Event 01 - 03/01/2027 - 05:00 UK / 00:00 ET - Football - NFL: Washington Commanders vs. Jacksonville Jaguars",
         "ESPN Event 02 - 03/01/2027 - 05:55 UK / 00:55 ET - Soccer - Australian A-League Men: Melbourne Victory vs. Perth Glory",
         "ESPN Event 03 - 03/01/2027 - 08:00 UK / 03:00 ET - Football - NFL: Kansas City Chiefs vs. Los Angeles Chargers",
-        "ESPN Event 01 - 03/01/2027 - 11:00 UK / 06:00 ET - Football - NFL: Washington Commanders vs. Jacksonville Jaguars"
+        "ESPN Event 01 - 03/01/2027 - 12:50 UK / 07:50 ET - Soccer - Spanish LALIGA: Villarreal CF vs. Sevilla FC (Matchday #18)",
+        "ESPN Event 02 - 03/01/2027 - 12:55 UK / 07:55 ET - Soccer - Spanish LALIGA: En Español-Villarreal CF vs. Sevilla FC (Fecha #18)",
+        "ESPN Event 03 - 03/01/2027 - 14:00 UK / 09:00 ET - Football - NCAA Football: #5 Texas vs. #4 Wake Forest (Quarterfinal #4)",
+        "ESPN Event 04 - 03/01/2027 - 14:45 UK / 09:45 ET - Soccer - Spanish LALIGA: Real Madrid vs. Getafe CF (Matchday #18)",
+        "ESPN Event 05 - 03/01/2027 - 15:00 UK / 10:00 ET - Soccer - Spanish LALIGA: En Español-Real Madrid vs. Getafe CF (Fecha #18)",
+        "ESPN Event 01 - 03/01/2027 - 17:20 UK / 12:20 ET - Soccer - Spanish LALIGA: Racing Santander vs. Athletic Club (Matchday #18)",
+        "ESPN Event 02 - 03/01/2027 - 17:20 UK / 12:20 ET - Soccer - Spanish LALIGA: Malaga CF vs. Elche CF (Matchday #18)",
+        "ESPN Event 06 - 03/01/2027 - 17:20 UK / 12:20 ET - Soccer - Spanish LALIGA 2: Real Oviedo vs. Castellón",
+        "ESPN Event 07 - 03/01/2027 - 17:20 UK / 12:20 ET - Soccer - Spanish LALIGA 2: En Español-Real Oviedo vs. Castellón",
+        "ESPN Event 08 - 03/01/2027 - 17:25 UK / 12:25 ET - Soccer - Spanish LALIGA: En Español-Racing de Santander vs. Athletic Club (Fecha #18)",
+        "ESPN Event 09 - 03/01/2027 - 17:25 UK / 12:25 ET - Soccer - Spanish LALIGA: En Español-Malaga CF vs. Elche CF",
+        "ESPN Event 03 - 03/01/2027 - 18:00 UK / 13:00 ET - Golf - TGL: The Bay Golf Club vs. New York Golf Club",
+        "ESPN Event 04 - 03/01/2027 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA: Celta de Vigo vs. Deportivo A Coruña (Matchday #18)",
+        "ESPN Event 05 - 03/01/2027 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: RCD Mallorca vs. Sporting Gijón",
+        "ESPN Event 10 - 03/01/2027 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: En Español-RCD Mallorca vs. Sporting Gijón",
+        "ESPN Event 11 - 03/01/2027 - 20:00 UK / 15:00 ET - Hockey - NHL: Edmonton Oilers vs. Pittsburgh Penguins",
+        "ESPN Event 01 - 03/01/2027 - 22:30 UK / 17:30 ET - Hockey - NHL: Columbus Blue Jackets vs. New York Rangers",
+        "ESPN Event 02 - 03/01/2027 - 23:00 UK / 18:00 ET - Volleyball - League One Volleyball: LOVB Miami vs. LOVB Houston",
+        "ESPN Event 06 - 03/01/2027 - 23:30 UK / 18:30 ET - Hockey - NHL: Calgary Flames vs. St. Louis Blues",
+        "ESPN Event 04 - 04/01/2027 - 00:30 UK / 19:30 ET - Hockey - NHL: Philadelphia Flyers vs. Anaheim Ducks",
+        "ESPN Event 05 - 04/01/2027 - 00:30 UK / 19:30 ET - Hockey - NHL: Vancouver Canucks vs. Seattle Kraken",
+        "ESPN Event 07 - 04/01/2027 - 01:00 UK / 20:00 ET - Football - NCAA Football: Cortland vs. Wisconsin-Whitewater (Championship)",
+        "ESPN Event 01 - 04/01/2027 - 07:30 UK / 02:30 ET - Football - NFL: Denver Broncos vs. New England Patriots",
+        "ESPN Event 01 - 04/01/2027 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: Eldense vs. Ceuta",
+        "ESPN Event 02 - 04/01/2027 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA 2: En Español-Eldense vs. Ceuta",
+        "ESPN Event 03 - 04/01/2027 - 19:50 UK / 14:50 ET - Soccer - Spanish LALIGA: Real Betis vs. D. Alaves (Matchday #18)",
+        "ESPN Event 04 - 04/01/2027 - 19:55 UK / 14:55 ET - Soccer - Spanish LALIGA: En Español-Real Betis vs. D. Alavés (Fecha #18)",
+        "ESPN Event 01 - 05/01/2027 - 00:00 UK / 19:00 ET - Hockey - NHL: Toronto Maple Leafs vs. Washington Capitals",
+        "ESPN Event 02 - 05/01/2027 - 00:00 UK / 19:00 ET - Hockey - NHL: Chicago Blackhawks vs. Montreal Canadiens"
       ],
       "sections": [],
       "events": []
@@ -1825,7 +1805,6 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Sportsnet 01 : Sportsnet Central: Jan. 1 - Sat 02/01 10:00am",
         "Sportsnet 01 : Hollywoodbets Sharks vs. Lions - Sat 02/01 2:50pm",
         "Sportsnet 02 : Saracens vs. Bath Rugby - Sat 02/01 2:55pm",
         "Sportsnet 03 : Ottawa @ Boston - Sat 02/01 5:00pm",
@@ -1860,11 +1839,8 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "Stan 03 : Samson v Sakkari - Group B United Cup 2027 - Sat 02/01 6:31am",
-        "Stan 07 : Moratelli/Pellegrino v Tauson/Rune - Group C United Cup 2027 - Sat 02/01 7:01am",
-        "Stan 04 : Lehecka v Tsitsipas - Group B United Cup 2027 - Sat 02/01 8:01am",
-        "Stan 01 : Gauff v Putintseva - Group A United Cup 2027 - Sat 02/01 9:01am",
-        "Stan 05 : Maleckova/Nouza v Sakkari/Tsitsipas - Group B United Cup 2027 - Sat 02/01 9:31am",
+        "Stan 01 : Gauff v Putintseva - Group A United Cup 2027 - Sat 02/01 9:26am",
+        "Stan 05 : Maleckova/Nouza v Sakkari/Tsitsipas - Group B United Cup 2027 - Sat 02/01 10:31am",
         "Stan 02 : Shelton v Shevchenko - Group A United Cup 2027 - Sat 02/01 10:31am",
         "Stan 06 : Brighton & Hove Albion v Manchester United - Premier League Matchweek 19 2026/2027 - Sat 02/01 11:31am",
         "Stan 07 : Gauff/Harrison v Kulambayeva/Popko - Group A United Cup 2027 - Sat 02/01 12:01pm",
@@ -1920,7 +1896,10 @@
         "Stan 06 : TBD v TBD - Group A United Cup 2027 - Mon 04/01 12:01pm",
         "Stan 01 : Sakkari v Bondar - Group B United Cup 2027 - Mon 04/01 11:21pm",
         "Stan 03 : Pat Rafter Arena: Day 3 - Brisbane International 2027 - Tue 05/01 1:01am",
-        "Stan 02 : Tsitsipas v Marozsan - Group B United Cup 2027 - Tue 05/01 1:01am"
+        "Stan 04 : Show Court 1: Day 3 - Brisbane International 2027 - Tue 05/01 1:01am",
+        "Stan 02 : Tsitsipas v Marozsan - Group B United Cup 2027 - Tue 05/01 1:01am",
+        "Stan 05 : Mboko v Tauson - Group C United Cup 2027 - Tue 05/01 1:51am",
+        "Stan 06 : TBD v TBD - Group B United Cup 2027 - Tue 05/01 2:31am"
       ],
       "sections": [],
       "events": []
@@ -1940,9 +1919,29 @@
       "last_updated": "",
       "status": "ok",
       "fixtures": [
-        "TSN 03 : 2027 United Cup Tennis: Day #2 - Fri 01/01 11:00pm",
-        "TSN 04 : 2027 United Cup Tennis: Day #2 (Sydney) - Fri 01/01 11:20pm",
-        "TSN 07 : 2027 United Cup Tennis: Day #2 (Perth) - Sat 02/01 1:50am"
+        "TSN 07 : 2027 United Cup Tennis: Day #2 (Perth) - Sat 02/01 1:50am",
+        "TSN 01 : LaLiga: Rayo Vallecano vs. Atletico Madrid - Sat 02/01 12:48pm",
+        "TSN 02 : LaLiga: Levante vs. Valencia - Sat 02/01 3:03pm",
+        "TSN 03 : The Rose Parade - Sat 02/01 4:00pm",
+        "TSN 05 : NCAA Men's Basketball: Arizona vs. Iowa State - Sat 02/01 5:00pm",
+        "TSN 04 : NCAA Men's Basketball: Kansas State vs. Baylor - Sat 02/01 5:00pm",
+        "TSN 06 : LaLiga: Real Sociedad vs. Osasuna - Sat 02/01 5:18pm",
+        "TSN 01 : NCAA Men's Basketball: Miami vs. Pittsburgh - Sat 02/01 7:00pm",
+        "TSN 08 : LaLiga: Espanyol vs. Barcelona - Sat 02/01 7:30pm",
+        "TSN 09 : NCAA Football: First Responder Bowl - Memphis vs. Louisiana Tech - Sat 02/01 9:00pm",
+        "TSN 03 : NCAA Men's Basketball: Kentucky vs. Oklahoma - Sat 02/01 9:00pm",
+        "TSN 02 : NCAA Men's Basketball: North Carolina vs. Boston College - Sat 02/01 9:00pm",
+        "TSN 07 : SkyCast: CFP Quarterfinal - Rose Bowl - Texas vs. Wake Forest - Sat 02/01 9:00pm",
+        "TSN 04 : NBA on TSN: Knicks vs. Nuggets - Sat 02/01 10:00pm",
+        "TSN 10 : 2027 United Cup Tennis: Day #3 - Sat 02/01 11:00pm",
+        "TSN 06 : NCAA Men's Basketball: Florida vs. Texas - Sat 02/01 11:00pm",
+        "TSN 05 : NCAA Men's Basketball: SMU vs. Virginia - Sat 02/01 11:00pm",
+        "TSN 11 : 2027 United Cup Tennis: Day #3 (Sydney) - Sat 02/01 11:20pm",
+        "TSN 01 : NCAA Men's Basketball: TCU vs. Houston - Sun 03/01 1:00am",
+        "TSN 08 : NCAA Men's Basketball: Vanderbilt vs. Tennessee - Sun 03/01 1:00am",
+        "TSN 12 : 2027 United Cup Tennis: Day #3 (Perth - ft. Canada) - Sun 03/01 1:50am",
+        "TSN 02 : NCAA Men's Basketball: BYU vs. Arizona State - Sun 03/01 3:00am",
+        "TSN 03 : ATP 250 Tennis: Brisbane - Day #1 (Pat Rafter) - Sun 03/01 4:00am"
       ],
       "sections": [],
       "events": []
